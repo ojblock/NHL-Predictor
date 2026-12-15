@@ -556,6 +556,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8470613,B. Burns,Colorado Avalanche,1,1,0,2,1,0,836,0,0,1,0.0,0.0,960.4,0.0,0.2,New York Rangers,2.2
 2026020482,2026-12-07,8470613,B. Burns,Colorado Avalanche,0,0,0,0,3,0,853,0,0,0,0.1,0.0,946.9,0.0,0.4,New York Islanders,2.8
 2026020524,2026-12-12,8470613,B. Burns,Colorado Avalanche,0,0,0,0,0,0,651,0,0,0,0.1,0.0,928.1,0.0,0.3,Washington Capitals,3.2
+2026020534,2026-12-14,8470613,B. Burns,Colorado Avalanche,0,0,0,1,0,0,916,0,0,0,0.1,0.0,876.8,0.0,0.3,Utah Mammoth,3.8
 2023020002,2023-10-10,8470621,C. Perry,Chicago Blackhawks,0,2,0,1,0,0,1008,0,0,0,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,0.0
 2023020006,2023-10-11,8470621,C. Perry,Chicago Blackhawks,0,0,0,0,0,0,938,0,0,0,0.0,0.0,1008.0,0.0,1.0,Boston Bruins,0.0
 2023020024,2023-10-14,8470621,C. Perry,Chicago Blackhawks,0,1,0,0,2,2,1158,0,0,0,0.0,0.0,973.0,0.0,0.5,Montréal Canadiens,5.0
@@ -3012,6 +3013,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8473419,B. Marchand,Florida Panthers,0,0,0,0,1,0,965,0,0,0,0.1,0.0,817.9,0.0,0.5,Montréal Canadiens,3.2
 2026020503,2026-12-10,8473419,B. Marchand,Florida Panthers,0,0,0,1,0,0,922,0,0,0,0.1,0.0,817.0,0.0,0.5,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8473419,B. Marchand,Florida Panthers,0,2,0,1,0,0,875,0,0,0,0.1,0.0,824.0,0.0,0.4,Detroit Red Wings,3.6
+2026020532,2026-12-14,8473419,B. Marchand,Florida Panthers,0,0,0,2,0,0,887,0,0,0,0.1,0.0,835.6,0.0,0.5,Philadelphia Flyers,2.7
 2023020002,2023-10-10,8473422,N. Foligno,Chicago Blackhawks,1,1,0,1,2,0,892,0,0,1,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,0.0
 2023020006,2023-10-11,8473422,N. Foligno,Chicago Blackhawks,0,0,0,2,1,0,984,0,0,0,1.0,0.0,892.0,0.0,1.0,Boston Bruins,0.0
 2023020024,2023-10-14,8473422,N. Foligno,Chicago Blackhawks,0,0,0,4,0,0,1133,0,0,0,0.5,0.0,938.0,0.0,1.5,Montréal Canadiens,5.0
@@ -4119,6 +4121,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8473512,C. Giroux,Ottawa Senators,0,0,0,1,0,0,1019,0,0,0,0.3,0.0,961.1,0.0,1.1,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8473512,C. Giroux,Ottawa Senators,0,1,0,0,0,6,916,0,0,0,0.2,0.0,955.5,0.0,1.1,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8473512,C. Giroux,Ottawa Senators,0,0,0,0,1,0,1067,0,0,0,0.2,0.0,931.5,0.0,1.0,Edmonton Oilers,3.2
+2026020531,2026-12-14,8473512,C. Giroux,Ottawa Senators,1,0,0,2,0,4,905,0,0,1,0.1,0.0,944.5,0.0,0.8,Buffalo Sabres,2.7
 2023020004,2023-10-11,8473533,J. Staal,Carolina Hurricanes,1,1,0,2,1,0,1036,0,0,1,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,0.0
 2023020032,2023-10-14,8473533,J. Staal,Carolina Hurricanes,0,0,0,3,0,0,1018,0,0,0,1.0,0.0,1036.0,0.0,2.0,Los Angeles Kings,5.0
 2023020034,2023-10-15,8473533,J. Staal,Carolina Hurricanes,0,0,0,0,0,0,875,0,0,0,0.5,0.0,1027.0,0.0,2.5,Anaheim Ducks,4.0
@@ -7448,6 +7451,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020438,2026-12-01,8474189,L. Eller,Florida Panthers,1,0,0,1,1,0,640,0,0,1,0.2,0.0,906.0,0.0,1.4,New York Islanders,2.3
 2026020448,2026-12-03,8474189,L. Eller,Florida Panthers,0,0,0,0,0,0,526,0,0,0,0.3,0.0,866.5,0.0,1.4,Toronto Maple Leafs,3.2
 2026020465,2026-12-05,8474189,L. Eller,Florida Panthers,0,0,0,2,0,0,531,0,0,0,0.2,0.0,832.1,0.0,1.1,Montréal Canadiens,3.2
+2026020532,2026-12-14,8474189,L. Eller,Florida Panthers,1,0,0,0,0,0,763,0,0,1,0.1,0.0,766.1,0.0,1.1,Philadelphia Flyers,2.7
 2023020008,2023-10-11,8474563,D. Doughty,Los Angeles Kings,0,0,0,3,1,0,1578,0,0,0,0.0,0.0,0.0,0.0,0.0,Colorado Avalanche,0.0
 2023020032,2023-10-14,8474563,D. Doughty,Los Angeles Kings,1,0,0,1,0,0,1699,0,0,1,0.0,0.0,1578.0,0.0,3.0,Carolina Hurricanes,3.0
 2023020045,2023-10-17,8474563,D. Doughty,Los Angeles Kings,0,0,0,3,2,2,1562,0,0,0,0.5,0.0,1638.5,0.0,2.0,Winnipeg Jets,4.5
@@ -8526,6 +8530,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8474568,L. Schenn,Vancouver Canucks,0,0,0,1,1,0,724,0,0,0,0.0,0.0,673.2,0.0,2.8,Washington Capitals,3.9
 2026020508,2026-12-10,8474568,L. Schenn,Vancouver Canucks,0,0,0,5,2,0,851,0,0,0,0.0,0.0,683.7,0.0,2.7,Nashville Predators,2.9
 2026020525,2026-12-12,8474568,L. Schenn,Vancouver Canucks,0,0,0,0,0,0,329,0,0,0,0.0,0.0,700.5,0.0,3.0,Los Angeles Kings,2.6
+2026020535,2026-12-14,8474568,L. Schenn,Vancouver Canucks,1,0,0,3,0,0,791,0,0,1,0.0,0.0,683.7,0.0,2.8,San Jose Sharks,4.6
 2023020009,2023-10-11,8474574,T. Myers,Vancouver Canucks,0,0,0,0,3,2,1147,0,0,0,0.0,0.0,0.0,0.0,0.0,Edmonton Oilers,0.0
 2023020029,2023-10-14,8474574,T. Myers,Vancouver Canucks,0,1,0,1,3,0,1178,0,0,0,0.0,0.0,1147.0,0.0,0.0,Edmonton Oilers,8.0
 2023020042,2023-10-17,8474574,T. Myers,Vancouver Canucks,0,0,0,0,0,4,1067,0,0,0,0.0,0.0,1162.5,0.0,0.5,Philadelphia Flyers,3.5
@@ -13696,6 +13701,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8475172,N. Kadri,Colorado Avalanche,1,0,0,1,1,0,1206,0,0,1,0.2,0.0,1055.4,0.0,0.4,New York Rangers,2.2
 2026020482,2026-12-07,8475172,N. Kadri,Colorado Avalanche,1,0,0,0,0,0,1150,0,0,1,0.3,0.0,1080.9,0.0,0.4,New York Islanders,2.8
 2026020524,2026-12-12,8475172,N. Kadri,Colorado Avalanche,0,0,0,0,0,0,663,0,0,0,0.4,0.0,1068.5,0.0,0.4,Washington Capitals,3.2
+2026020534,2026-12-14,8475172,N. Kadri,Colorado Avalanche,0,1,0,1,0,0,1143,0,0,0,0.4,0.0,1030.7,0.0,0.3,Utah Mammoth,3.8
 2023020001,2023-10-10,8475177,C. de Haan,Tampa Bay Lightning,0,0,0,2,1,0,821,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,0.0
 2023020023,2023-10-14,8475177,C. de Haan,Tampa Bay Lightning,0,0,0,0,3,0,754,0,0,0,0.0,0.0,821.0,0.0,2.0,Detroit Red Wings,4.0
 2023020033,2023-10-15,8475177,C. de Haan,Tampa Bay Lightning,0,0,0,2,0,0,964,0,0,0,0.0,0.0,787.5,0.0,1.0,Ottawa Senators,3.5
@@ -13999,6 +14005,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8475179,D. Kulikov,Florida Panthers,0,0,0,1,0,0,534,0,0,0,0.1,0.0,906.3,0.0,0.7,Montréal Canadiens,3.2
 2026020503,2026-12-10,8475179,D. Kulikov,Florida Panthers,0,1,0,1,1,0,852,0,0,0,0.1,0.0,867.6,0.0,0.6,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8475179,D. Kulikov,Florida Panthers,0,0,0,1,2,0,912,0,0,0,0.0,0.0,844.0,0.0,0.6,Detroit Red Wings,3.6
+2026020532,2026-12-14,8475179,D. Kulikov,Florida Panthers,0,0,0,0,0,2,819,0,0,0,0.0,0.0,839.6,0.0,0.5,Philadelphia Flyers,2.7
 2023020013,2023-10-12,8475181,N. Leddy,St. Louis Blues,0,0,0,0,1,0,1461,0,0,0,0.0,0.0,0.0,0.0,0.0,Dallas Stars,0.0
 2023020028,2023-10-14,8475181,N. Leddy,St. Louis Blues,0,0,0,0,3,0,1336,0,0,0,0.0,0.0,1461.0,0.0,0.0,Seattle Kraken,3.5
 2023020057,2023-10-19,8475181,N. Leddy,St. Louis Blues,0,0,0,1,3,0,1187,0,0,0,0.0,0.0,1398.5,0.0,0.0,Arizona Coyotes,2.0
@@ -15390,6 +15397,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8475200,D. Orlov,San Jose Sharks,0,0,0,4,0,0,988,0,0,0,0.1,0.0,1121.2,0.0,1.4,New York Rangers,2.2
 2026020460,2026-12-04,8475200,D. Orlov,San Jose Sharks,0,0,0,2,1,0,979,0,0,0,0.1,0.0,1125.8,0.0,1.4,New York Islanders,2.7
 2026020513,2026-12-11,8475200,D. Orlov,San Jose Sharks,0,0,0,2,0,0,849,0,0,0,0.0,0.0,1110.6,0.0,1.5,Los Angeles Kings,2.6
+2026020535,2026-12-14,8475200,D. Orlov,San Jose Sharks,0,1,0,0,0,2,1063,0,0,0,0.0,0.0,1097.6,0.0,1.5,Vancouver Canucks,4.2
 2023020003,2023-10-10,8475208,B. Dumoulin,Seattle Kraken,0,0,0,1,1,0,919,0,0,0,0.0,0.0,0.0,0.0,0.0,Vegas Golden Knights,0.0
 2023020015,2023-10-12,8475208,B. Dumoulin,Seattle Kraken,0,0,0,1,2,2,1043,0,0,0,0.0,0.0,919.0,0.0,1.0,Nashville Predators,5.0
 2023020028,2023-10-14,8475208,B. Dumoulin,Seattle Kraken,0,0,0,0,1,0,982,0,0,0,0.0,0.0,981.0,0.0,1.0,St. Louis Blues,1.0
@@ -15933,6 +15941,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8475218,M. Ekholm,Edmonton Oilers,0,0,0,0,4,2,1255,0,0,0,0.0,0.0,1196.3,0.0,1.0,Washington Capitals,3.9
 2026020499,2026-12-10,8475218,M. Ekholm,Edmonton Oilers,0,0,0,0,2,0,1330,0,0,0,0.0,0.0,1199.2,0.0,0.8,Buffalo Sabres,2.8
 2026020520,2026-12-12,8475218,M. Ekholm,Edmonton Oilers,0,0,0,1,1,0,1500,0,0,0,0.0,0.0,1204.9,0.0,0.8,Ottawa Senators,2.8
+2026020533,2026-12-14,8475218,M. Ekholm,Edmonton Oilers,0,0,0,1,0,0,1420,0,0,0,0.0,0.0,1219.9,0.0,0.8,Montréal Canadiens,3.1
 2023020014,2023-10-12,8475220,M. Foligno,Minnesota Wild,0,0,0,7,2,2,871,0,0,0,0.0,0.0,0.0,0.0,0.0,Florida Panthers,0.0
 2023020026,2023-10-14,8475220,M. Foligno,Minnesota Wild,0,1,0,7,0,5,647,0,0,0,0.0,0.0,871.0,0.0,7.0,Toronto Maple Leafs,5.0
 2023020041,2023-10-17,8475220,M. Foligno,Minnesota Wild,0,0,0,1,0,2,1072,0,0,0,0.0,0.0,759.0,0.0,7.0,Montréal Canadiens,3.5
@@ -17667,6 +17676,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8475314,A. Lee,Utah Mammoth,0,0,0,2,0,0,765,0,0,0,0.3,0.0,890.6,0.0,1.2,Los Angeles Kings,3.0
 2026020507,2026-12-10,8475314,A. Lee,Utah Mammoth,0,1,0,3,0,0,662,0,0,0,0.3,0.0,876.2,0.0,1.3,St. Louis Blues,3.4
 2026020522,2026-12-12,8475314,A. Lee,Utah Mammoth,0,1,0,0,0,2,702,0,0,0,0.3,0.0,855.1,0.0,1.6,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8475314,A. Lee,Utah Mammoth,0,0,0,0,1,0,716,0,0,0,0.3,0.0,852.2,0.0,1.6,Colorado Avalanche,1.8
 2023020018,2023-10-13,8475324,N. Jensen,Washington Capitals,0,0,0,2,1,0,1121,0,0,0,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,4.0
 2023020039,2023-10-16,8475324,N. Jensen,Washington Capitals,0,0,0,2,2,0,975,0,0,0,0.0,0.0,1121.0,0.0,2.0,Calgary Flames,4.0
 2023020049,2023-10-18,8475324,N. Jensen,Washington Capitals,0,0,0,1,2,0,1238,0,0,0,0.0,0.0,1048.0,0.0,2.0,Ottawa Senators,3.0
@@ -19614,6 +19624,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8475722,J. Zucker,Buffalo Sabres,0,1,0,0,0,0,673,0,0,0,0.0,0.0,733.4,0.0,0.6,Vancouver Canucks,4.0
 2026020499,2026-12-10,8475722,J. Zucker,Buffalo Sabres,0,0,0,0,0,0,927,0,0,0,0.0,0.0,718.4,0.0,0.6,Edmonton Oilers,3.3
 2026020518,2026-12-12,8475722,J. Zucker,Buffalo Sabres,0,0,0,2,3,0,943,0,0,0,0.0,0.0,749.7,0.0,0.6,Anaheim Ducks,4.0
+2026020531,2026-12-14,8475722,J. Zucker,Buffalo Sabres,0,1,0,0,0,0,700,0,0,0,0.0,0.0,797.8,0.0,0.7,Ottawa Senators,2.3
 2023020012,2023-10-12,8475726,T. Toffoli,New Jersey Devils,0,1,0,2,1,0,976,0,0,0,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,0.0
 2023020017,2023-10-13,8475726,T. Toffoli,New Jersey Devils,0,1,0,0,0,0,918,0,0,0,0.0,0.0,976.0,0.0,2.0,Arizona Coyotes,0.0
 2023020036,2023-10-16,8475726,T. Toffoli,New Jersey Devils,0,0,0,1,0,0,1179,0,0,0,0.0,0.0,947.0,0.0,1.0,Florida Panthers,4.0
@@ -20986,6 +20997,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8475754,B. Nelson,Colorado Avalanche,0,1,0,1,1,0,1176,0,0,0,0.7,0.0,1187.4,0.0,0.8,New York Rangers,2.2
 2026020482,2026-12-07,8475754,B. Nelson,Colorado Avalanche,0,0,0,2,1,0,1314,0,0,0,0.6,0.0,1215.5,0.0,0.9,New York Islanders,2.8
 2026020524,2026-12-12,8475754,B. Nelson,Colorado Avalanche,0,0,0,1,1,0,802,0,0,0,0.6,0.0,1240.7,0.0,1.1,Washington Capitals,3.2
+2026020534,2026-12-14,8475754,B. Nelson,Colorado Avalanche,1,0,0,0,0,0,1291,0,0,1,0.5,0.0,1208.0,0.0,1.0,Utah Mammoth,3.8
 2023020867,2024-02-19,8475755,A. Petrovic,Dallas Stars,0,0,0,2,0,0,772,0,0,0,0.0,0.0,0.0,0.0,0.0,Boston Bruins,2.6
 2024020373,2024-11-29,8475755,A. Petrovic,Dallas Stars,0,0,0,1,1,2,511,0,0,0,0.0,0.0,772.0,0.0,2.0,Colorado Avalanche,3.0
 2024020391,2024-12-01,8475755,A. Petrovic,Dallas Stars,0,0,0,3,2,0,756,0,0,0,0.0,0.0,641.5,0.0,1.5,Winnipeg Jets,3.0
@@ -22296,6 +22308,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8475768,J. Schwartz,Colorado Avalanche,0,0,0,0,0,0,953,0,0,0,0.2,0.0,870.0,0.0,0.8,New York Rangers,2.2
 2026020482,2026-12-07,8475768,J. Schwartz,Colorado Avalanche,0,0,0,1,1,4,865,0,0,0,0.2,0.0,887.4,0.0,0.8,New York Islanders,2.8
 2026020524,2026-12-12,8475768,J. Schwartz,Colorado Avalanche,0,0,0,2,0,0,710,0,0,0,0.2,0.0,900.3,0.0,0.8,Washington Capitals,3.2
+2026020534,2026-12-14,8475768,J. Schwartz,Colorado Avalanche,0,0,0,1,0,0,788,0,0,0,0.2,0.0,888.1,0.0,0.9,Utah Mammoth,3.8
 2023020864,2024-02-18,8475780,C. Wagner,Colorado Avalanche,0,0,0,3,0,0,379,0,0,0,0.0,0.0,0.0,0.0,0.0,Arizona Coyotes,4.0
 2023020881,2024-02-20,8475780,C. Wagner,Colorado Avalanche,0,0,0,4,0,0,424,0,0,0,0.0,0.0,379.0,0.0,3.0,Vancouver Canucks,3.7
 2023020890,2024-02-22,8475780,C. Wagner,Colorado Avalanche,0,0,0,1,0,0,469,0,0,0,0.0,0.0,401.5,0.0,3.5,Detroit Red Wings,2.9
@@ -24448,6 +24461,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8475842,S. Carrick,Buffalo Sabres,0,0,0,0,1,0,673,0,0,0,0.0,0.0,575.5,0.0,1.1,Vancouver Canucks,4.0
 2026020499,2026-12-10,8475842,S. Carrick,Buffalo Sabres,0,0,0,3,0,0,534,0,0,0,0.0,0.0,573.8,0.0,1.1,Edmonton Oilers,3.3
 2026020518,2026-12-12,8475842,S. Carrick,Buffalo Sabres,0,0,0,0,0,0,578,0,0,0,0.0,0.0,570.9,0.0,1.4,Anaheim Ducks,4.0
+2026020531,2026-12-14,8475842,S. Carrick,Buffalo Sabres,0,0,0,0,0,0,396,0,0,0,0.0,0.0,588.7,0.0,1.2,Ottawa Senators,2.3
 2023020005,2023-10-11,8475848,B. Gallagher,Montréal Canadiens,0,0,0,1,0,0,754,0,0,0,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,0.0
 2023020024,2023-10-14,8475848,B. Gallagher,Montréal Canadiens,0,0,0,0,0,0,610,0,0,0,0.0,0.0,754.0,0.0,1.0,Chicago Blackhawks,2.5
 2023020041,2023-10-17,8475848,B. Gallagher,Montréal Canadiens,0,0,0,0,0,0,872,0,0,0,0.0,0.0,682.0,0.0,0.5,Minnesota Wild,3.5
@@ -24708,6 +24722,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020329,2026-11-15,8475848,B. Gallagher,Vancouver Canucks,0,1,0,2,0,0,601,0,0,0,0.0,0.0,627.3,0.0,1.7,Vegas Golden Knights,2.5
 2026020332,2026-11-16,8475848,B. Gallagher,Vancouver Canucks,0,0,0,0,1,0,658,0,0,0,0.0,0.0,622.4,0.0,1.7,Utah Mammoth,3.7
 2026020357,2026-11-19,8475848,B. Gallagher,Vancouver Canucks,0,0,0,0,0,0,182,0,0,0,0.0,0.0,632.8,0.0,1.6,Seattle Kraken,4.3
+2026020535,2026-12-14,8475848,B. Gallagher,Vancouver Canucks,0,0,0,0,0,0,653,0,0,0,0.0,0.0,588.1,0.0,1.4,San Jose Sharks,4.6
 2023020004,2023-10-11,8475855,J. Fast,Carolina Hurricanes,0,1,0,1,0,0,845,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,0.0
 2023020032,2023-10-14,8475855,J. Fast,Carolina Hurricanes,0,0,0,2,0,2,822,0,0,0,0.0,0.0,845.0,0.0,1.0,Los Angeles Kings,5.0
 2023020034,2023-10-15,8475855,J. Fast,Carolina Hurricanes,0,0,0,0,1,0,778,0,0,0,0.0,0.0,833.5,0.0,1.5,Anaheim Ducks,4.0
@@ -27015,6 +27030,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8476389,V. Trocheck,Utah Mammoth,0,0,0,2,0,0,1288,0,0,0,0.5,0.0,1250.2,0.0,2.6,Los Angeles Kings,3.0
 2026020507,2026-12-10,8476389,V. Trocheck,Utah Mammoth,0,0,0,0,2,0,1123,0,0,0,0.5,0.0,1232.1,0.0,2.6,St. Louis Blues,3.4
 2026020522,2026-12-12,8476389,V. Trocheck,Utah Mammoth,1,0,0,3,0,0,854,0,0,1,0.4,0.0,1210.0,0.0,2.4,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8476389,V. Trocheck,Utah Mammoth,0,0,0,5,0,0,1094,0,0,0,0.4,0.0,1172.4,0.0,2.5,Colorado Avalanche,1.8
 2024020157,2024-10-30,8476391,T. Tynan,Colorado Avalanche,0,0,0,1,0,0,516,0,0,0,0.0,0.0,0.0,0.0,0.0,Tampa Bay Lightning,2.8
 2024020182,2024-11-02,8476391,T. Tynan,Colorado Avalanche,0,0,0,0,2,0,495,0,0,0,0.0,0.0,516.0,0.0,1.0,Nashville Predators,3.6
 2024020202,2024-11-05,8476391,T. Tynan,Colorado Avalanche,0,0,0,1,0,0,452,0,0,0,0.0,0.0,505.5,0.0,0.5,Seattle Kraken,3.0
@@ -27516,6 +27532,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8476393,N. Cousins,Ottawa Senators,1,0,0,1,1,2,858,0,0,1,0.2,0.0,668.5,0.0,2.6,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8476393,N. Cousins,Ottawa Senators,0,0,0,1,2,0,539,0,0,0,0.3,0.0,674.4,0.0,2.4,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8476393,N. Cousins,Ottawa Senators,0,0,0,2,0,0,490,0,0,0,0.2,0.0,640.1,0.0,2.0,Edmonton Oilers,3.2
+2026020531,2026-12-14,8476393,N. Cousins,Ottawa Senators,0,0,0,0,0,0,599,0,0,0,0.2,0.0,615.9,0.0,2.0,Buffalo Sabres,2.7
 2023020007,2023-10-11,8476399,B. Coleman,Calgary Flames,0,0,0,0,1,0,989,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,0.0
 2023020025,2023-10-14,8476399,B. Coleman,Calgary Flames,0,0,0,1,0,2,828,0,0,0,0.0,0.0,989.0,0.0,0.0,Pittsburgh Penguins,2.0
 2023020039,2023-10-16,8476399,B. Coleman,Calgary Flames,0,0,0,1,0,0,968,0,0,0,0.0,0.0,908.5,0.0,0.5,Washington Capitals,4.0
@@ -28180,6 +28197,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020440,2026-12-01,8476422,M. Reilly,Colorado Avalanche,0,0,0,0,0,0,716,0,0,0,0.0,0.0,778.0,0.0,2.0,Boston Bruins,3.2
 2026020450,2026-12-03,8476422,M. Reilly,Colorado Avalanche,0,0,0,1,0,0,681,0,0,0,0.0,0.0,787.4,0.0,1.9,Detroit Red Wings,2.6
 2026020482,2026-12-07,8476422,M. Reilly,Colorado Avalanche,0,0,0,0,1,0,719,0,0,0,0.0,0.0,755.4,0.0,1.7,New York Islanders,2.8
+2026020534,2026-12-14,8476422,M. Reilly,Colorado Avalanche,0,0,0,1,0,0,768,0,0,0,0.0,0.0,729.4,0.0,1.5,Utah Mammoth,3.8
 2024020902,2025-02-22,8476425,J. LaBate,Columbus Blue Jackets,0,0,0,3,0,5,439,0,0,0,0.0,0.0,0.0,0.0,0.0,Chicago Blackhawks,3.5
 2024020924,2025-02-25,8476425,J. LaBate,Columbus Blue Jackets,0,0,0,2,1,0,594,0,0,0,0.0,0.0,439.0,0.0,3.0,Dallas Stars,2.6
 2024020935,2025-02-27,8476425,J. LaBate,Columbus Blue Jackets,0,1,0,1,3,0,585,0,0,0,0.0,0.0,516.5,0.0,2.5,Detroit Red Wings,2.7
@@ -29781,6 +29799,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8476454,R. Nugent-Hopkins,Edmonton Oilers,0,0,0,0,1,0,1087,0,0,0,0.1,0.0,1087.9,0.0,0.2,Washington Capitals,3.9
 2026020499,2026-12-10,8476454,R. Nugent-Hopkins,Edmonton Oilers,0,1,0,1,0,0,1038,0,0,0,0.0,0.0,1079.6,0.0,0.2,Buffalo Sabres,2.8
 2026020520,2026-12-12,8476454,R. Nugent-Hopkins,Edmonton Oilers,1,0,0,0,1,0,1067,0,0,1,0.0,0.0,1066.3,0.0,0.2,Ottawa Senators,2.8
+2026020533,2026-12-14,8476454,R. Nugent-Hopkins,Edmonton Oilers,0,0,0,0,2,0,1140,0,0,0,0.1,0.0,1133.2,0.0,0.2,Montréal Canadiens,3.1
 2025020003,2025-10-07,8476455,G. Landeskog,Colorado Avalanche,0,0,0,1,0,0,672,0,0,0,0.0,0.0,0.0,0.0,0.0,Los Angeles Kings,2.1
 2025020018,2025-10-09,8476455,G. Landeskog,Colorado Avalanche,0,0,0,3,1,2,863,0,0,0,0.0,0.0,672.0,0.0,1.0,Utah Mammoth,0.0
 2025020034,2025-10-11,8476455,G. Landeskog,Colorado Avalanche,0,0,0,5,0,0,974,0,0,0,0.0,0.0,767.5,0.0,2.0,Dallas Stars,4.0
@@ -29890,6 +29909,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8476455,G. Landeskog,Colorado Avalanche,0,1,0,1,1,0,1148,0,0,0,0.5,0.0,1008.1,0.0,1.0,New York Rangers,2.2
 2026020482,2026-12-07,8476455,G. Landeskog,Colorado Avalanche,0,1,0,0,0,0,1215,0,0,0,0.3,0.0,1031.3,0.0,1.0,New York Islanders,2.8
 2026020524,2026-12-12,8476455,G. Landeskog,Colorado Avalanche,0,0,0,1,0,2,721,0,0,0,0.2,0.0,1065.4,0.0,0.6,Washington Capitals,3.2
+2026020534,2026-12-14,8476455,G. Landeskog,Colorado Avalanche,0,0,0,1,0,0,1194,0,0,0,0.2,0.0,1035.2,0.0,0.6,Utah Mammoth,3.8
 2023020007,2023-10-11,8476456,J. Huberdeau,Calgary Flames,0,2,0,1,0,0,1111,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,0.0
 2023020025,2023-10-14,8476456,J. Huberdeau,Calgary Flames,1,0,0,1,0,0,1105,0,0,1,0.0,0.0,1111.0,0.0,1.0,Pittsburgh Penguins,2.0
 2023020039,2023-10-16,8476456,J. Huberdeau,Calgary Flames,0,0,0,1,1,2,1063,0,0,0,0.5,0.0,1108.0,0.0,1.0,Washington Capitals,4.0
@@ -31448,6 +31468,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8476461,S. Couturier,Philadelphia Flyers,0,0,0,1,0,0,916,0,0,0,0.1,0.0,878.2,0.0,0.7,New York Islanders,2.7
 2026020473,2026-12-05,8476461,S. Couturier,Philadelphia Flyers,0,0,0,4,0,0,1069,0,0,0,0.1,0.0,884.6,0.0,0.8,Minnesota Wild,2.7
 2026020511,2026-12-11,8476461,S. Couturier,Philadelphia Flyers,0,0,0,0,0,0,841,0,0,0,0.1,0.0,898.0,0.0,1.1,Calgary Flames,3.6
+2026020532,2026-12-14,8476461,S. Couturier,Philadelphia Flyers,0,0,0,0,2,0,966,0,0,0,0.1,0.0,886.4,0.0,1.0,Florida Panthers,2.7
 2023020012,2023-10-12,8476462,D. Hamilton,New Jersey Devils,1,0,0,1,0,0,1210,0,0,1,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,0.0
 2023020017,2023-10-13,8476462,D. Hamilton,New Jersey Devils,1,1,0,1,2,2,1330,0,0,1,1.0,0.0,1210.0,0.0,1.0,Arizona Coyotes,0.0
 2023020036,2023-10-16,8476462,D. Hamilton,New Jersey Devils,0,1,0,1,0,0,1508,0,0,0,1.0,0.0,1270.0,0.0,1.0,Florida Panthers,4.0
@@ -32129,6 +32150,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8476467,J. Oleksiak,Vancouver Canucks,0,0,0,1,3,0,962,0,0,0,0.0,0.0,1065.0,0.0,0.9,Washington Capitals,3.9
 2026020508,2026-12-10,8476467,J. Oleksiak,Vancouver Canucks,0,0,0,1,2,0,1224,0,0,0,0.0,0.0,1060.9,0.0,0.8,Nashville Predators,2.9
 2026020525,2026-12-12,8476467,J. Oleksiak,Vancouver Canucks,0,0,0,0,0,0,359,0,0,0,0.0,0.0,1116.1,0.0,0.9,Los Angeles Kings,2.6
+2026020535,2026-12-14,8476467,J. Oleksiak,Vancouver Canucks,0,0,0,0,0,2,1022,0,0,0,0.0,0.0,1063.5,0.0,0.7,San Jose Sharks,4.6
 2023020009,2023-10-11,8476468,J. Miller,Vancouver Canucks,1,3,0,3,1,2,1207,0,0,1,0.0,0.0,0.0,0.0,0.0,Edmonton Oilers,0.0
 2023020029,2023-10-14,8476468,J. Miller,Vancouver Canucks,0,0,0,10,1,0,1364,0,0,0,1.0,0.0,1207.0,0.0,3.0,Edmonton Oilers,8.0
 2023020042,2023-10-17,8476468,J. Miller,Vancouver Canucks,0,0,0,2,0,0,1301,0,0,0,0.5,0.0,1285.5,0.0,6.5,Philadelphia Flyers,3.5
@@ -32881,6 +32903,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8476473,C. Murphy,Edmonton Oilers,0,0,0,0,0,2,1317,0,0,0,0.0,0.0,1213.5,0.0,1.2,Washington Capitals,3.9
 2026020499,2026-12-10,8476473,C. Murphy,Edmonton Oilers,0,0,0,0,6,0,1199,0,0,0,0.0,0.0,1208.8,0.0,1.2,Buffalo Sabres,2.8
 2026020520,2026-12-12,8476473,C. Murphy,Edmonton Oilers,0,0,0,1,2,0,1215,0,0,0,0.0,0.0,1192.9,0.0,1.2,Ottawa Senators,2.8
+2026020533,2026-12-14,8476473,C. Murphy,Edmonton Oilers,0,0,0,1,2,0,1179,0,0,0,0.0,0.0,1201.6,0.0,1.2,Montréal Canadiens,3.1
 2023020004,2023-10-11,8476474,S. Noesen,Carolina Hurricanes,0,0,0,3,0,0,719,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,0.0
 2023020032,2023-10-14,8476474,S. Noesen,Carolina Hurricanes,0,0,0,0,0,0,645,0,0,0,0.0,0.0,719.0,0.0,3.0,Los Angeles Kings,5.0
 2023020034,2023-10-15,8476474,S. Noesen,Carolina Hurricanes,0,0,0,0,0,2,582,0,0,0,0.0,0.0,682.0,0.0,1.5,Anaheim Ducks,4.0
@@ -33379,6 +33402,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8476479,P. Danault,Montréal Canadiens,0,0,0,1,1,2,1072,0,0,0,0.2,0.0,1012.5,0.0,1.1,Florida Panthers,2.6
 2026020500,2026-12-10,8476479,P. Danault,Montréal Canadiens,0,0,0,1,1,0,1011,0,0,0,0.1,0.0,1032.6,0.0,1.1,Anaheim Ducks,3.8
 2026020515,2026-12-12,8476479,P. Danault,Montréal Canadiens,1,0,0,0,1,0,804,0,0,1,0.1,0.0,1013.6,0.0,1.2,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8476479,P. Danault,Montréal Canadiens,0,0,0,0,0,0,918,0,0,0,0.1,0.0,984.8,0.0,1.2,Edmonton Oilers,3.0
 2023020007,2023-10-11,8476480,V. Namestnikov,Winnipeg Jets,0,0,0,1,0,0,597,0,0,0,0.0,0.0,0.0,0.0,0.0,Calgary Flames,0.0
 2023020020,2023-10-14,8476480,V. Namestnikov,Winnipeg Jets,0,0,0,1,1,0,657,0,0,0,0.0,0.0,597.0,0.0,1.0,Florida Panthers,2.0
 2023020045,2023-10-17,8476480,V. Namestnikov,Winnipeg Jets,0,1,0,3,1,0,979,0,0,0,0.0,0.0,627.0,0.0,1.0,Los Angeles Kings,5.0
@@ -34504,6 +34528,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8476624,B. Goodrow,San Jose Sharks,0,0,0,2,1,0,839,0,0,0,0.0,0.0,684.7,0.0,2.6,New York Rangers,2.2
 2026020460,2026-12-04,8476624,B. Goodrow,San Jose Sharks,0,0,0,2,1,2,594,0,0,0,0.0,0.0,718.8,0.0,2.4,New York Islanders,2.7
 2026020513,2026-12-11,8476624,B. Goodrow,San Jose Sharks,0,0,0,2,2,0,516,0,0,0,0.0,0.0,742.6,0.0,2.5,Los Angeles Kings,2.6
+2026020535,2026-12-14,8476624,B. Goodrow,San Jose Sharks,0,0,0,3,0,0,673,0,0,0,0.0,0.0,733.4,0.0,2.3,Vancouver Canucks,4.2
 2023020013,2023-10-12,8476792,T. Krug,St. Louis Blues,0,0,0,0,4,0,1355,0,0,0,0.0,0.0,0.0,0.0,0.0,Dallas Stars,0.0
 2023020028,2023-10-14,8476792,T. Krug,St. Louis Blues,0,0,0,0,1,0,1404,0,0,0,0.0,0.0,1355.0,0.0,0.0,Seattle Kraken,3.5
 2023020057,2023-10-19,8476792,T. Krug,St. Louis Blues,0,0,0,0,3,0,1151,0,0,0,0.0,0.0,1379.5,0.0,0.0,Arizona Coyotes,2.0
@@ -37234,6 +37259,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020299,2026-11-12,8476875,M. Matheson,Montréal Canadiens,0,1,0,0,3,0,1271,0,0,0,0.1,0.0,1408.9,0.0,0.6,Boston Bruins,2.3
 2026020500,2026-12-10,8476875,M. Matheson,Montréal Canadiens,0,0,0,1,4,0,1446,0,0,0,0.1,0.0,1397.5,0.0,0.5,Anaheim Ducks,3.8
 2026020515,2026-12-12,8476875,M. Matheson,Montréal Canadiens,0,0,0,0,3,0,1394,0,0,0,0.1,0.0,1412.0,0.0,0.6,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8476875,M. Matheson,Montréal Canadiens,0,0,0,0,2,0,1439,0,0,0,0.1,0.0,1400.7,0.0,0.6,Edmonton Oilers,3.0
 2023020010,2023-10-12,8476878,Z. Girgensons,Buffalo Sabres,0,0,0,2,0,0,528,0,0,0,0.0,0.0,0.0,0.0,0.0,New York Rangers,0.0
 2023020027,2023-10-14,8476878,Z. Girgensons,Buffalo Sabres,0,0,0,0,0,0,607,0,0,0,0.0,0.0,528.0,0.0,2.0,New York Islanders,0.0
 2023020040,2023-10-17,8476878,Z. Girgensons,Buffalo Sabres,1,0,0,0,1,5,551,0,0,1,0.0,0.0,567.5,0.0,1.0,Tampa Bay Lightning,4.666666666666667
@@ -38836,6 +38862,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8476885,J. Trouba,San Jose Sharks,0,0,0,2,2,2,1227,0,0,0,0.0,0.0,1269.8,0.0,1.2,New York Rangers,2.2
 2026020460,2026-12-04,8476885,J. Trouba,San Jose Sharks,0,0,0,5,4,0,1207,0,0,0,0.0,0.0,1288.4,0.0,1.3,New York Islanders,2.7
 2026020513,2026-12-11,8476885,J. Trouba,San Jose Sharks,0,1,0,4,1,0,954,0,0,0,0.0,0.0,1293.6,0.0,1.8,Los Angeles Kings,2.6
+2026020535,2026-12-14,8476885,J. Trouba,San Jose Sharks,0,0,0,1,0,0,1391,0,0,0,0.0,0.0,1266.1,0.0,1.9,Vancouver Canucks,4.2
 2023020001,2023-10-10,8476887,F. Forsberg,Nashville Predators,0,2,0,1,0,0,1251,0,0,0,0.0,0.0,0.0,0.0,0.0,Tampa Bay Lightning,0.0
 2023020015,2023-10-12,8476887,F. Forsberg,Nashville Predators,0,0,0,2,0,2,1232,0,0,0,0.0,0.0,1251.0,0.0,1.0,Seattle Kraken,4.0
 2023020021,2023-10-14,8476887,F. Forsberg,Nashville Predators,0,1,0,2,0,0,1292,0,0,0,0.0,0.0,1241.5,0.0,1.5,Boston Bruins,1.0
@@ -43272,6 +43299,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8476967,B. Kulak,Colorado Avalanche,0,0,0,0,1,0,1110,0,0,0,0.0,0.0,1130.9,0.0,0.4,New York Rangers,2.2
 2026020482,2026-12-07,8476967,B. Kulak,Colorado Avalanche,0,0,0,0,0,0,1284,0,0,0,0.0,0.0,1118.4,0.0,0.4,New York Islanders,2.8
 2026020524,2026-12-12,8476967,B. Kulak,Colorado Avalanche,0,0,0,0,0,0,980,0,0,0,0.0,0.0,1128.9,0.0,0.3,Washington Capitals,3.2
+2026020534,2026-12-14,8476967,B. Kulak,Colorado Avalanche,0,0,0,0,1,0,1058,0,0,0,0.0,0.0,1119.5,0.0,0.3,Utah Mammoth,3.8
 2023020010,2023-10-12,8476979,E. Gustafsson,New York Rangers,0,0,0,1,2,2,933,0,0,0,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,0.0
 2023020022,2023-10-14,8476979,E. Gustafsson,New York Rangers,1,1,0,0,1,0,1316,0,0,1,0.0,0.0,933.0,0.0,1.0,Columbus Blue Jackets,4.0
 2023020037,2023-10-16,8476979,E. Gustafsson,New York Rangers,0,0,0,0,0,0,942,0,0,0,0.5,0.0,1124.5,0.0,0.5,Arizona Coyotes,3.0
@@ -43702,6 +43730,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8476981,J. Anderson,Montréal Canadiens,0,0,0,1,0,0,830,0,0,0,0.4,0.0,851.3,0.0,2.5,Florida Panthers,2.6
 2026020500,2026-12-10,8476981,J. Anderson,Montréal Canadiens,0,0,0,0,0,5,807,0,0,0,0.4,0.0,847.1,0.0,2.4,Anaheim Ducks,3.8
 2026020515,2026-12-12,8476981,J. Anderson,Montréal Canadiens,0,0,0,1,2,0,935,0,0,0,0.4,0.0,825.2,0.0,2.1,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8476981,J. Anderson,Montréal Canadiens,0,0,0,1,3,0,776,0,0,0,0.4,0.0,824.5,0.0,2.0,Edmonton Oilers,3.0
 2023020016,2023-10-12,8476988,M. Benning,San Jose Sharks,0,0,0,0,0,2,1137,0,0,0,0.0,0.0,0.0,0.0,0.0,Vegas Golden Knights,1.0
 2023020030,2023-10-14,8476988,M. Benning,San Jose Sharks,0,1,0,1,5,2,1306,0,0,0,0.0,0.0,1137.0,0.0,0.0,Colorado Avalanche,2.0
 2023020047,2023-10-17,8476988,M. Benning,San Jose Sharks,0,0,0,0,5,0,1030,0,0,0,0.0,0.0,1221.5,0.0,0.5,Carolina Hurricanes,4.666666666666667
@@ -45072,6 +45101,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020251,2026-11-05,8477220,N. Schmidt,Utah Mammoth,0,1,0,0,0,0,239,0,0,0,0.1,0.0,1172.2,0.0,1.0,Montréal Canadiens,2.8
 2026020507,2026-12-10,8477220,N. Schmidt,Utah Mammoth,0,0,0,3,0,0,1237,0,0,0,0.1,0.0,1073.4,0.0,0.9,St. Louis Blues,3.4
 2026020522,2026-12-12,8477220,N. Schmidt,Utah Mammoth,0,0,0,1,1,0,1127,0,0,0,0.1,0.0,1062.7,0.0,1.1,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8477220,N. Schmidt,Utah Mammoth,0,0,0,2,3,0,1283,0,0,0,0.1,0.0,1073.3,0.0,1.1,Colorado Avalanche,1.8
 2023020002,2023-10-10,8477244,C. Ruhwedel,Pittsburgh Penguins,0,0,0,2,0,0,692,0,0,0,0.0,0.0,0.0,0.0,0.0,Chicago Blackhawks,0.0
 2023020018,2023-10-13,8477244,C. Ruhwedel,Pittsburgh Penguins,0,0,0,1,4,0,856,0,0,0,0.0,0.0,692.0,0.0,2.0,Washington Capitals,0.0
 2023020025,2023-10-14,8477244,C. Ruhwedel,Pittsburgh Penguins,0,0,0,1,1,0,720,0,0,0,0.0,0.0,774.0,0.0,1.5,Calgary Flames,3.0
@@ -45613,6 +45643,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8477346,M. Weegar,Utah Mammoth,0,1,0,2,1,0,1404,0,0,0,0.0,0.0,1320.3,0.0,1.9,Los Angeles Kings,3.0
 2026020507,2026-12-10,8477346,M. Weegar,Utah Mammoth,0,0,0,2,0,0,1279,0,0,0,0.0,0.0,1328.2,0.0,1.9,St. Louis Blues,3.4
 2026020522,2026-12-12,8477346,M. Weegar,Utah Mammoth,0,1,0,2,0,0,1249,0,0,0,0.0,0.0,1341.7,0.0,2.1,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8477346,M. Weegar,Utah Mammoth,0,1,0,3,1,0,1259,0,0,0,0.0,0.0,1341.8,0.0,1.9,Colorado Avalanche,1.8
 2023020001,2023-10-10,8477353,T. Motte,Tampa Bay Lightning,0,0,0,2,1,0,475,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,0.0
 2023020177,2023-11-06,8477353,T. Motte,Tampa Bay Lightning,0,0,0,3,1,0,996,0,0,0,0.0,0.0,475.0,0.0,2.0,Toronto Maple Leafs,3.1
 2023020181,2023-11-07,8477353,T. Motte,Tampa Bay Lightning,0,0,0,1,4,0,944,0,0,0,0.0,0.0,735.5,0.0,2.5,Montréal Canadiens,3.2
@@ -47709,6 +47740,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8477409,C. Verhaeghe,Florida Panthers,0,0,0,1,0,0,938,0,0,0,0.2,0.0,1082.2,0.0,0.7,Montréal Canadiens,3.2
 2026020503,2026-12-10,8477409,C. Verhaeghe,Florida Panthers,1,1,0,2,0,0,1023,0,0,1,0.2,0.0,1060.5,0.0,0.8,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8477409,C. Verhaeghe,Florida Panthers,0,0,0,1,0,0,902,0,0,0,0.3,0.0,1059.8,0.0,0.8,Detroit Red Wings,3.6
+2026020532,2026-12-14,8477409,C. Verhaeghe,Florida Panthers,0,1,0,1,0,0,1082,0,0,0,0.3,0.0,1024.4,0.0,0.9,Philadelphia Flyers,2.7
 2025090003,2026-02-12,8477413,S. Andrighetto,Switzerland Switzerland,0,1,0,0,0,0,905,0,0,0,0.0,0.0,0.0,0.0,0.0,France,0.0
 2025090010,2026-02-13,8477413,S. Andrighetto,Switzerland Switzerland,0,1,0,0,0,0,897,0,0,0,0.0,0.0,905.0,0.0,0.0,Canada,0.0
 2025090015,2026-02-15,8477413,S. Andrighetto,Switzerland Switzerland,0,0,0,0,0,0,883,0,0,0,0.0,0.0,901.0,0.0,0.0,Czechia Czechia,4.0
@@ -49025,6 +49057,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020449,2026-12-03,8477444,A. Burakovsky,Ottawa Senators,0,0,0,0,0,0,652,0,0,0,0.0,0.0,658.2,0.0,0.4,New Jersey Devils,3.2
 2026020501,2026-12-10,8477444,A. Burakovsky,Ottawa Senators,1,0,0,0,0,0,715,0,0,1,0.0,0.0,633.1,0.0,0.4,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8477444,A. Burakovsky,Ottawa Senators,0,0,0,1,1,0,1064,0,0,0,0.1,0.0,615.1,0.0,0.3,Edmonton Oilers,3.2
+2026020531,2026-12-14,8477444,A. Burakovsky,Ottawa Senators,0,0,0,0,0,0,638,0,0,0,0.1,0.0,642.6,0.0,0.4,Buffalo Sabres,2.7
 2023020053,2023-10-19,8477446,M. McCarron,Nashville Predators,0,1,0,2,0,0,576,0,0,0,0.0,0.0,0.0,0.0,0.0,New York Rangers,2.3333333333333335
 2023020074,2023-10-21,8477446,M. McCarron,Nashville Predators,0,0,0,4,1,0,716,0,0,0,0.0,0.0,576.0,0.0,2.0,San Jose Sharks,3.5
 2023020095,2023-10-24,8477446,M. McCarron,Nashville Predators,0,0,0,3,1,0,506,0,0,0,0.0,0.0,646.0,0.0,3.0,Vancouver Canucks,2.6
@@ -49769,6 +49802,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8477450,J. Dickinson,Edmonton Oilers,0,0,0,2,3,0,758,0,0,0,0.0,0.0,775.8,0.0,1.1,Washington Capitals,3.9
 2026020499,2026-12-10,8477450,J. Dickinson,Edmonton Oilers,0,0,0,4,2,0,786,0,0,0,0.0,0.0,782.7,0.0,1.2,Buffalo Sabres,2.8
 2026020520,2026-12-12,8477450,J. Dickinson,Edmonton Oilers,0,0,0,3,0,0,852,0,0,0,0.0,0.0,784.3,0.0,1.6,Ottawa Senators,2.8
+2026020533,2026-12-14,8477450,J. Dickinson,Edmonton Oilers,0,0,0,4,1,0,781,0,0,0,0.0,0.0,795.1,0.0,1.7,Montréal Canadiens,3.1
 2023020014,2023-10-12,8477451,R. Hartman,Minnesota Wild,0,0,0,0,3,2,1076,0,0,0,0.0,0.0,0.0,0.0,0.0,Florida Panthers,0.0
 2023020026,2023-10-14,8477451,R. Hartman,Minnesota Wild,1,0,0,5,0,0,1052,0,0,1,0.0,0.0,1076.0,0.0,0.0,Toronto Maple Leafs,5.0
 2023020041,2023-10-17,8477451,R. Hartman,Minnesota Wild,0,0,0,0,0,2,1118,0,0,0,0.5,0.0,1064.0,0.0,2.5,Montréal Canadiens,3.5
@@ -50685,6 +50719,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8477476,A. Lehkonen,Colorado Avalanche,1,1,0,1,1,0,1156,0,0,1,0.7,0.0,1159.4,0.0,0.6,New York Rangers,2.2
 2026020482,2026-12-07,8477476,A. Lehkonen,Colorado Avalanche,0,0,0,1,2,0,1241,0,0,0,0.7,0.0,1161.8,0.0,0.7,New York Islanders,2.8
 2026020524,2026-12-12,8477476,A. Lehkonen,Colorado Avalanche,0,0,0,0,0,2,812,0,0,0,0.6,0.0,1158.1,0.0,0.7,Washington Capitals,3.2
+2026020534,2026-12-14,8477476,A. Lehkonen,Colorado Avalanche,0,1,0,1,0,2,1249,0,0,0,0.5,0.0,1125.9,0.0,0.5,Utah Mammoth,3.8
 2023020003,2023-10-10,8477478,W. Carrier,Vegas Golden Knights,0,0,0,2,0,2,309,0,0,0,0.0,0.0,0.0,0.0,0.0,Seattle Kraken,0.0
 2023020048,2023-10-17,8477478,W. Carrier,Vegas Golden Knights,0,0,0,5,0,0,700,0,0,0,0.0,0.0,309.0,0.0,2.0,Dallas Stars,1.0
 2023020058,2023-10-19,8477478,W. Carrier,Vegas Golden Knights,0,0,0,3,0,0,724,0,0,0,0.0,0.0,504.5,0.0,3.5,Winnipeg Jets,4.666666666666667
@@ -51833,6 +51868,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8477493,A. Barkov,Florida Panthers,0,1,0,1,0,0,1329,0,0,0,0.2,0.0,1052.9,0.0,0.2,Montréal Canadiens,3.2
 2026020503,2026-12-10,8477493,A. Barkov,Florida Panthers,1,1,0,0,1,0,1248,0,0,1,0.2,0.0,1069.3,0.0,0.3,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8477493,A. Barkov,Florida Panthers,0,1,0,0,0,0,1371,0,0,0,0.2,0.0,1101.7,0.0,0.2,Detroit Red Wings,3.6
+2026020532,2026-12-14,8477493,A. Barkov,Florida Panthers,0,1,0,2,0,0,1092,0,0,0,0.2,0.0,1144.0,0.0,0.2,Philadelphia Flyers,2.7
 2023020008,2023-10-11,8477494,J. Drouin,Colorado Avalanche,0,1,0,0,0,2,1037,0,0,0,0.0,0.0,0.0,0.0,0.0,Los Angeles Kings,0.0
 2023020030,2023-10-14,8477494,J. Drouin,Colorado Avalanche,0,0,0,1,0,2,923,0,0,0,0.0,0.0,1037.0,0.0,0.0,San Jose Sharks,4.0
 2023020046,2023-10-17,8477494,J. Drouin,Colorado Avalanche,0,0,0,0,0,0,672,0,0,0,0.0,0.0,980.0,0.0,0.5,Seattle Kraken,2.6666666666666665
@@ -52234,6 +52270,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8477495,S. Jones,Florida Panthers,0,1,0,0,3,2,1565,0,0,0,0.1,0.0,1412.0,0.0,0.9,Montréal Canadiens,3.2
 2026020503,2026-12-10,8477495,S. Jones,Florida Panthers,0,1,0,1,0,0,1353,0,0,0,0.1,0.0,1433.3,0.0,0.6,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8477495,S. Jones,Florida Panthers,1,0,0,1,0,0,1505,0,0,1,0.1,0.0,1433.6,0.0,0.6,Detroit Red Wings,3.6
+2026020532,2026-12-14,8477495,S. Jones,Florida Panthers,1,0,0,3,3,0,1619,0,0,1,0.2,0.0,1440.7,0.0,0.7,Philadelphia Flyers,2.7
 2023020007,2023-10-11,8477496,E. Lindholm,Calgary Flames,1,2,0,1,0,0,1306,0,0,1,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,0.0
 2023020025,2023-10-14,8477496,E. Lindholm,Calgary Flames,0,1,0,0,0,0,1190,0,0,0,1.0,0.0,1306.0,0.0,1.0,Pittsburgh Penguins,2.0
 2023020039,2023-10-16,8477496,E. Lindholm,Calgary Flames,0,0,0,0,0,0,1250,0,0,0,0.5,0.0,1248.0,0.0,0.5,Washington Capitals,4.0
@@ -53018,6 +53055,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8477498,D. Nurse,San Jose Sharks,0,0,0,1,1,0,1088,0,0,0,0.0,0.0,1274.9,0.0,2.0,New York Rangers,2.2
 2026020460,2026-12-04,8477498,D. Nurse,San Jose Sharks,0,1,0,2,2,0,1512,0,0,0,0.0,0.0,1262.3,0.0,2.0,New York Islanders,2.7
 2026020513,2026-12-11,8477498,D. Nurse,San Jose Sharks,0,0,0,0,1,0,991,0,0,0,0.0,0.0,1297.1,0.0,2.0,Los Angeles Kings,2.6
+2026020535,2026-12-14,8477498,D. Nurse,San Jose Sharks,0,0,0,2,1,0,1359,0,0,0,0.0,0.0,1255.8,0.0,1.6,Vancouver Canucks,4.2
 2023020312,2023-11-25,8477499,R. Ristolainen,Philadelphia Flyers,0,0,0,4,2,2,1069,0,0,0,0.0,0.0,0.0,0.0,0.0,New York Islanders,3.7
 2023020328,2023-11-28,8477499,R. Ristolainen,Philadelphia Flyers,0,0,0,1,1,0,954,0,0,0,0.0,0.0,1069.0,0.0,4.0,Carolina Hurricanes,3.0
 2023020344,2023-11-30,8477499,R. Ristolainen,Philadelphia Flyers,0,0,0,1,2,2,909,0,0,0,0.0,0.0,1011.5,0.0,2.5,New Jersey Devils,3.7
@@ -53187,6 +53225,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8477499,R. Ristolainen,Philadelphia Flyers,0,0,0,0,1,0,1066,0,0,0,0.2,0.0,1108.8,0.0,1.4,New York Islanders,2.7
 2026020473,2026-12-05,8477499,R. Ristolainen,Philadelphia Flyers,0,0,0,6,1,2,1358,0,0,0,0.2,0.0,1105.0,0.0,1.1,Minnesota Wild,2.7
 2026020511,2026-12-11,8477499,R. Ristolainen,Philadelphia Flyers,0,0,0,1,0,0,1197,0,0,0,0.2,0.0,1115.7,0.0,1.6,Calgary Flames,3.6
+2026020532,2026-12-14,8477499,R. Ristolainen,Philadelphia Flyers,0,0,0,2,1,2,1296,0,0,0,0.2,0.0,1136.7,0.0,1.4,Florida Panthers,2.7
 2023020027,2023-10-14,8477500,B. Horvat,New York Islanders,0,0,0,2,0,2,1258,0,0,0,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,5.0
 2023020043,2023-10-17,8477500,B. Horvat,New York Islanders,0,0,0,2,0,0,1115,0,0,0,0.0,0.0,1258.0,0.0,2.0,Arizona Coyotes,2.5
 2023020064,2023-10-20,8477500,B. Horvat,New York Islanders,2,0,0,1,2,0,1247,0,0,1,0.0,0.0,1186.5,0.0,2.0,New Jersey Devils,3.3333333333333335
@@ -54427,6 +54466,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8477505,A. Wennberg,San Jose Sharks,1,2,0,3,0,2,1019,0,0,1,0.2,0.0,1163.6,0.0,0.6,New York Rangers,2.2
 2026020460,2026-12-04,8477505,A. Wennberg,San Jose Sharks,0,0,0,0,1,0,1101,0,0,0,0.3,0.0,1166.6,0.0,0.9,New York Islanders,2.7
 2026020513,2026-12-11,8477505,A. Wennberg,San Jose Sharks,0,0,0,1,0,2,760,0,0,0,0.3,0.0,1138.4,0.0,0.8,Los Angeles Kings,2.6
+2026020535,2026-12-14,8477505,A. Wennberg,San Jose Sharks,0,0,0,0,1,0,1061,0,0,0,0.3,0.0,1082.3,0.0,0.9,Vancouver Canucks,4.2
 2023020027,2023-10-14,8477506,R. Pulock,New York Islanders,0,1,0,1,4,0,1372,0,0,0,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,5.0
 2023020043,2023-10-17,8477506,R. Pulock,New York Islanders,0,0,0,1,1,0,1514,0,0,0,0.0,0.0,1372.0,0.0,1.0,Arizona Coyotes,2.5
 2023020064,2023-10-20,8477506,R. Pulock,New York Islanders,0,0,0,6,1,0,1617,0,0,0,0.0,0.0,1443.0,0.0,1.0,New Jersey Devils,3.3333333333333335
@@ -56664,6 +56704,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020389,2026-11-25,8477903,G. Hathaway,Florida Panthers,0,0,0,5,2,0,644,0,0,0,0.0,0.0,607.4,0.0,4.8,Ottawa Senators,2.6
 2026020406,2026-11-27,8477903,G. Hathaway,Florida Panthers,0,0,0,1,0,0,326,0,0,0,0.0,0.0,633.3,0.0,5.3,Washington Capitals,4.9
 2026020521,2026-12-12,8477903,G. Hathaway,Florida Panthers,0,1,0,5,1,0,516,0,0,0,0.0,0.0,594.2,0.0,4.7,Detroit Red Wings,3.6
+2026020532,2026-12-14,8477903,G. Hathaway,Florida Panthers,0,0,0,6,1,2,650,0,0,0,0.0,0.0,585.0,0.0,4.6,Philadelphia Flyers,2.7
 2023020014,2023-10-12,8477919,F. Gaudreau,Minnesota Wild,0,0,0,0,0,0,936,0,0,0,0.0,0.0,0.0,0.0,0.0,Florida Panthers,0.0
 2023020026,2023-10-14,8477919,F. Gaudreau,Minnesota Wild,0,0,0,1,0,0,591,0,0,0,0.0,0.0,936.0,0.0,0.0,Toronto Maple Leafs,5.0
 2023020041,2023-10-17,8477919,F. Gaudreau,Minnesota Wild,0,0,0,0,0,0,1082,0,0,0,0.0,0.0,763.5,0.0,0.5,Montréal Canadiens,3.5
@@ -57280,6 +57321,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8477932,A. Ekblad,Florida Panthers,0,1,0,0,1,0,1407,0,0,0,0.2,0.0,1290.9,0.0,0.9,Montréal Canadiens,3.2
 2026020503,2026-12-10,8477932,A. Ekblad,Florida Panthers,0,0,0,0,1,2,1352,0,0,0,0.2,0.0,1293.5,0.0,0.8,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8477932,A. Ekblad,Florida Panthers,0,0,0,0,0,4,1359,0,0,0,0.2,0.0,1310.8,0.0,0.8,Detroit Red Wings,3.6
+2026020532,2026-12-14,8477932,A. Ekblad,Florida Panthers,0,0,0,3,0,2,1391,0,0,0,0.2,0.0,1310.0,0.0,0.5,Philadelphia Flyers,2.7
 2023020014,2023-10-12,8477933,S. Reinhart,Florida Panthers,0,0,0,0,0,0,1375,0,0,0,0.0,0.0,0.0,0.0,0.0,Minnesota Wild,0.0
 2023020020,2023-10-14,8477933,S. Reinhart,Florida Panthers,1,1,0,0,1,0,1246,0,0,1,0.0,0.0,1375.0,0.0,0.0,Winnipeg Jets,5.0
 2023020036,2023-10-16,8477933,S. Reinhart,Florida Panthers,2,0,0,0,3,0,1175,0,0,1,0.5,0.0,1310.5,0.0,0.0,New Jersey Devils,3.0
@@ -57549,6 +57591,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8477933,S. Reinhart,Florida Panthers,1,0,0,1,0,2,1352,0,0,1,0.2,0.0,1200.1,0.0,1.3,Montréal Canadiens,3.2
 2026020503,2026-12-10,8477933,S. Reinhart,Florida Panthers,0,0,0,0,1,2,1250,0,0,0,0.2,0.0,1197.3,0.0,1.2,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8477933,S. Reinhart,Florida Panthers,1,0,0,0,2,0,1428,0,0,1,0.1,0.0,1219.0,0.0,1.2,Detroit Red Wings,3.6
+2026020532,2026-12-14,8477933,S. Reinhart,Florida Panthers,0,0,0,0,0,0,1253,0,0,0,0.2,0.0,1237.9,0.0,1.1,Philadelphia Flyers,2.7
 2023020009,2023-10-11,8477934,L. Draisaitl,Edmonton Oilers,1,0,0,1,0,4,1256,0,0,1,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,0.0
 2023020029,2023-10-14,8477934,L. Draisaitl,Edmonton Oilers,1,1,0,1,0,2,1526,0,0,1,1.0,0.0,1256.0,0.0,1.0,Vancouver Canucks,1.0
 2023020044,2023-10-17,8477934,L. Draisaitl,Edmonton Oilers,2,2,0,1,0,0,1260,0,0,1,1.0,0.0,1391.0,0.0,1.0,Nashville Predators,2.6666666666666665
@@ -57813,6 +57856,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8477934,L. Draisaitl,Edmonton Oilers,1,1,0,0,1,0,1333,0,0,1,0.8,0.0,1395.7,0.0,0.6,Washington Capitals,3.9
 2026020499,2026-12-10,8477934,L. Draisaitl,Edmonton Oilers,1,1,0,0,0,0,1349,0,0,1,0.9,0.0,1400.4,0.0,0.6,Buffalo Sabres,2.8
 2026020520,2026-12-12,8477934,L. Draisaitl,Edmonton Oilers,0,0,0,0,0,2,1270,0,0,0,0.8,0.0,1424.2,0.0,0.6,Ottawa Senators,2.8
+2026020533,2026-12-14,8477934,L. Draisaitl,Edmonton Oilers,0,1,0,2,0,0,1452,0,0,0,0.7,0.0,1425.9,0.0,0.5,Montréal Canadiens,3.1
 2023020130,2023-10-30,8477935,S. Bennett,Florida Panthers,0,0,0,2,0,0,474,0,0,0,0.0,0.0,0.0,0.0,0.0,Boston Bruins,1.5
 2023020222,2023-11-12,8477935,S. Bennett,Florida Panthers,0,0,0,1,2,4,1011,0,0,0,0.0,0.0,474.0,0.0,2.0,Chicago Blackhawks,3.6
 2023020237,2023-11-14,8477935,S. Bennett,Florida Panthers,0,0,0,1,0,2,911,0,0,0,0.0,0.0,742.5,0.0,1.5,San Jose Sharks,4.7
@@ -58073,6 +58117,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8477935,S. Bennett,Florida Panthers,0,0,0,4,0,0,1030,0,0,0,0.6,0.0,968.4,0.0,1.8,Montréal Canadiens,3.2
 2026020503,2026-12-10,8477935,S. Bennett,Florida Panthers,0,0,0,2,1,0,1113,0,0,0,0.6,0.0,993.8,0.0,2.1,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8477935,S. Bennett,Florida Panthers,0,0,0,0,0,0,1005,0,0,0,0.6,0.0,1010.3,0.0,2.2,Detroit Red Wings,3.6
+2026020532,2026-12-14,8477935,S. Bennett,Florida Panthers,1,0,0,3,0,2,999,0,0,1,0.6,0.0,1001.1,0.0,2.0,Philadelphia Flyers,2.7
 2023020023,2023-10-14,8477938,H. Fleury,Tampa Bay Lightning,0,0,0,2,0,0,608,0,0,0,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,4.0
 2023020133,2023-10-30,8477938,H. Fleury,Tampa Bay Lightning,0,1,0,1,0,0,739,0,0,0,0.0,0.0,608.0,0.0,2.0,Seattle Kraken,3.3333333333333335
 2023020334,2023-11-28,8477938,H. Fleury,Tampa Bay Lightning,0,0,0,0,2,0,803,0,0,0,0.0,0.0,673.5,0.0,1.5,Arizona Coyotes,3.6
@@ -59290,6 +59335,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8477946,D. Larkin,Montréal Canadiens,0,0,0,0,0,2,845,0,0,0,0.1,0.0,1241.9,0.0,0.7,Florida Panthers,2.6
 2026020500,2026-12-10,8477946,D. Larkin,Montréal Canadiens,1,0,0,0,0,0,1243,0,0,1,0.1,0.0,1186.9,0.0,0.6,Anaheim Ducks,3.8
 2026020515,2026-12-12,8477946,D. Larkin,Montréal Canadiens,1,0,0,0,1,2,936,0,0,1,0.2,0.0,1163.3,0.0,0.4,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8477946,D. Larkin,Montréal Canadiens,1,2,0,0,0,0,889,0,0,1,0.3,0.0,1118.7,0.0,0.3,Edmonton Oilers,3.0
 2023020018,2023-10-13,8477947,S. Milano,Washington Capitals,0,0,0,0,0,0,751,0,0,0,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,4.0
 2023020039,2023-10-16,8477947,S. Milano,Washington Capitals,0,1,0,0,0,0,838,0,0,0,0.0,0.0,751.0,0.0,0.0,Calgary Flames,4.0
 2023020049,2023-10-18,8477947,S. Milano,Washington Capitals,0,0,0,0,0,0,702,0,0,0,0.0,0.0,794.5,0.0,0.0,Ottawa Senators,3.0
@@ -59666,6 +59712,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8477948,T. Sanheim,Philadelphia Flyers,0,0,0,1,0,0,1398,0,0,0,0.3,0.0,1287.3,0.0,0.4,New York Islanders,2.7
 2026020473,2026-12-05,8477948,T. Sanheim,Philadelphia Flyers,0,1,0,0,1,0,1490,0,0,0,0.2,0.0,1279.0,0.0,0.5,Minnesota Wild,2.7
 2026020511,2026-12-11,8477948,T. Sanheim,Philadelphia Flyers,0,0,0,2,1,0,1379,0,0,0,0.2,0.0,1278.8,0.0,0.5,Calgary Flames,3.6
+2026020532,2026-12-14,8477948,T. Sanheim,Philadelphia Flyers,0,0,0,0,0,0,1619,0,0,0,0.2,0.0,1290.3,0.0,0.6,Florida Panthers,2.7
 2023020010,2023-10-12,8477949,A. Tuch,Buffalo Sabres,0,0,0,2,0,0,1054,0,0,0,0.0,0.0,0.0,0.0,0.0,New York Rangers,0.0
 2023020027,2023-10-14,8477949,A. Tuch,Buffalo Sabres,0,0,0,1,2,0,974,0,0,0,0.0,0.0,1054.0,0.0,2.0,New York Islanders,0.0
 2023020040,2023-10-17,8477949,A. Tuch,Buffalo Sabres,0,1,0,0,1,2,1188,0,0,0,0.0,0.0,1014.0,0.0,1.5,Tampa Bay Lightning,4.666666666666667
@@ -60388,6 +60435,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020296,2026-11-11,8477951,N. Schmaltz,Utah Mammoth,0,0,0,0,0,0,439,0,0,0,0.3,0.0,1018.7,0.0,0.6,Vegas Golden Knights,2.8
 2026020507,2026-12-10,8477951,N. Schmaltz,Utah Mammoth,1,0,0,1,0,0,951,0,0,1,0.3,0.0,960.6,0.0,0.3,St. Louis Blues,3.4
 2026020522,2026-12-12,8477951,N. Schmaltz,Utah Mammoth,0,2,0,0,0,0,1020,0,0,0,0.3,0.0,949.6,0.0,0.3,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8477951,N. Schmaltz,Utah Mammoth,0,0,0,0,2,0,1027,0,0,0,0.3,0.0,944.7,0.0,0.2,Colorado Avalanche,1.8
 2023020012,2023-10-12,8477952,R. Fabbri,Detroit Red Wings,1,0,0,1,0,0,884,0,0,1,0.0,0.0,0.0,0.0,0.0,New Jersey Devils,0.0
 2023020183,2023-11-07,8477952,R. Fabbri,Detroit Red Wings,0,0,0,0,1,0,762,0,0,0,1.0,0.0,884.0,0.0,1.0,New York Rangers,2.2
 2023020210,2023-11-11,8477952,R. Fabbri,Detroit Red Wings,1,0,0,1,2,4,649,0,0,1,0.5,0.0,823.0,0.0,0.5,Columbus Blue Jackets,3.3
@@ -60743,6 +60791,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8477953,K. Kapanen,Edmonton Oilers,0,0,0,4,0,0,1125,0,0,0,0.2,0.0,1160.9,0.0,1.4,Washington Capitals,3.9
 2026020499,2026-12-10,8477953,K. Kapanen,Edmonton Oilers,0,0,0,3,1,0,1110,0,0,0,0.2,0.0,1176.6,0.0,1.5,Buffalo Sabres,2.8
 2026020520,2026-12-12,8477953,K. Kapanen,Edmonton Oilers,0,0,0,3,1,0,1122,0,0,0,0.2,0.0,1178.1,0.0,1.8,Ottawa Senators,2.8
+2026020533,2026-12-14,8477953,K. Kapanen,Edmonton Oilers,0,0,0,2,1,4,1075,0,0,0,0.1,0.0,1181.3,0.0,1.9,Montréal Canadiens,3.1
 2023020003,2023-10-10,8477955,J. McCann,Seattle Kraken,1,0,0,0,0,2,984,0,0,1,0.0,0.0,0.0,0.0,0.0,Vegas Golden Knights,0.0
 2023020015,2023-10-12,8477955,J. McCann,Seattle Kraken,0,0,0,1,0,0,992,0,0,0,1.0,0.0,984.0,0.0,0.0,Nashville Predators,5.0
 2023020028,2023-10-14,8477955,J. McCann,Seattle Kraken,0,0,0,0,1,0,1064,0,0,0,0.5,0.0,988.0,0.0,0.5,St. Louis Blues,1.0
@@ -63098,6 +63147,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8477989,C. Dvorak,Philadelphia Flyers,0,1,0,0,0,0,1047,0,0,0,0.2,0.0,1022.9,0.0,0.9,New York Islanders,2.7
 2026020473,2026-12-05,8477989,C. Dvorak,Philadelphia Flyers,0,0,0,1,0,0,1122,0,0,0,0.2,0.0,1007.2,0.0,0.8,Minnesota Wild,2.7
 2026020511,2026-12-11,8477989,C. Dvorak,Philadelphia Flyers,0,0,0,0,0,0,866,0,0,0,0.2,0.0,1028.5,0.0,0.9,Calgary Flames,3.6
+2026020532,2026-12-14,8477989,C. Dvorak,Philadelphia Flyers,0,0,0,1,2,2,1071,0,0,0,0.2,0.0,1006.2,0.0,0.8,Florida Panthers,2.7
 2023020619,2024-01-07,8477993,J. Kirkland,Arizona Coyotes,0,0,0,3,1,0,443,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,1.8
 2023020633,2024-01-09,8477993,J. Kirkland,Arizona Coyotes,0,0,0,2,0,0,424,0,0,0,0.0,0.0,443.0,0.0,3.0,Boston Bruins,3.1
 2024020035,2024-10-12,8477993,J. Kirkland,Calgary Flames,0,0,0,6,0,0,739,0,0,0,0.0,0.0,433.5,0.0,2.5,Philadelphia Flyers,3.7
@@ -64185,6 +64235,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8478020,M. Amadio,Ottawa Senators,0,0,0,0,0,0,1104,0,0,0,0.4,0.0,1037.9,0.0,0.8,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8478020,M. Amadio,Ottawa Senators,1,1,0,0,1,0,1107,0,0,1,0.3,0.0,1033.5,0.0,0.7,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8478020,M. Amadio,Ottawa Senators,0,0,0,2,0,0,1225,0,0,0,0.4,0.0,1047.4,0.0,0.6,Edmonton Oilers,3.2
+2026020531,2026-12-14,8478020,M. Amadio,Ottawa Senators,0,0,0,4,0,0,1153,0,0,0,0.4,0.0,1082.3,0.0,0.7,Buffalo Sabres,2.7
 2023020122,2023-10-28,8478021,W. Lagesson,Toronto Maple Leafs,0,0,0,2,0,0,656,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,2.7142857142857144
 2023020139,2023-10-31,8478021,W. Lagesson,Toronto Maple Leafs,0,0,0,1,1,0,674,0,0,0,0.0,0.0,656.0,0.0,2.0,Los Angeles Kings,3.5
 2023020145,2023-11-02,8478021,W. Lagesson,Toronto Maple Leafs,0,1,0,2,4,0,888,0,0,0,0.0,0.0,665.0,0.0,1.5,Boston Bruins,1.5555555555555556
@@ -64570,6 +64621,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8478038,D. Toews,Colorado Avalanche,0,0,0,2,0,0,1608,0,0,0,0.5,0.0,1469.3,0.0,0.4,New York Rangers,2.2
 2026020482,2026-12-07,8478038,D. Toews,Colorado Avalanche,0,0,0,0,2,0,1639,0,0,0,0.4,0.0,1497.5,0.0,0.6,New York Islanders,2.8
 2026020524,2026-12-12,8478038,D. Toews,Colorado Avalanche,0,0,0,0,1,2,1052,0,0,0,0.4,0.0,1485.2,0.0,0.5,Washington Capitals,3.2
+2026020534,2026-12-14,8478038,D. Toews,Colorado Avalanche,1,0,0,3,2,0,1476,0,0,1,0.4,0.0,1446.0,0.0,0.4,Utah Mammoth,3.8
 2023020839,2024-02-15,8478042,V. Arvidsson,Los Angeles Kings,0,0,0,0,1,4,943,0,0,0,0.0,0.0,0.0,0.0,0.0,New Jersey Devils,3.3
 2023020853,2024-02-17,8478042,V. Arvidsson,Los Angeles Kings,0,1,0,1,1,0,1132,0,0,0,0.0,0.0,943.0,0.0,0.0,Boston Bruins,2.5
 2023020865,2024-02-18,8478042,V. Arvidsson,Los Angeles Kings,0,1,0,0,2,0,964,0,0,0,0.0,0.0,1037.5,0.0,0.5,Pittsburgh Penguins,2.3
@@ -65397,6 +65449,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8478047,M. Bunting,Philadelphia Flyers,0,0,0,1,1,0,737,0,0,0,0.1,0.0,658.6,0.0,0.7,New York Islanders,2.7
 2026020473,2026-12-05,8478047,M. Bunting,Philadelphia Flyers,0,0,0,1,0,0,814,0,0,0,0.1,0.0,639.4,0.0,0.8,Minnesota Wild,2.7
 2026020511,2026-12-11,8478047,M. Bunting,Philadelphia Flyers,0,0,0,2,0,0,785,0,0,0,0.1,0.0,659.2,0.0,0.9,Calgary Flames,3.6
+2026020532,2026-12-14,8478047,M. Bunting,Philadelphia Flyers,0,0,0,1,0,0,971,0,0,0,0.1,0.0,669.0,0.0,1.0,Florida Panthers,2.7
 2023020174,2023-11-05,8478051,M. Willman,New Jersey Devils,1,0,0,1,1,0,741,0,0,1,0.0,0.0,0.0,0.0,0.0,Chicago Blackhawks,3.4
 2023020188,2023-11-07,8478051,M. Willman,New Jersey Devils,0,0,0,1,0,0,664,0,0,0,1.0,0.0,741.0,0.0,1.0,Colorado Avalanche,2.8
 2023020245,2023-11-16,8478051,M. Willman,New Jersey Devils,0,0,0,2,0,0,788,0,0,0,0.5,0.0,702.5,0.0,1.0,Pittsburgh Penguins,2.5
@@ -65692,6 +65745,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8478055,G. Forsling,Florida Panthers,0,0,0,0,0,0,1467,0,0,0,0.1,0.0,1288.4,0.0,0.8,Montréal Canadiens,3.2
 2026020503,2026-12-10,8478055,G. Forsling,Florida Panthers,0,0,0,0,3,0,1369,0,0,0,0.0,0.0,1299.0,0.0,0.7,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8478055,G. Forsling,Florida Panthers,1,2,0,2,0,0,1492,0,0,1,0.0,0.0,1316.5,0.0,0.7,Detroit Red Wings,3.6
+2026020532,2026-12-14,8478055,G. Forsling,Florida Panthers,0,0,0,2,0,0,1486,0,0,0,0.1,0.0,1333.6,0.0,0.9,Philadelphia Flyers,2.7
 2024020767,2025-01-23,8478056,C. Bishop,Calgary Flames,0,0,0,0,0,0,326,0,0,0,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,3.6
 2024020784,2025-01-25,8478056,C. Bishop,Calgary Flames,1,0,0,2,0,0,415,0,0,1,0.0,0.0,326.0,0.0,0.0,Minnesota Wild,3.4
 2024020791,2025-01-26,8478056,C. Bishop,Calgary Flames,0,0,0,2,1,0,481,0,0,0,0.5,0.0,370.5,0.0,1.0,Winnipeg Jets,2.2
@@ -66729,6 +66783,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8478133,J. Evans,Montréal Canadiens,0,0,0,4,0,0,1056,0,0,0,0.2,0.0,992.4,0.0,0.4,Florida Panthers,2.6
 2026020500,2026-12-10,8478133,J. Evans,Montréal Canadiens,0,0,0,1,1,0,1028,0,0,0,0.1,0.0,997.2,0.0,0.8,Anaheim Ducks,3.8
 2026020515,2026-12-12,8478133,J. Evans,Montréal Canadiens,0,0,0,0,0,0,1042,0,0,0,0.1,0.0,1006.4,0.0,0.9,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8478133,J. Evans,Montréal Canadiens,0,0,0,1,2,0,1002,0,0,0,0.1,0.0,1036.4,0.0,0.8,Edmonton Oilers,3.0
 2023020014,2023-10-12,8478136,J. Middleton,Minnesota Wild,0,0,0,1,2,2,1043,0,0,0,0.0,0.0,0.0,0.0,0.0,Florida Panthers,0.0
 2023020026,2023-10-14,8478136,J. Middleton,Minnesota Wild,0,1,0,1,2,0,1194,0,0,0,0.0,0.0,1043.0,0.0,1.0,Toronto Maple Leafs,5.0
 2023020041,2023-10-17,8478136,J. Middleton,Minnesota Wild,0,1,0,1,1,0,1187,0,0,0,0.0,0.0,1118.5,0.0,1.0,Montréal Canadiens,3.5
@@ -67097,6 +67152,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8478147,B. Imama,Florida Panthers,0,0,0,1,0,0,377,0,0,0,0.0,0.0,495.1,0.0,3.2,Montréal Canadiens,3.2
 2026020503,2026-12-10,8478147,B. Imama,Florida Panthers,0,0,0,2,0,0,206,0,0,0,0.0,0.0,481.6,0.0,3.1,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8478147,B. Imama,Florida Panthers,0,0,0,3,0,0,374,0,0,0,0.0,0.0,443.1,0.0,3.2,Detroit Red Wings,3.6
+2026020532,2026-12-14,8478147,B. Imama,Florida Panthers,0,0,0,2,1,0,313,0,0,0,0.0,0.0,427.1,0.0,3.3,Philadelphia Flyers,2.7
 2024010092,2024-10-04,8478173,H. Hodgson,Ottawa Senators,0,0,0,1,1,0,491,0,0,0,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,3.3
 2024021260,2025-04-11,8478173,H. Hodgson,Ottawa Senators,0,0,0,4,0,5,435,0,0,0,0.0,0.0,491.0,0.0,1.0,Montréal Canadiens,2.9
 2024021276,2025-04-13,8478173,H. Hodgson,Ottawa Senators,0,0,0,3,1,0,594,0,0,0,0.0,0.0,463.0,0.0,2.5,Philadelphia Flyers,4.0
@@ -67124,6 +67180,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8478173,H. Hodgson,Ottawa Senators,0,1,0,1,1,5,596,0,0,0,0.1,0.0,305.8,0.0,1.7,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8478173,H. Hodgson,Ottawa Senators,0,0,0,3,0,0,339,0,0,0,0.1,0.0,331.9,0.0,1.5,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8478173,H. Hodgson,Ottawa Senators,0,0,0,5,1,0,385,0,0,0,0.1,0.0,324.1,0.0,1.5,Edmonton Oilers,3.2
+2026020531,2026-12-14,8478173,H. Hodgson,Ottawa Senators,0,0,0,0,0,0,268,0,0,0,0.1,0.0,344.3,0.0,2.0,Buffalo Sabres,2.7
 2023020001,2023-10-10,8478178,D. Raddysh,Tampa Bay Lightning,0,0,0,1,1,0,1084,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,0.0
 2023020023,2023-10-14,8478178,D. Raddysh,Tampa Bay Lightning,0,0,0,2,4,0,1278,0,0,0,0.0,0.0,1084.0,0.0,1.0,Detroit Red Wings,4.0
 2023020033,2023-10-15,8478178,D. Raddysh,Tampa Bay Lightning,0,1,0,0,2,2,1300,0,0,0,0.0,0.0,1181.0,0.0,1.5,Ottawa Senators,3.5
@@ -69560,6 +69617,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8478402,C. McDavid,Edmonton Oilers,1,2,0,0,1,0,1405,0,0,1,0.6,0.0,1446.1,0.0,0.4,Washington Capitals,3.9
 2026020499,2026-12-10,8478402,C. McDavid,Edmonton Oilers,2,1,0,2,0,2,1467,0,0,1,0.7,0.0,1449.9,0.0,0.4,Buffalo Sabres,2.8
 2026020520,2026-12-12,8478402,C. McDavid,Edmonton Oilers,0,1,0,1,0,0,1389,0,0,0,0.8,0.0,1461.7,0.0,0.6,Ottawa Senators,2.8
+2026020533,2026-12-14,8478402,C. McDavid,Edmonton Oilers,1,0,0,1,1,2,1496,0,0,1,0.7,0.0,1471.7,0.0,0.7,Montréal Canadiens,3.1
 2023020003,2023-10-10,8478403,J. Eichel,Vegas Golden Knights,1,0,0,0,3,0,1193,0,0,1,0.0,0.0,0.0,0.0,0.0,Seattle Kraken,0.0
 2023020016,2023-10-12,8478403,J. Eichel,Vegas Golden Knights,0,1,0,0,0,0,1171,0,0,0,1.0,0.0,1193.0,0.0,0.0,San Jose Sharks,0.0
 2023020031,2023-10-14,8478403,J. Eichel,Vegas Golden Knights,1,1,0,0,2,0,1276,0,0,1,0.5,0.0,1182.0,0.0,0.0,Anaheim Ducks,0.0
@@ -72791,6 +72849,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8478439,T. Konecny,Philadelphia Flyers,0,0,0,3,0,0,1082,0,0,0,0.3,0.0,1011.9,0.0,4.1,New York Islanders,2.7
 2026020473,2026-12-05,8478439,T. Konecny,Philadelphia Flyers,1,0,0,1,1,0,972,0,0,1,0.3,0.0,1011.3,0.0,4.0,Minnesota Wild,2.7
 2026020511,2026-12-11,8478439,T. Konecny,Philadelphia Flyers,0,0,0,2,0,0,874,0,0,0,0.4,0.0,1000.9,0.0,3.5,Calgary Flames,3.6
+2026020532,2026-12-14,8478439,T. Konecny,Philadelphia Flyers,0,0,0,0,0,2,944,0,0,0,0.4,0.0,976.6,0.0,3.3,Florida Panthers,2.7
 2023020018,2023-10-13,8478440,D. Strome,Washington Capitals,0,0,0,0,0,0,893,0,0,0,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,4.0
 2023020039,2023-10-16,8478440,D. Strome,Washington Capitals,0,0,0,1,1,0,856,0,0,0,0.0,0.0,893.0,0.0,0.0,Calgary Flames,4.0
 2023020049,2023-10-18,8478440,D. Strome,Washington Capitals,0,0,0,0,0,0,988,0,0,0,0.0,0.0,874.5,0.0,0.5,Ottawa Senators,3.0
@@ -73575,6 +73634,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8478444,B. Boeser,Vancouver Canucks,0,1,0,2,0,0,1522,0,0,0,0.1,0.0,1228.2,0.0,1.4,Washington Capitals,3.9
 2026020508,2026-12-10,8478444,B. Boeser,Vancouver Canucks,0,0,0,0,0,0,938,0,0,0,0.1,0.0,1250.5,0.0,1.6,Nashville Predators,2.9
 2026020525,2026-12-12,8478444,B. Boeser,Vancouver Canucks,0,0,0,0,0,0,456,0,0,0,0.0,0.0,1213.9,0.0,1.4,Los Angeles Kings,2.6
+2026020535,2026-12-14,8478444,B. Boeser,Vancouver Canucks,0,0,0,0,0,0,1116,0,0,0,0.0,0.0,1127.2,0.0,1.3,San Jose Sharks,4.6
 2023020027,2023-10-14,8478445,M. Barzal,New York Islanders,0,0,0,1,0,0,1207,0,0,0,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,5.0
 2023020043,2023-10-17,8478445,M. Barzal,New York Islanders,1,0,0,0,0,2,989,0,0,1,0.0,0.0,1207.0,0.0,1.0,Arizona Coyotes,2.5
 2023020064,2023-10-20,8478445,M. Barzal,New York Islanders,0,1,0,0,0,0,1134,0,0,0,0.5,0.0,1098.0,0.0,0.5,New Jersey Devils,3.3333333333333335
@@ -75241,6 +75301,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8478462,N. Roy,Colorado Avalanche,0,0,0,0,0,0,872,0,0,0,0.2,0.0,923.2,0.0,0.8,New York Rangers,2.2
 2026020482,2026-12-07,8478462,N. Roy,Colorado Avalanche,0,0,0,0,1,0,735,0,0,0,0.2,0.0,940.7,0.0,0.8,New York Islanders,2.8
 2026020524,2026-12-12,8478462,N. Roy,Colorado Avalanche,0,0,0,0,0,0,672,0,0,0,0.2,0.0,934.8,0.0,0.7,Washington Capitals,3.2
+2026020534,2026-12-14,8478462,N. Roy,Colorado Avalanche,0,0,0,1,0,0,771,0,0,0,0.1,0.0,906.5,0.0,0.5,Utah Mammoth,3.8
 2023020009,2023-10-11,8478463,A. Beauvillier,Vancouver Canucks,0,0,0,1,0,0,961,0,0,0,0.0,0.0,0.0,0.0,0.0,Edmonton Oilers,0.0
 2023020029,2023-10-14,8478463,A. Beauvillier,Vancouver Canucks,0,0,0,0,1,0,773,0,0,0,0.0,0.0,961.0,0.0,1.0,Edmonton Oilers,8.0
 2023020042,2023-10-17,8478463,A. Beauvillier,Vancouver Canucks,0,0,0,1,4,0,623,0,0,0,0.0,0.0,867.0,0.0,0.5,Philadelphia Flyers,3.5
@@ -76050,6 +76111,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8478469,T. Chabot,Ottawa Senators,0,1,0,1,0,0,1159,0,0,0,0.1,0.0,1319.1,0.0,0.2,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8478469,T. Chabot,Ottawa Senators,0,0,0,1,0,0,1402,0,0,0,0.0,0.0,1304.4,0.0,0.3,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8478469,T. Chabot,Ottawa Senators,0,0,0,0,0,0,1279,0,0,0,0.0,0.0,1326.0,0.0,0.4,Edmonton Oilers,3.2
+2026020531,2026-12-14,8478469,T. Chabot,Ottawa Senators,0,1,0,1,3,0,1537,0,0,0,0.0,0.0,1322.8,0.0,0.3,Buffalo Sabres,2.7
 2023020004,2023-10-11,8478472,M. Joseph,Ottawa Senators,1,1,0,1,2,0,1072,0,0,1,0.0,0.0,0.0,0.0,0.0,Carolina Hurricanes,0.0
 2023020019,2023-10-14,8478472,M. Joseph,Ottawa Senators,0,0,0,1,1,0,854,0,0,0,1.0,0.0,1072.0,0.0,1.0,Philadelphia Flyers,2.0
 2023020033,2023-10-15,8478472,M. Joseph,Ottawa Senators,1,0,0,2,0,2,1058,0,0,1,0.5,0.0,963.0,0.0,1.0,Tampa Bay Lightning,4.5
@@ -76269,6 +76331,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8478472,M. Joseph,Edmonton Oilers,0,0,0,4,0,0,919,0,0,0,0.1,0.0,750.0,0.0,2.9,Washington Capitals,3.9
 2026020499,2026-12-10,8478472,M. Joseph,Edmonton Oilers,0,0,0,1,0,0,746,0,0,0,0.1,0.0,789.8,0.0,3.1,Buffalo Sabres,2.8
 2026020520,2026-12-12,8478472,M. Joseph,Edmonton Oilers,0,0,0,3,0,0,756,0,0,0,0.1,0.0,796.4,0.0,2.9,Ottawa Senators,2.8
+2026020533,2026-12-14,8478472,M. Joseph,Edmonton Oilers,0,0,0,5,1,0,766,0,0,0,0.1,0.0,798.8,0.0,3.0,Montréal Canadiens,3.1
 2023020017,2023-10-13,8478474,L. Crouse,Arizona Coyotes,0,0,0,2,1,0,1039,0,0,0,0.0,0.0,0.0,0.0,0.0,New Jersey Devils,3.0
 2023020037,2023-10-16,8478474,L. Crouse,Arizona Coyotes,0,0,0,3,0,0,836,0,0,0,0.0,0.0,1039.0,0.0,2.0,New York Rangers,3.0
 2023020043,2023-10-17,8478474,L. Crouse,Arizona Coyotes,0,0,0,0,0,0,830,0,0,0,0.0,0.0,937.5,0.0,2.5,New York Islanders,2.0
@@ -76550,6 +76613,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8478474,L. Crouse,Utah Mammoth,0,0,0,1,0,0,978,0,0,0,0.3,0.0,988.9,0.0,2.4,Los Angeles Kings,3.0
 2026020507,2026-12-10,8478474,L. Crouse,Utah Mammoth,0,0,0,1,1,0,837,0,0,0,0.3,0.0,970.6,0.0,2.1,St. Louis Blues,3.4
 2026020522,2026-12-12,8478474,L. Crouse,Utah Mammoth,2,0,0,1,2,0,806,0,0,1,0.3,0.0,951.7,0.0,2.0,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8478474,L. Crouse,Utah Mammoth,0,0,0,5,1,0,935,0,0,0,0.5,0.0,932.9,0.0,1.7,Colorado Avalanche,1.8
 2024020823,2025-01-31,8478476,K. Capobianco,Dallas Stars,0,0,0,1,0,4,683,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,2.8
 2025020159,2025-10-28,8478476,K. Capobianco,Dallas Stars,0,0,0,0,0,0,282,0,0,0,0.0,0.0,683.0,0.0,1.0,Washington Capitals,2.6
 2025020169,2025-10-30,8478476,K. Capobianco,Dallas Stars,0,0,0,1,0,2,456,0,0,0,0.0,0.0,482.5,0.0,0.5,Tampa Bay Lightning,3.0
@@ -78019,6 +78083,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020133,2026-10-17,8478507,J. Marino,Utah Mammoth,1,0,0,2,0,0,1234,0,0,1,0.2,0.0,1261.2,0.0,0.2,Edmonton Oilers,3.2
 2026020507,2026-12-10,8478507,J. Marino,Utah Mammoth,0,0,0,1,1,2,1265,0,0,0,0.3,0.0,1259.7,0.0,0.4,St. Louis Blues,3.4
 2026020522,2026-12-12,8478507,J. Marino,Utah Mammoth,0,0,0,1,0,4,1273,0,0,0,0.2,0.0,1218.4,0.0,0.4,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8478507,J. Marino,Utah Mammoth,0,0,0,0,2,2,1208,0,0,0,0.2,0.0,1227.4,0.0,0.4,Colorado Avalanche,1.8
 2023020001,2023-10-10,8478508,Y. Trenin,Nashville Predators,0,0,0,4,0,0,834,0,0,0,0.0,0.0,0.0,0.0,0.0,Tampa Bay Lightning,0.0
 2023020015,2023-10-12,8478508,Y. Trenin,Nashville Predators,0,0,0,4,0,0,987,0,0,0,0.0,0.0,834.0,0.0,4.0,Seattle Kraken,4.0
 2023020021,2023-10-14,8478508,Y. Trenin,Nashville Predators,0,0,0,5,1,2,835,0,0,0,0.0,0.0,910.5,0.0,4.0,Boston Bruins,1.0
@@ -79373,6 +79438,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020433,2026-11-30,8478569,N. Acciari,Philadelphia Flyers,0,0,0,1,0,0,367,0,0,0,0.0,0.0,721.8,0.0,1.7,Toronto Maple Leafs,3.5
 2026020452,2026-12-03,8478569,N. Acciari,Philadelphia Flyers,0,0,0,2,2,0,804,0,0,0,0.0,0.0,663.3,0.0,1.5,New York Islanders,2.7
 2026020511,2026-12-11,8478569,N. Acciari,Philadelphia Flyers,0,0,0,2,0,2,769,0,0,0,0.0,0.0,705.2,0.0,1.6,Calgary Flames,3.6
+2026020532,2026-12-14,8478569,N. Acciari,Philadelphia Flyers,0,0,0,2,1,0,898,0,0,0,0.0,0.0,683.3,0.0,1.6,Florida Panthers,2.7
 2023020009,2023-10-11,8478585,D. Ryan,Edmonton Oilers,0,0,0,2,0,0,512,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,0.0
 2023020029,2023-10-14,8478585,D. Ryan,Edmonton Oilers,0,0,0,3,0,0,321,0,0,0,0.0,0.0,512.0,0.0,2.0,Vancouver Canucks,1.0
 2023020044,2023-10-17,8478585,D. Ryan,Edmonton Oilers,0,0,0,1,1,0,763,0,0,0,0.0,0.0,416.5,0.0,2.5,Nashville Predators,2.6666666666666665
@@ -79760,6 +79826,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8478831,K. Stenlund,Utah Mammoth,0,1,0,1,1,0,887,0,0,0,0.1,0.0,834.2,0.0,0.1,Los Angeles Kings,3.0
 2026020507,2026-12-10,8478831,K. Stenlund,Utah Mammoth,0,0,0,0,1,0,919,0,0,0,0.1,0.0,821.9,0.0,0.2,St. Louis Blues,3.4
 2026020522,2026-12-12,8478831,K. Stenlund,Utah Mammoth,1,0,0,0,2,0,915,0,0,1,0.1,0.0,841.5,0.0,0.1,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8478831,K. Stenlund,Utah Mammoth,0,0,0,0,0,0,810,0,0,0,0.1,0.0,837.0,0.0,0.1,Colorado Avalanche,1.8
 2025090005,2026-02-12,8478832,M. Dzierkals,Latvia Latvia,0,0,0,0,0,0,699,0,0,0,0.0,0.0,0.0,0.0,0.0,USA,0.0
 2025090012,2026-02-14,8478832,M. Dzierkals,Latvia Latvia,0,0,0,0,0,0,799,0,0,0,0.0,0.0,699.0,0.0,0.0,Germany,1.0
 2025090017,2026-02-15,8478832,M. Dzierkals,Latvia Latvia,0,0,0,0,0,2,954,0,0,0,0.0,0.0,749.0,0.0,0.0,Denmark Denmark,4.5
@@ -80334,6 +80401,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8478851,A. Carrier,Montréal Canadiens,0,0,0,1,0,2,1338,0,0,0,0.0,0.0,1206.6,0.0,1.3,Florida Panthers,2.6
 2026020500,2026-12-10,8478851,A. Carrier,Montréal Canadiens,0,0,0,2,2,0,1115,0,0,0,0.0,0.0,1233.4,0.0,1.3,Anaheim Ducks,3.8
 2026020515,2026-12-12,8478851,A. Carrier,Montréal Canadiens,0,0,0,0,3,0,1055,0,0,0,0.0,0.0,1236.9,0.0,1.3,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8478851,A. Carrier,Montréal Canadiens,0,0,0,2,4,2,1254,0,0,0,0.0,0.0,1238.6,0.0,1.1,Edmonton Oilers,3.0
 2023020075,2023-10-21,8478854,R. Shea,Pittsburgh Penguins,0,0,0,1,1,0,692,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,2.6666666666666665
 2023020088,2023-10-24,8478854,R. Shea,Pittsburgh Penguins,0,0,0,0,1,0,1027,0,0,0,0.0,0.0,692.0,0.0,1.0,Dallas Stars,2.25
 2023020105,2023-10-26,8478854,R. Shea,Pittsburgh Penguins,0,0,0,1,0,2,839,0,0,0,0.0,0.0,859.5,0.0,0.5,Colorado Avalanche,2.0
@@ -80522,6 +80590,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8478854,R. Shea,Edmonton Oilers,0,1,0,0,1,0,1505,0,0,0,0.0,0.0,1340.0,0.0,0.5,Washington Capitals,3.9
 2026020499,2026-12-10,8478854,R. Shea,Edmonton Oilers,0,0,0,0,2,0,1435,0,0,0,0.0,0.0,1346.1,0.0,0.3,Buffalo Sabres,2.8
 2026020520,2026-12-12,8478854,R. Shea,Edmonton Oilers,0,0,0,0,2,0,1343,0,0,0,0.0,0.0,1356.3,0.0,0.3,Ottawa Senators,2.8
+2026020533,2026-12-14,8478854,R. Shea,Edmonton Oilers,0,0,0,0,0,0,1253,0,0,0,0.0,0.0,1377.5,0.0,0.3,Montréal Canadiens,3.1
 2023020009,2023-10-11,8478856,C. Garland,Vancouver Canucks,1,0,0,0,1,0,592,0,0,1,0.0,0.0,0.0,0.0,0.0,Edmonton Oilers,0.0
 2023020029,2023-10-14,8478856,C. Garland,Vancouver Canucks,0,0,0,0,0,2,582,0,0,0,1.0,0.0,592.0,0.0,0.0,Edmonton Oilers,8.0
 2023020042,2023-10-17,8478856,C. Garland,Vancouver Canucks,0,0,0,0,0,0,909,0,0,0,0.5,0.0,587.0,0.0,0.0,Philadelphia Flyers,3.5
@@ -81042,6 +81111,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8478859,N. Mikkola,Florida Panthers,0,1,0,1,1,0,1373,0,0,0,0.1,0.0,1201.9,0.0,1.1,Montréal Canadiens,3.2
 2026020503,2026-12-10,8478859,N. Mikkola,Florida Panthers,0,0,0,3,0,0,1302,0,0,0,0.1,0.0,1223.0,0.0,1.1,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8478859,N. Mikkola,Florida Panthers,0,0,0,2,0,0,1289,0,0,0,0.1,0.0,1228.5,0.0,1.3,Detroit Red Wings,3.6
+2026020532,2026-12-14,8478859,N. Mikkola,Florida Panthers,0,0,0,2,0,0,1290,0,0,0,0.1,0.0,1238.9,0.0,1.4,Philadelphia Flyers,2.7
 2025090002,2026-02-11,8478862,M. Bradley,Italy,1,0,0,0,0,0,986,0,0,1,0.0,0.0,0.0,0.0,0.0,Sweden,0.0
 2025090008,2026-02-13,8478862,M. Bradley,Italy,1,0,0,0,0,0,1185,0,0,1,1.0,0.0,986.0,0.0,0.0,Slovakia Slovakia,1.0
 2025090013,2026-02-14,8478862,M. Bradley,Italy,0,0,0,0,0,0,1017,0,0,0,1.0,0.0,1085.5,0.0,0.0,Finland,2.5
@@ -81693,6 +81763,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020425,2026-11-28,8478874,A. Gaudette,San Jose Sharks,0,1,0,2,0,2,934,0,0,0,0.3,0.0,675.8,0.0,0.7,Colorado Avalanche,2.5
 2026020437,2026-12-01,8478874,A. Gaudette,San Jose Sharks,0,0,0,1,0,0,625,0,0,0,0.3,0.0,713.5,0.0,0.8,New Jersey Devils,3.0
 2026020451,2026-12-03,8478874,A. Gaudette,San Jose Sharks,0,0,0,1,0,0,630,0,0,0,0.3,0.0,732.5,0.0,0.8,New York Rangers,2.2
+2026020535,2026-12-14,8478874,A. Gaudette,San Jose Sharks,0,0,0,2,1,2,728,0,0,0,0.3,0.0,742.1,0.0,0.9,Vancouver Canucks,4.2
 2023020579,2024-01-02,8478881,B. Seney,Chicago Blackhawks,0,0,0,3,3,2,687,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,3.1
 2023020591,2024-01-04,8478881,B. Seney,Chicago Blackhawks,0,0,0,2,2,0,618,0,0,0,0.0,0.0,687.0,0.0,3.0,New York Rangers,3.0
 2023020602,2024-01-05,8478881,B. Seney,Chicago Blackhawks,0,0,0,2,1,2,676,0,0,0,0.0,0.0,652.5,0.0,2.5,New Jersey Devils,3.3
@@ -83179,6 +83250,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8478975,M. Marchment,San Jose Sharks,1,0,0,3,0,0,1111,0,0,1,0.2,0.0,925.5,0.0,0.8,New York Rangers,2.2
 2026020460,2026-12-04,8478975,M. Marchment,San Jose Sharks,2,0,0,2,2,7,882,0,0,1,0.2,0.0,935.4,0.0,1.1,New York Islanders,2.7
 2026020513,2026-12-11,8478975,M. Marchment,San Jose Sharks,0,0,0,2,0,0,704,0,0,0,0.4,0.0,916.0,0.0,1.2,Los Angeles Kings,2.6
+2026020535,2026-12-14,8478975,M. Marchment,San Jose Sharks,0,0,0,0,1,0,906,0,0,0,0.4,0.0,894.9,0.0,1.3,Vancouver Canucks,4.2
 2024020751,2025-01-21,8479022,R. Abols,Philadelphia Flyers,0,0,0,1,1,0,639,0,0,0,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,3.2
 2024020763,2025-01-23,8479022,R. Abols,Philadelphia Flyers,0,0,0,3,1,0,689,0,0,0,0.0,0.0,639.0,0.0,1.0,New York Rangers,2.8
 2024020772,2025-01-24,8479022,R. Abols,Philadelphia Flyers,0,0,0,0,1,0,465,0,0,0,0.0,0.0,664.0,0.0,2.0,New York Islanders,2.2
@@ -86200,6 +86272,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8479343,C. Keller,Utah Mammoth,0,0,0,0,1,0,1217,0,0,0,0.3,0.0,1219.8,0.0,0.3,Los Angeles Kings,3.0
 2026020507,2026-12-10,8479343,C. Keller,Utah Mammoth,0,1,0,1,1,0,1086,0,0,0,0.3,0.0,1195.1,0.0,0.3,St. Louis Blues,3.4
 2026020522,2026-12-12,8479343,C. Keller,Utah Mammoth,0,2,0,0,0,2,1015,0,0,0,0.3,0.0,1175.2,0.0,0.4,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8479343,C. Keller,Utah Mammoth,0,1,0,0,0,0,964,0,0,0,0.3,0.0,1142.4,0.0,0.4,Colorado Avalanche,1.8
 2023020788,2024-02-06,8479344,J. Puljujarvi,Pittsburgh Penguins,0,0,0,2,0,0,581,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,1.8
 2023020801,2024-02-09,8479344,J. Puljujarvi,Pittsburgh Penguins,0,0,0,1,0,0,665,0,0,0,0.0,0.0,581.0,0.0,2.0,Minnesota Wild,3.3
 2023020814,2024-02-10,8479344,J. Puljujarvi,Pittsburgh Penguins,0,0,0,2,0,0,849,0,0,0,0.0,0.0,623.0,0.0,1.5,Winnipeg Jets,2.2
@@ -87391,6 +87464,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8479359,B. Malenstyn,Buffalo Sabres,0,0,0,1,1,0,752,0,0,0,0.1,0.0,677.3,0.0,3.4,Vancouver Canucks,4.0
 2026020499,2026-12-10,8479359,B. Malenstyn,Buffalo Sabres,0,0,0,5,0,0,599,0,0,0,0.1,0.0,676.4,0.0,3.3,Edmonton Oilers,3.3
 2026020518,2026-12-12,8479359,B. Malenstyn,Buffalo Sabres,0,0,0,5,0,0,614,0,0,0,0.1,0.0,684.3,0.0,3.5,Anaheim Ducks,4.0
+2026020531,2026-12-14,8479359,B. Malenstyn,Buffalo Sabres,0,0,0,1,1,0,538,0,0,0,0.1,0.0,686.1,0.0,3.9,Ottawa Senators,2.3
 2023020143,2023-11-01,8479362,R. Tufte,Colorado Avalanche,0,0,0,1,0,0,688,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,2.7142857142857144
 2023020201,2023-11-09,8479362,R. Tufte,Colorado Avalanche,0,0,0,3,0,0,850,0,0,0,0.0,0.0,688.0,0.0,1.0,Seattle Kraken,3.6
 2023020219,2023-11-11,8479362,R. Tufte,Colorado Avalanche,0,0,0,1,0,2,609,0,0,0,0.0,0.0,769.0,0.0,2.0,St. Louis Blues,3.1
@@ -87656,6 +87730,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8479365,T. Frederic,Edmonton Oilers,0,0,0,0,0,0,412,0,0,0,0.0,0.0,575.9,0.0,2.9,Washington Capitals,3.9
 2026020499,2026-12-10,8479365,T. Frederic,Edmonton Oilers,0,0,0,3,1,0,423,0,0,0,0.0,0.0,545.3,0.0,2.5,Buffalo Sabres,2.8
 2026020520,2026-12-12,8479365,T. Frederic,Edmonton Oilers,0,0,0,4,0,0,500,0,0,0,0.0,0.0,519.4,0.0,2.6,Ottawa Senators,2.8
+2026020533,2026-12-14,8479365,T. Frederic,Edmonton Oilers,0,0,0,0,0,0,176,0,0,0,0.0,0.0,509.7,0.0,2.8,Montréal Canadiens,3.1
 2023020089,2023-10-24,8479367,W. Lockwood,Florida Panthers,0,0,0,2,1,0,451,0,0,0,0.0,0.0,0.0,0.0,0.0,San Jose Sharks,3.8
 2023020118,2023-10-28,8479367,W. Lockwood,Florida Panthers,0,0,0,0,0,0,377,0,0,0,0.0,0.0,451.0,0.0,2.0,Seattle Kraken,3.375
 2023020147,2023-11-02,8479367,W. Lockwood,Florida Panthers,0,0,0,3,0,0,428,0,0,0,0.0,0.0,414.0,0.0,1.0,Detroit Red Wings,3.1
@@ -87796,6 +87871,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020414,2026-11-27,8479368,M. Jones,Edmonton Oilers,0,0,0,2,0,0,343,0,0,0,0.0,0.0,495.4,0.0,2.0,Seattle Kraken,3.4
 2026020427,2026-11-28,8479368,M. Jones,Edmonton Oilers,0,0,0,1,0,0,256,0,0,0,0.0,0.0,459.6,0.0,2.0,Seattle Kraken,3.2
 2026020520,2026-12-12,8479368,M. Jones,Edmonton Oilers,0,0,0,6,0,0,355,0,0,0,0.0,0.0,427.0,0.0,1.9,Ottawa Senators,2.8
+2026020533,2026-12-14,8479368,M. Jones,Edmonton Oilers,0,0,0,2,0,2,395,0,0,0,0.0,0.0,418.4,0.0,2.4,Montréal Canadiens,3.1
 2023020011,2023-10-12,8479369,A. Peeke,Columbus Blue Jackets,0,0,0,3,3,0,1030,0,0,0,0.0,0.0,0.0,0.0,0.0,Philadelphia Flyers,0.0
 2023020176,2023-11-06,8479369,A. Peeke,Columbus Blue Jackets,0,1,0,4,2,0,990,0,0,0,0.0,0.0,1030.0,0.0,3.0,Florida Panthers,2.8
 2023020194,2023-11-09,8479369,A. Peeke,Columbus Blue Jackets,0,0,0,1,3,0,959,0,0,0,0.0,0.0,1010.0,0.0,3.5,Dallas Stars,2.7
@@ -88026,6 +88102,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8479369,A. Peeke,Utah Mammoth,0,0,0,5,1,2,1191,0,0,0,0.2,0.0,1254.5,0.0,1.1,Los Angeles Kings,3.0
 2026020507,2026-12-10,8479369,A. Peeke,Utah Mammoth,0,0,0,1,3,0,922,0,0,0,0.2,0.0,1260.2,0.0,1.4,St. Louis Blues,3.4
 2026020522,2026-12-12,8479369,A. Peeke,Utah Mammoth,0,0,0,2,0,0,1161,0,0,0,0.2,0.0,1237.9,0.0,1.3,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8479369,A. Peeke,Utah Mammoth,0,0,0,4,4,0,1002,0,0,0,0.2,0.0,1255.2,0.0,1.4,Colorado Avalanche,1.8
 2023020040,2023-10-17,8479370,T. Jost,Buffalo Sabres,0,1,0,2,0,0,684,0,0,0,0.0,0.0,0.0,0.0,0.0,Tampa Bay Lightning,4.666666666666667
 2023020051,2023-10-19,8479370,T. Jost,Buffalo Sabres,0,0,0,0,1,2,640,0,0,0,0.0,0.0,684.0,0.0,2.0,Calgary Flames,3.3333333333333335
 2023020067,2023-10-21,8479370,T. Jost,Buffalo Sabres,0,0,0,3,0,0,740,0,0,0,0.0,0.0,662.0,0.0,1.0,New York Islanders,2.3333333333333335
@@ -91190,6 +91267,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8479420,T. Thompson,Buffalo Sabres,0,0,0,2,0,0,1069,0,0,0,0.6,0.0,1226.5,0.0,0.7,Vancouver Canucks,4.0
 2026020499,2026-12-10,8479420,T. Thompson,Buffalo Sabres,1,0,0,0,0,0,1378,0,0,1,0.5,0.0,1211.3,0.0,0.9,Edmonton Oilers,3.3
 2026020518,2026-12-12,8479420,T. Thompson,Buffalo Sabres,1,1,0,1,0,0,1402,0,0,1,0.6,0.0,1213.1,0.0,0.8,Anaheim Ducks,4.0
+2026020531,2026-12-14,8479420,T. Thompson,Buffalo Sabres,0,0,0,0,0,0,1239,0,0,0,0.6,0.0,1232.1,0.0,0.7,Ottawa Senators,2.3
 2023020446,2023-12-13,8479421,J. Moverare,Los Angeles Kings,0,0,0,1,1,0,842,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,1.8
 2023020473,2023-12-16,8479421,J. Moverare,Los Angeles Kings,0,0,0,2,1,0,899,0,0,0,0.0,0.0,842.0,0.0,1.0,Seattle Kraken,2.8
 2023020494,2023-12-19,8479421,J. Moverare,Los Angeles Kings,0,0,0,0,2,0,1020,0,0,0,0.0,0.0,870.5,0.0,1.5,San Jose Sharks,3.4
@@ -91575,6 +91653,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8479425,F. Hronek,Vancouver Canucks,1,0,0,1,1,0,1628,0,0,1,0.1,0.0,1691.1,0.0,1.5,Washington Capitals,3.9
 2026020508,2026-12-10,8479425,F. Hronek,Vancouver Canucks,0,1,0,0,1,0,1504,0,0,0,0.2,0.0,1686.2,0.0,1.5,Nashville Predators,2.9
 2026020525,2026-12-12,8479425,F. Hronek,Vancouver Canucks,0,0,0,0,0,0,546,0,0,0,0.2,0.0,1652.1,0.0,1.3,Los Angeles Kings,2.6
+2026020535,2026-12-14,8479425,F. Hronek,Vancouver Canucks,0,0,0,1,0,0,1711,0,0,0,0.2,0.0,1525.6,0.0,1.1,San Jose Sharks,4.6
 2023020156,2023-11-02,8479439,J. MacDonald,San Jose Sharks,0,0,0,1,2,0,741,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,2.3333333333333335
 2023020171,2023-11-04,8479439,J. MacDonald,San Jose Sharks,1,1,0,1,0,0,765,0,0,1,0.0,0.0,741.0,0.0,1.0,Pittsburgh Penguins,3.2222222222222223
 2023020278,2023-11-20,8479439,J. MacDonald,San Jose Sharks,0,0,0,1,0,0,684,0,0,0,0.5,0.0,753.0,0.0,1.0,Vancouver Canucks,2.6
@@ -95444,6 +95523,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020447,2026-12-02,8479977,K. Yamamoto,Utah Mammoth,0,0,0,4,2,0,954,0,0,0,0.0,0.0,1017.7,0.0,1.2,Winnipeg Jets,2.3
 2026020507,2026-12-10,8479977,K. Yamamoto,Utah Mammoth,0,0,0,2,0,0,789,0,0,0,0.0,0.0,1003.8,0.0,1.5,St. Louis Blues,3.4
 2026020522,2026-12-12,8479977,K. Yamamoto,Utah Mammoth,0,0,0,0,0,0,909,0,0,0,0.0,0.0,961.4,0.0,1.6,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8479977,K. Yamamoto,Utah Mammoth,0,0,0,1,0,2,763,0,0,0,0.0,0.0,946.8,0.0,1.4,Colorado Avalanche,1.8
 2023020003,2023-10-10,8479980,N. Hague,Vegas Golden Knights,0,0,0,2,2,0,1285,0,0,0,0.0,0.0,0.0,0.0,0.0,Seattle Kraken,0.0
 2023020016,2023-10-12,8479980,N. Hague,Vegas Golden Knights,1,1,0,0,1,0,1189,0,0,1,0.0,0.0,1285.0,0.0,2.0,San Jose Sharks,0.0
 2023020031,2023-10-14,8479980,N. Hague,Vegas Golden Knights,0,1,0,1,0,0,1366,0,0,0,0.5,0.0,1237.0,0.0,1.0,Anaheim Ducks,0.0
@@ -95925,6 +96005,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8479982,C. Timmins,Buffalo Sabres,0,0,0,0,0,0,1314,0,0,0,0.0,0.0,1149.1,0.0,0.3,Vancouver Canucks,4.0
 2026020499,2026-12-10,8479982,C. Timmins,Buffalo Sabres,0,0,0,0,1,0,1025,0,0,0,0.0,0.0,1171.1,0.0,0.3,Edmonton Oilers,3.3
 2026020518,2026-12-12,8479982,C. Timmins,Buffalo Sabres,0,0,0,0,2,0,925,0,0,0,0.0,0.0,1160.3,0.0,0.2,Anaheim Ducks,4.0
+2026020531,2026-12-14,8479982,C. Timmins,Buffalo Sabres,0,0,0,0,1,2,971,0,0,0,0.0,0.0,1147.0,0.0,0.2,Ottawa Senators,2.3
 2023020016,2023-10-12,8479983,M. Ferraro,San Jose Sharks,0,0,0,0,3,0,1242,0,0,0,0.0,0.0,0.0,0.0,0.0,Vegas Golden Knights,1.0
 2023020030,2023-10-14,8479983,M. Ferraro,San Jose Sharks,0,0,0,3,4,0,1605,0,0,0,0.0,0.0,1242.0,0.0,0.0,Colorado Avalanche,2.0
 2023020047,2023-10-17,8479983,M. Ferraro,San Jose Sharks,0,0,0,2,4,2,1098,0,0,0,0.0,0.0,1423.5,0.0,1.5,Carolina Hurricanes,4.666666666666667
@@ -98900,6 +98981,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020332,2026-11-16,8480012,E. Pettersson,Vancouver Canucks,0,0,0,0,2,0,1317,0,0,0,0.2,0.0,1304.3,0.0,0.8,Utah Mammoth,3.7
 2026020357,2026-11-19,8480012,E. Pettersson,Vancouver Canucks,0,0,0,1,3,0,1343,0,0,0,0.2,0.0,1318.0,0.0,0.8,Seattle Kraken,4.3
 2026020525,2026-12-12,8480012,E. Pettersson,Vancouver Canucks,0,0,0,0,0,0,409,0,0,0,0.2,0.0,1302.6,0.0,0.8,Los Angeles Kings,2.6
+2026020535,2026-12-14,8480012,E. Pettersson,Vancouver Canucks,1,0,0,2,0,0,1241,0,0,1,0.2,0.0,1215.0,0.0,0.8,San Jose Sharks,4.6
 2023020007,2023-10-11,8480014,G. Vilardi,Winnipeg Jets,0,0,0,1,1,0,1264,0,0,0,0.0,0.0,0.0,0.0,0.0,Calgary Flames,0.0
 2023020020,2023-10-14,8480014,G. Vilardi,Winnipeg Jets,0,1,0,0,1,0,1235,0,0,0,0.0,0.0,1264.0,0.0,1.0,Florida Panthers,2.0
 2023020045,2023-10-17,8480014,G. Vilardi,Winnipeg Jets,0,0,0,0,0,0,143,0,0,0,0.0,0.0,1249.5,0.0,0.5,Los Angeles Kings,5.0
@@ -99399,6 +99481,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8480015,O. Tippett,Philadelphia Flyers,1,0,0,3,0,0,838,0,0,1,0.3,0.0,793.6,0.0,1.8,New York Islanders,2.7
 2026020473,2026-12-05,8480015,O. Tippett,Philadelphia Flyers,0,0,0,2,1,0,909,0,0,0,0.3,0.0,777.6,0.0,1.9,Minnesota Wild,2.7
 2026020511,2026-12-11,8480015,O. Tippett,Philadelphia Flyers,1,0,0,0,0,0,951,0,0,1,0.3,0.0,804.4,0.0,1.8,Calgary Flames,3.6
+2026020532,2026-12-14,8480015,O. Tippett,Philadelphia Flyers,1,0,0,0,1,0,1158,0,0,1,0.4,0.0,799.6,0.0,1.8,Florida Panthers,2.7
 2023020005,2023-10-11,8480018,N. Suzuki,Montréal Canadiens,0,1,0,1,0,2,1307,0,0,0,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,0.0
 2023020024,2023-10-14,8480018,N. Suzuki,Montréal Canadiens,0,0,0,1,1,2,1130,0,0,0,0.0,0.0,1307.0,0.0,1.0,Chicago Blackhawks,2.5
 2023020041,2023-10-17,8480018,N. Suzuki,Montréal Canadiens,0,0,0,1,1,0,1322,0,0,0,0.0,0.0,1218.5,0.0,1.0,Minnesota Wild,3.5
@@ -99697,6 +99780,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8480018,N. Suzuki,Montréal Canadiens,1,1,0,2,2,0,1201,0,0,1,0.3,0.0,1203.4,0.0,1.2,Florida Panthers,2.6
 2026020500,2026-12-10,8480018,N. Suzuki,Montréal Canadiens,0,2,0,2,0,0,1152,0,0,0,0.4,0.0,1204.0,0.0,1.4,Anaheim Ducks,3.8
 2026020515,2026-12-12,8480018,N. Suzuki,Montréal Canadiens,0,2,0,0,1,0,1048,0,0,0,0.3,0.0,1199.5,0.0,1.3,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8480018,N. Suzuki,Montréal Canadiens,0,1,0,0,2,0,1183,0,0,0,0.3,0.0,1175.8,0.0,1.2,Edmonton Oilers,3.0
 2023020029,2023-10-14,8480021,J. Studnicka,Vancouver Canucks,1,0,0,1,0,0,439,0,0,1,0.0,0.0,0.0,0.0,0.0,Edmonton Oilers,8.0
 2023020042,2023-10-17,8480021,J. Studnicka,Vancouver Canucks,0,0,0,3,0,0,521,0,0,0,1.0,0.0,439.0,0.0,1.0,Philadelphia Flyers,3.5
 2023020055,2023-10-19,8480021,J. Studnicka,Vancouver Canucks,0,0,0,0,0,0,550,0,0,0,0.5,0.0,480.0,0.0,2.0,Tampa Bay Lightning,4.25
@@ -100638,6 +100722,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8480029,A. Formenton,Edmonton Oilers,0,0,0,2,0,0,845,0,0,0,0.0,0.0,710.4,0.0,2.7,Washington Capitals,3.9
 2026020499,2026-12-10,8480029,A. Formenton,Edmonton Oilers,0,0,0,2,0,0,783,0,0,0,0.0,0.0,738.5,0.0,2.7,Buffalo Sabres,2.8
 2026020520,2026-12-12,8480029,A. Formenton,Edmonton Oilers,0,0,0,3,0,0,806,0,0,0,0.0,0.0,741.6,0.0,2.8,Ottawa Senators,2.8
+2026020533,2026-12-14,8480029,A. Formenton,Edmonton Oilers,0,0,0,4,0,0,734,0,0,0,0.0,0.0,754.9,0.0,2.9,Montréal Canadiens,3.1
 2023021296,2024-04-16,8480031,M. Comtois,Carolina Hurricanes,0,1,0,0,0,0,784,0,0,0,0.0,0.0,0.0,0.0,0.0,Columbus Blue Jackets,3.7
 2023020644,2024-01-11,8480032,S. Bowers,New Jersey Devils,0,0,0,0,0,0,478,0,0,0,0.0,0.0,0.0,0.0,0.0,Tampa Bay Lightning,3.1
 2023020656,2024-01-13,8480032,S. Bowers,New Jersey Devils,0,0,0,0,0,0,419,0,0,0,0.0,0.0,478.0,0.0,0.0,Florida Panthers,2.1
@@ -101353,6 +101438,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8480039,M. Necas,Colorado Avalanche,0,1,0,0,0,0,1391,0,0,0,0.4,0.0,1153.4,0.0,1.4,New York Rangers,2.2
 2026020482,2026-12-07,8480039,M. Necas,Colorado Avalanche,0,0,0,1,1,0,1313,0,0,0,0.4,0.0,1193.7,0.0,1.4,New York Islanders,2.8
 2026020524,2026-12-12,8480039,M. Necas,Colorado Avalanche,0,0,0,2,0,0,677,0,0,0,0.4,0.0,1211.9,0.0,1.2,Washington Capitals,3.2
+2026020534,2026-12-14,8480039,M. Necas,Colorado Avalanche,0,0,0,1,0,0,1301,0,0,0,0.4,0.0,1137.9,0.0,1.2,Utah Mammoth,3.8
 2023020005,2023-10-11,8480043,T. Liljegren,Toronto Maple Leafs,0,0,0,3,3,0,1085,0,0,0,0.0,0.0,0.0,0.0,0.0,Montréal Canadiens,0.0
 2023020026,2023-10-14,8480043,T. Liljegren,Toronto Maple Leafs,0,0,0,0,4,0,1128,0,0,0,0.0,0.0,1085.0,0.0,3.0,Minnesota Wild,0.0
 2023020038,2023-10-16,8480043,T. Liljegren,Toronto Maple Leafs,0,0,0,1,2,0,1071,0,0,0,0.0,0.0,1106.5,0.0,1.5,Chicago Blackhawks,2.6666666666666665
@@ -102111,6 +102197,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020455,2026-12-03,8480064,J. Norris,Buffalo Sabres,0,0,0,2,1,0,1018,0,0,0,0.3,0.0,834.8,0.0,1.2,Calgary Flames,3.0
 2026020462,2026-12-04,8480064,J. Norris,Buffalo Sabres,1,0,0,0,0,2,948,0,0,1,0.3,0.0,845.8,0.0,1.2,Vancouver Canucks,4.0
 2026020518,2026-12-12,8480064,J. Norris,Buffalo Sabres,0,1,0,0,1,0,790,0,0,0,0.4,0.0,858.8,0.0,1.1,Anaheim Ducks,4.0
+2026020531,2026-12-14,8480064,J. Norris,Buffalo Sabres,0,1,0,1,0,0,958,0,0,0,0.4,0.0,856.4,0.0,0.9,Ottawa Senators,2.3
 2023020011,2023-10-12,8480068,R. Poehling,Philadelphia Flyers,0,0,0,0,0,0,740,0,0,0,0.0,0.0,0.0,0.0,0.0,Columbus Blue Jackets,0.0
 2023020019,2023-10-14,8480068,R. Poehling,Philadelphia Flyers,0,0,0,1,0,0,788,0,0,0,0.0,0.0,740.0,0.0,0.0,Ottawa Senators,5.0
 2023020042,2023-10-17,8480068,R. Poehling,Philadelphia Flyers,0,0,0,1,0,0,613,0,0,0,0.0,0.0,764.0,0.0,0.5,Vancouver Canucks,2.0
@@ -102632,6 +102719,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8480069,C. Makar,Colorado Avalanche,0,0,0,0,3,0,1689,0,0,0,0.4,0.0,1414.1,0.0,0.1,New York Rangers,2.2
 2026020482,2026-12-07,8480069,C. Makar,Colorado Avalanche,0,1,0,0,3,0,1681,0,0,0,0.3,0.0,1447.8,0.0,0.1,New York Islanders,2.8
 2026020524,2026-12-12,8480069,C. Makar,Colorado Avalanche,0,0,0,0,0,0,1110,0,0,0,0.3,0.0,1454.5,0.0,0.1,Washington Capitals,3.2
+2026020534,2026-12-14,8480069,C. Makar,Colorado Avalanche,0,1,0,0,1,0,1641,0,0,0,0.2,0.0,1429.2,0.0,0.1,Utah Mammoth,3.8
 2023020079,2023-10-21,8480070,I. Mitchell,Boston Bruins,0,0,0,0,0,0,683,0,0,0,0.0,0.0,0.0,0.0,0.0,Los Angeles Kings,3.5
 2023020081,2023-10-22,8480070,I. Mitchell,Boston Bruins,0,1,0,0,0,4,599,0,0,0,0.0,0.0,683.0,0.0,0.0,Anaheim Ducks,3.0
 2023020145,2023-11-02,8480070,I. Mitchell,Boston Bruins,0,0,0,0,1,0,817,0,0,0,0.0,0.0,641.0,0.0,0.0,Toronto Maple Leafs,3.111111111111111
@@ -102978,6 +103066,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8480074,A. Texier,Montréal Canadiens,0,1,0,3,0,0,850,0,0,0,0.0,0.0,871.7,0.0,1.1,Florida Panthers,2.6
 2026020500,2026-12-10,8480074,A. Texier,Montréal Canadiens,0,0,0,1,0,0,860,0,0,0,0.0,0.0,867.9,0.0,1.3,Anaheim Ducks,3.8
 2026020515,2026-12-12,8480074,A. Texier,Montréal Canadiens,0,0,0,0,0,2,813,0,0,0,0.0,0.0,868.7,0.0,1.1,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8480074,A. Texier,Montréal Canadiens,0,0,0,1,1,0,668,0,0,0,0.0,0.0,853.4,0.0,1.0,Edmonton Oilers,3.0
 2023021130,2024-03-24,8480075,C. Crotty,Arizona Coyotes,0,0,0,4,2,0,603,0,0,0,0.0,0.0,0.0,0.0,0.0,Dallas Stars,2.7
 2024021273,2025-04-12,8480075,C. Crotty,Minnesota Wild,0,0,0,0,0,0,308,0,0,0,0.0,0.0,603.0,0.0,4.0,Vancouver Canucks,3.5
 2025021191,2026-04-02,8480075,C. Crotty,Ottawa Senators,0,0,0,1,0,0,817,0,0,0,0.0,0.0,455.5,0.0,2.0,Buffalo Sabres,2.5
@@ -104350,6 +104439,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8480185,E. Luostarinen,Florida Panthers,0,0,0,2,1,0,1042,0,0,0,0.2,0.0,967.0,0.0,1.1,Montréal Canadiens,3.2
 2026020503,2026-12-10,8480185,E. Luostarinen,Florida Panthers,0,0,0,2,0,2,1128,0,0,0,0.2,0.0,976.3,0.0,1.2,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8480185,E. Luostarinen,Florida Panthers,0,0,0,5,0,2,1027,0,0,0,0.2,0.0,979.5,0.0,1.3,Detroit Red Wings,3.6
+2026020532,2026-12-14,8480185,E. Luostarinen,Florida Panthers,0,0,0,3,2,0,978,0,0,0,0.2,0.0,986.0,0.0,1.7,Philadelphia Flyers,2.7
 2023020016,2023-10-12,8480188,F. Zetterlund,San Jose Sharks,0,0,0,2,1,0,721,0,0,0,0.0,0.0,0.0,0.0,0.0,Vegas Golden Knights,1.0
 2023020030,2023-10-14,8480188,F. Zetterlund,San Jose Sharks,0,0,0,5,0,0,789,0,0,0,0.0,0.0,721.0,0.0,2.0,Colorado Avalanche,2.0
 2023020047,2023-10-17,8480188,F. Zetterlund,San Jose Sharks,1,1,0,0,1,0,778,0,0,1,0.0,0.0,755.0,0.0,3.5,Carolina Hurricanes,4.666666666666667
@@ -104636,6 +104726,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8480188,F. Zetterlund,Ottawa Senators,0,0,0,2,1,0,925,0,0,0,0.0,0.0,784.1,0.0,1.5,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8480188,F. Zetterlund,Ottawa Senators,1,0,0,0,0,0,859,0,0,1,0.0,0.0,798.4,0.0,1.4,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8480188,F. Zetterlund,Ottawa Senators,0,0,0,1,2,0,749,0,0,0,0.1,0.0,788.7,0.0,1.1,Edmonton Oilers,3.2
+2026020531,2026-12-14,8480188,F. Zetterlund,Ottawa Senators,0,0,0,3,0,0,773,0,0,0,0.1,0.0,780.7,0.0,1.0,Buffalo Sabres,2.7
 2023020005,2023-10-11,8480192,J. Kovacevic,Montréal Canadiens,0,0,0,1,1,0,1203,0,0,0,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,0.0
 2023020024,2023-10-14,8480192,J. Kovacevic,Montréal Canadiens,0,0,0,1,0,0,1060,0,0,0,0.0,0.0,1203.0,0.0,1.0,Chicago Blackhawks,2.5
 2023020041,2023-10-17,8480192,J. Kovacevic,Montréal Canadiens,0,0,0,0,4,0,1155,0,0,0,0.0,0.0,1131.5,0.0,1.0,Minnesota Wild,3.5
@@ -105315,6 +105406,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8480208,D. Batherson,Ottawa Senators,0,0,0,2,0,0,1064,0,0,0,0.2,0.0,989.3,0.0,1.9,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8480208,D. Batherson,Ottawa Senators,0,1,0,1,0,0,1063,0,0,0,0.2,0.0,990.0,0.0,1.7,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8480208,D. Batherson,Ottawa Senators,0,0,0,2,0,0,920,0,0,0,0.1,0.0,993.3,0.0,1.7,Edmonton Oilers,3.2
+2026020531,2026-12-14,8480208,D. Batherson,Ottawa Senators,0,0,0,5,0,2,1119,0,0,0,0.0,0.0,982.1,0.0,1.8,Buffalo Sabres,2.7
 2023020030,2023-10-14,8480216,J. Peterson,San Jose Sharks,0,0,0,2,2,0,875,0,0,0,0.0,0.0,0.0,0.0,0.0,Colorado Avalanche,2.0
 2023020047,2023-10-17,8480216,J. Peterson,San Jose Sharks,0,0,0,0,3,0,775,0,0,0,0.0,0.0,875.0,0.0,2.0,Carolina Hurricanes,4.666666666666667
 2023020074,2023-10-21,8480216,J. Peterson,San Jose Sharks,0,0,0,0,0,0,794,0,0,0,0.0,0.0,825.0,0.0,1.0,Nashville Predators,3.0
@@ -105584,6 +105676,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8480220,N. Cates,Philadelphia Flyers,0,0,0,2,0,0,816,0,0,0,0.3,0.0,808.9,0.0,1.5,New York Islanders,2.7
 2026020473,2026-12-05,8480220,N. Cates,Philadelphia Flyers,0,0,0,1,0,0,811,0,0,0,0.3,0.0,806.5,0.0,1.3,Minnesota Wild,2.7
 2026020511,2026-12-11,8480220,N. Cates,Philadelphia Flyers,0,0,0,2,1,0,977,0,0,0,0.3,0.0,806.3,0.0,1.3,Calgary Flames,3.6
+2026020532,2026-12-14,8480220,N. Cates,Philadelphia Flyers,0,1,0,0,2,0,920,0,0,0,0.2,0.0,782.7,0.0,1.3,Florida Panthers,2.7
 2023020027,2023-10-14,8480222,S. Aho,New York Islanders,0,0,0,0,1,0,857,0,0,0,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,5.0
 2023020043,2023-10-17,8480222,S. Aho,New York Islanders,0,0,0,0,1,0,983,0,0,0,0.0,0.0,857.0,0.0,0.0,Arizona Coyotes,2.5
 2023020064,2023-10-20,8480222,S. Aho,New York Islanders,0,0,0,1,3,0,858,0,0,0,0.0,0.0,920.0,0.0,0.0,New Jersey Devils,3.3333333333333335
@@ -107740,6 +107833,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8480448,P. Kelly,Colorado Avalanche,0,0,0,1,0,2,690,0,0,0,0.3,0.0,812.6,0.0,1.1,New York Rangers,2.2
 2026020482,2026-12-07,8480448,P. Kelly,Colorado Avalanche,0,0,0,4,1,0,812,0,0,0,0.3,0.0,799.0,0.0,1.1,New York Islanders,2.8
 2026020524,2026-12-12,8480448,P. Kelly,Colorado Avalanche,0,0,0,2,1,0,617,0,0,0,0.2,0.0,808.5,0.0,1.5,Washington Capitals,3.2
+2026020534,2026-12-14,8480448,P. Kelly,Colorado Avalanche,0,0,0,2,1,2,711,0,0,0,0.2,0.0,792.7,0.0,1.7,Utah Mammoth,3.8
 2023020009,2023-10-11,8480459,P. Suter,Vancouver Canucks,0,0,0,1,0,0,1051,0,0,0,0.0,0.0,0.0,0.0,0.0,Edmonton Oilers,0.0
 2023020029,2023-10-14,8480459,P. Suter,Vancouver Canucks,0,0,0,1,1,0,977,0,0,0,0.0,0.0,1051.0,0.0,1.0,Edmonton Oilers,8.0
 2023020042,2023-10-17,8480459,P. Suter,Vancouver Canucks,0,0,0,0,0,2,898,0,0,0,0.0,0.0,1014.0,0.0,1.0,Philadelphia Flyers,3.5
@@ -108511,6 +108605,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020330,2026-11-15,8480748,K. Sherwood,San Jose Sharks,0,0,0,2,0,0,655,0,0,0,0.0,0.0,987.3,0.0,4.5,Nashville Predators,2.1
 2026020460,2026-12-04,8480748,K. Sherwood,San Jose Sharks,0,0,0,3,0,0,936,0,0,0,0.0,0.0,956.6,0.0,4.2,New York Islanders,2.7
 2026020513,2026-12-11,8480748,K. Sherwood,San Jose Sharks,0,0,0,7,0,7,650,0,0,0,0.0,0.0,942.1,0.0,4.1,Los Angeles Kings,2.6
+2026020535,2026-12-14,8480748,K. Sherwood,San Jose Sharks,1,0,0,0,1,0,1079,0,0,1,0.0,0.0,935.4,0.0,4.4,Vancouver Canucks,4.2
 2023020011,2023-10-12,8480762,E. Robinson,Columbus Blue Jackets,0,0,0,1,1,0,690,0,0,0,0.0,0.0,0.0,0.0,0.0,Philadelphia Flyers,0.0
 2023020280,2023-11-22,8480762,E. Robinson,Columbus Blue Jackets,0,0,0,2,2,0,884,0,0,0,0.0,0.0,690.0,0.0,1.0,Chicago Blackhawks,3.8
 2023020296,2023-11-24,8480762,E. Robinson,Columbus Blue Jackets,1,0,0,5,0,0,721,0,0,1,0.0,0.0,787.0,0.0,1.5,New Jersey Devils,3.9
@@ -110088,6 +110183,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8480801,B. Tkachuk,Florida Panthers,0,0,0,4,1,0,1118,0,0,0,0.3,0.0,973.9,0.0,4.2,Montréal Canadiens,3.2
 2026020503,2026-12-10,8480801,B. Tkachuk,Florida Panthers,0,0,0,7,0,2,977,0,0,0,0.3,0.0,991.0,0.0,4.2,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8480801,B. Tkachuk,Florida Panthers,0,0,0,2,1,0,1220,0,0,0,0.2,0.0,1006.6,0.0,4.3,Detroit Red Wings,3.6
+2026020532,2026-12-14,8480801,B. Tkachuk,Florida Panthers,0,1,0,6,0,4,1021,0,0,0,0.2,0.0,1027.3,0.0,3.5,Philadelphia Flyers,2.7
 2023020009,2023-10-11,8480802,R. McLeod,Edmonton Oilers,0,0,0,1,0,0,870,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,0.0
 2023020029,2023-10-14,8480802,R. McLeod,Edmonton Oilers,0,0,0,0,1,0,803,0,0,0,0.0,0.0,870.0,0.0,1.0,Vancouver Canucks,1.0
 2023020044,2023-10-17,8480802,R. McLeod,Edmonton Oilers,0,0,0,0,0,0,813,0,0,0,0.0,0.0,836.5,0.0,0.5,Nashville Predators,2.6666666666666665
@@ -110655,6 +110751,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8480803,E. Bouchard,Edmonton Oilers,0,2,0,1,2,2,1344,0,0,0,0.2,0.0,1559.5,0.0,0.4,Washington Capitals,3.9
 2026020499,2026-12-10,8480803,E. Bouchard,Edmonton Oilers,0,1,0,0,2,0,1450,0,0,0,0.1,0.0,1550.1,0.0,0.5,Buffalo Sabres,2.8
 2026020520,2026-12-12,8480803,E. Bouchard,Edmonton Oilers,0,1,0,2,0,2,1545,0,0,0,0.1,0.0,1572.7,0.0,0.5,Ottawa Senators,2.8
+2026020533,2026-12-14,8480803,E. Bouchard,Edmonton Oilers,0,1,0,2,0,0,1519,0,0,0,0.1,0.0,1579.6,0.0,0.6,Montréal Canadiens,3.1
 2023020588,2024-01-03,8480806,I. Lundestrom,Anaheim Ducks,0,0,0,0,2,0,643,0,0,0,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,3.7
 2023020604,2024-01-05,8480806,I. Lundestrom,Anaheim Ducks,0,0,0,0,0,0,774,0,0,0,0.0,0.0,643.0,0.0,0.0,Winnipeg Jets,1.9
 2023020620,2024-01-07,8480806,I. Lundestrom,Anaheim Ducks,0,0,0,1,1,0,760,0,0,0,0.0,0.0,708.5,0.0,0.0,Detroit Red Wings,4.0
@@ -112472,6 +112569,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8480834,T. Emberson,Edmonton Oilers,0,0,0,1,0,0,732,0,0,0,0.0,0.0,750.0,0.0,1.0,Washington Capitals,3.9
 2026020499,2026-12-10,8480834,T. Emberson,Edmonton Oilers,0,0,0,2,0,0,761,0,0,0,0.0,0.0,743.8,0.0,1.0,Buffalo Sabres,2.8
 2026020520,2026-12-12,8480834,T. Emberson,Edmonton Oilers,0,0,0,0,0,2,663,0,0,0,0.0,0.0,752.5,0.0,1.1,Ottawa Senators,2.8
+2026020533,2026-12-14,8480834,T. Emberson,Edmonton Oilers,0,0,0,1,0,0,707,0,0,0,0.0,0.0,739.1,0.0,1.0,Montréal Canadiens,3.1
 2023020004,2023-10-11,8480835,J. Drury,Carolina Hurricanes,0,0,0,0,1,0,561,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,0.0
 2023020032,2023-10-14,8480835,J. Drury,Carolina Hurricanes,0,0,0,0,0,0,505,0,0,0,0.0,0.0,561.0,0.0,0.0,Los Angeles Kings,5.0
 2023020034,2023-10-15,8480835,J. Drury,Carolina Hurricanes,0,0,0,1,0,0,567,0,0,0,0.0,0.0,533.0,0.0,0.0,Anaheim Ducks,4.0
@@ -113039,6 +113137,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8480839,R. Dahlin,Buffalo Sabres,1,0,0,1,1,0,1477,0,0,1,0.3,0.0,1505.7,0.0,0.9,Vancouver Canucks,4.0
 2026020499,2026-12-10,8480839,R. Dahlin,Buffalo Sabres,0,1,0,1,1,4,1712,0,0,0,0.4,0.0,1495.2,0.0,0.7,Edmonton Oilers,3.3
 2026020518,2026-12-12,8480839,R. Dahlin,Buffalo Sabres,0,1,0,0,2,0,1526,0,0,0,0.4,0.0,1513.1,0.0,0.6,Anaheim Ducks,4.0
+2026020531,2026-12-14,8480839,R. Dahlin,Buffalo Sabres,1,1,0,2,0,4,1671,0,0,1,0.4,0.0,1508.1,0.0,0.6,Ottawa Senators,2.3
 2024020017,2024-10-10,8480840,O. Back,Dallas Stars,0,0,0,0,0,0,544,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,3.5
 2024020032,2024-10-12,8480840,O. Bäck,Dallas Stars,0,0,0,0,0,0,670,0,0,0,0.0,0.0,544.0,0.0,0.0,New York Islanders,2.1
 2024020039,2024-10-13,8480840,O. Bäck,Dallas Stars,0,0,0,1,0,0,527,0,0,0,0.0,0.0,607.0,0.0,0.0,Seattle Kraken,3.0
@@ -113726,6 +113825,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8480849,B. Hayton,Utah Mammoth,0,0,0,0,0,0,627,0,0,0,0.2,0.0,892.3,0.0,0.1,Los Angeles Kings,3.0
 2026020507,2026-12-10,8480849,B. Hayton,Utah Mammoth,0,0,0,0,0,0,831,0,0,0,0.1,0.0,853.9,0.0,0.1,St. Louis Blues,3.4
 2026020522,2026-12-12,8480849,B. Hayton,Utah Mammoth,1,1,0,1,1,0,792,0,0,1,0.0,0.0,860.6,0.0,0.1,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8480849,B. Hayton,Utah Mammoth,0,0,0,0,0,0,806,0,0,0,0.1,0.0,853.2,0.0,0.2,Colorado Avalanche,1.8
 2023021187,2024-04-01,8480851,A. Thomas,Los Angeles Kings,0,0,0,3,0,0,222,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,3.1
 2023021210,2024-04-04,8480851,A. Thomas,Los Angeles Kings,1,0,0,2,0,0,533,0,0,1,0.0,0.0,222.0,0.0,3.0,San Jose Sharks,4.5
 2023021227,2024-04-06,8480851,A. Thomas,Los Angeles Kings,0,0,0,0,1,0,683,0,0,0,0.5,0.0,377.5,0.0,2.5,Vancouver Canucks,2.6
@@ -114033,6 +114133,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8480855,J. McBain,Utah Mammoth,0,0,0,1,0,2,795,0,0,0,0.2,0.0,792.8,0.0,3.1,Los Angeles Kings,3.0
 2026020507,2026-12-10,8480855,J. McBain,Utah Mammoth,0,0,0,6,0,0,800,0,0,0,0.1,0.0,783.7,0.0,2.9,St. Louis Blues,3.4
 2026020522,2026-12-12,8480855,J. McBain,Utah Mammoth,0,2,0,6,0,0,620,0,0,0,0.1,0.0,789.4,0.0,3.3,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8480855,J. McBain,Utah Mammoth,0,1,0,4,0,0,829,0,0,0,0.1,0.0,770.7,0.0,3.5,Colorado Avalanche,1.8
 2023020012,2023-10-12,8480860,K. Bahl,New Jersey Devils,0,0,0,4,1,0,1126,0,0,0,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,0.0
 2023020017,2023-10-13,8480860,K. Bahl,New Jersey Devils,0,0,0,4,1,0,1184,0,0,0,0.0,0.0,1126.0,0.0,4.0,Arizona Coyotes,0.0
 2023020036,2023-10-16,8480860,K. Bahl,New Jersey Devils,0,0,0,3,2,0,1066,0,0,0,0.0,0.0,1155.0,0.0,4.0,Florida Panthers,4.0
@@ -114555,6 +114656,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8480865,N. Dobson,Montréal Canadiens,1,0,0,0,3,0,1213,0,0,1,0.0,0.0,1266.8,0.0,1.5,Florida Panthers,2.6
 2026020500,2026-12-10,8480865,N. Dobson,Montréal Canadiens,0,0,0,0,2,0,1197,0,0,0,0.1,0.0,1273.4,0.0,1.4,Anaheim Ducks,3.8
 2026020515,2026-12-12,8480865,N. Dobson,Montréal Canadiens,0,0,0,1,1,0,1165,0,0,0,0.1,0.0,1261.6,0.0,1.0,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8480865,N. Dobson,Montréal Canadiens,1,0,0,0,2,0,1249,0,0,1,0.1,0.0,1257.1,0.0,1.0,Edmonton Oilers,3.0
 2023020031,2023-10-14,8480870,B. Groulx,Anaheim Ducks,0,0,0,1,0,0,872,0,0,0,0.0,0.0,0.0,0.0,0.0,Vegas Golden Knights,1.0
 2023020034,2023-10-15,8480870,B. Groulx,Anaheim Ducks,0,0,0,0,1,0,982,0,0,0,0.0,0.0,872.0,0.0,1.0,Carolina Hurricanes,4.0
 2023020059,2023-10-19,8480870,B. Groulx,Anaheim Ducks,0,0,0,3,0,0,619,0,0,0,0.0,0.0,927.0,0.0,0.5,Dallas Stars,1.5
@@ -115892,6 +115994,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8480891,M. Kesselring,San Jose Sharks,0,0,0,2,1,0,1078,0,0,0,0.0,0.0,1125.1,0.0,1.0,New York Rangers,2.2
 2026020460,2026-12-04,8480891,M. Kesselring,San Jose Sharks,0,1,0,2,2,0,1267,0,0,0,0.0,0.0,1122.9,0.0,1.0,New York Islanders,2.7
 2026020513,2026-12-11,8480891,M. Kesselring,San Jose Sharks,0,0,0,0,3,5,815,0,0,0,0.0,0.0,1136.6,0.0,1.1,Los Angeles Kings,2.6
+2026020535,2026-12-14,8480891,M. Kesselring,San Jose Sharks,0,1,0,0,0,0,1178,0,0,0,0.0,0.0,1106.3,0.0,1.0,Vancouver Canucks,4.2
 2023020011,2023-10-12,8480893,K. Marchenko,Columbus Blue Jackets,0,2,0,0,1,2,879,0,0,0,0.0,0.0,0.0,0.0,0.0,Philadelphia Flyers,0.0
 2023020022,2023-10-14,8480893,K. Marchenko,Columbus Blue Jackets,0,1,0,2,2,0,1011,0,0,0,0.0,0.0,879.0,0.0,0.0,New York Rangers,1.0
 2023020035,2023-10-16,8480893,K. Marchenko,Columbus Blue Jackets,0,0,0,0,0,0,966,0,0,0,0.0,0.0,945.0,0.0,1.0,Detroit Red Wings,4.0
@@ -117659,6 +117762,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8481024,L. Karlsson,Vancouver Canucks,0,0,0,0,4,0,768,0,0,0,0.2,0.0,860.5,0.0,1.3,Washington Capitals,3.9
 2026020508,2026-12-10,8481024,L. Karlsson,Vancouver Canucks,0,0,0,0,0,0,822,0,0,0,0.0,0.0,849.7,0.0,1.2,Nashville Predators,2.9
 2026020525,2026-12-12,8481024,L. Karlsson,Vancouver Canucks,0,1,0,0,1,0,229,0,0,0,0.0,0.0,839.6,0.0,1.0,Los Angeles Kings,2.6
+2026020535,2026-12-14,8481024,L. Karlsson,Vancouver Canucks,0,1,0,0,0,2,930,0,0,0,0.0,0.0,771.2,0.0,0.7,San Jose Sharks,4.6
 2023020170,2023-11-04,8481028,M. Pospisil,Calgary Flames,1,0,0,2,0,0,613,0,0,1,0.0,0.0,0.0,0.0,0.0,Seattle Kraken,3.1
 2023020186,2023-11-07,8481028,M. Pospisil,Calgary Flames,0,0,0,2,1,0,749,0,0,0,1.0,0.0,613.0,0.0,2.0,Nashville Predators,2.7
 2023020207,2023-11-10,8481028,M. Pospisil,Calgary Flames,1,0,0,6,0,0,770,0,0,1,0.5,0.0,681.0,0.0,2.0,Toronto Maple Leafs,3.4
@@ -118200,6 +118304,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8481032,P. Cotter,Vancouver Canucks,0,0,0,1,0,0,542,0,0,0,0.1,0.0,840.2,0.0,3.5,Washington Capitals,3.9
 2026020508,2026-12-10,8481032,P. Cotter,Vancouver Canucks,0,0,0,4,1,0,863,0,0,0,0.1,0.0,815.5,0.0,3.3,Nashville Predators,2.9
 2026020525,2026-12-12,8481032,P. Cotter,Vancouver Canucks,0,0,0,0,0,0,180,0,0,0,0.1,0.0,815.2,0.0,3.1,Los Angeles Kings,2.6
+2026020535,2026-12-14,8481032,P. Cotter,Vancouver Canucks,0,0,0,2,0,0,802,0,0,0,0.1,0.0,737.9,0.0,2.6,San Jose Sharks,4.6
 2024010102,2024-10-05,8481042,N. Kovalenko,Colorado Avalanche,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,Utah Utah Hockey Club,0.0
 2024020010,2024-10-09,8481042,N. Kovalenko,Colorado Avalanche,0,0,0,2,0,0,897,0,0,0,0.0,0.0,0.0,0.0,0.0,Vegas Golden Knights,3.6
 2024020034,2024-10-12,8481042,N. Kovalenko,Colorado Avalanche,0,0,0,3,0,0,830,0,0,0,0.0,0.0,448.5,0.0,1.0,Columbus Blue Jackets,3.8
@@ -119326,6 +119431,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020405,2026-11-27,8481122,S. Benoit,Philadelphia Flyers,0,1,0,0,2,0,625,0,0,0,0.1,0.0,860.6,0.0,2.6,Vancouver Canucks,4.2
 2026020423,2026-11-28,8481122,S. Benoit,Philadelphia Flyers,0,0,0,4,1,0,351,0,0,0,0.1,0.0,827.3,0.0,2.3,New York Islanders,2.7
 2026020511,2026-12-11,8481122,S. Benoit,Philadelphia Flyers,0,1,0,6,1,5,1035,0,0,0,0.1,0.0,784.6,0.0,2.6,Calgary Flames,3.6
+2026020532,2026-12-14,8481122,S. Benoit,Philadelphia Flyers,0,1,0,4,0,0,819,0,0,0,0.1,0.0,801.1,0.0,3.0,Florida Panthers,2.7
 2024010092,2024-10-04,8481133,C. Reinhardt,Ottawa Senators,0,0,0,0,0,4,1034,0,0,0,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,3.3
 2024010101,2024-10-05,8481133,C. Reinhardt,Ottawa Senators,0,0,0,0,0,0,880,0,0,0,0.0,0.0,1034.0,0.0,0.0,Montréal Canadiens,4.1
 2024020118,2024-10-25,8481133,C. Reinhardt,Ottawa Senators,0,1,0,1,0,0,410,0,0,0,0.0,0.0,957.0,0.0,0.0,Vegas Golden Knights,3.2
@@ -119613,6 +119719,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8481163,C. Wouters,Vancouver Canucks,0,0,0,4,0,0,509,0,0,0,0.0,0.0,723.3333333333334,0.0,3.0,Washington Capitals,3.9
 2026020508,2026-12-10,8481163,C. Wouters,Vancouver Canucks,0,0,0,3,0,5,778,0,0,0,0.0,0.0,669.75,0.0,3.25,Nashville Predators,2.9
 2026020525,2026-12-12,8481163,C. Wouters,Vancouver Canucks,0,0,0,1,0,0,193,0,0,0,0.0,0.0,691.4,0.0,3.2,Los Angeles Kings,2.6
+2026020535,2026-12-14,8481163,C. Wouters,Vancouver Canucks,0,0,0,2,0,0,621,0,0,0,0.0,0.0,608.3333333333334,0.0,2.8333333333333335,San Jose Sharks,4.6
 2023020003,2023-10-10,8481167,B. Pachal,Vegas Golden Knights,0,0,0,2,1,2,969,0,0,0,0.0,0.0,0.0,0.0,0.0,Seattle Kraken,0.0
 2023020016,2023-10-12,8481167,B. Pachal,Vegas Golden Knights,1,0,0,2,2,0,1008,0,0,1,0.0,0.0,969.0,0.0,2.0,San Jose Sharks,0.0
 2023020031,2023-10-14,8481167,B. Pachal,Vegas Golden Knights,0,0,0,0,2,0,1159,0,0,0,0.5,0.0,988.5,0.0,2.0,Anaheim Ducks,0.0
@@ -120126,6 +120233,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8481186,L. O'Connor,Colorado Avalanche,0,0,0,0,0,0,654,0,0,0,0.2,0.0,826.2,0.0,1.3,New York Rangers,2.2
 2026020482,2026-12-07,8481186,L. O'Connor,Colorado Avalanche,0,0,0,1,0,0,794,0,0,0,0.2,0.0,808.0,0.0,1.2,New York Islanders,2.8
 2026020524,2026-12-12,8481186,L. O'Connor,Colorado Avalanche,0,0,0,0,0,0,590,0,0,0,0.2,0.0,803.0,0.0,1.3,Washington Capitals,3.2
+2026020534,2026-12-14,8481186,L. O'Connor,Colorado Avalanche,0,0,0,0,0,2,724,0,0,0,0.2,0.0,789.6,0.0,1.2,Utah Mammoth,3.8
 2023020088,2023-10-24,8481206,J. Ludvig,Pittsburgh Penguins,0,0,0,2,0,0,329,0,0,0,0.0,0.0,0.0,0.0,0.0,Dallas Stars,2.25
 2023020283,2023-11-22,8481206,J. Ludvig,Pittsburgh Penguins,0,0,0,1,1,2,561,0,0,0,0.0,0.0,329.0,0.0,2.0,New York Rangers,2.6
 2023020301,2023-11-24,8481206,J. Ludvig,Pittsburgh Penguins,0,0,0,3,1,0,702,0,0,0,0.0,0.0,445.0,0.0,1.5,Buffalo Sabres,3.4
@@ -121417,6 +121525,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8481522,P. Krebs,Buffalo Sabres,0,0,0,2,0,2,994,0,0,0,0.0,0.0,945.8,0.0,1.9,Vancouver Canucks,4.0
 2026020499,2026-12-10,8481522,P. Krebs,Buffalo Sabres,0,0,0,2,0,0,689,0,0,0,0.0,0.0,944.9,0.0,1.9,Edmonton Oilers,3.3
 2026020518,2026-12-12,8481522,P. Krebs,Buffalo Sabres,1,0,0,0,1,2,845,0,0,1,0.0,0.0,909.9,0.0,1.9,Anaheim Ducks,4.0
+2026020531,2026-12-14,8481522,P. Krebs,Buffalo Sabres,0,0,0,0,0,0,702,0,0,0,0.1,0.0,903.4,0.0,1.9,Ottawa Senators,2.3
 2023020005,2023-10-11,8481523,K. Dach,Montréal Canadiens,0,2,0,3,0,0,1282,0,0,0,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,0.0
 2023020024,2023-10-14,8481523,K. Dach,Montréal Canadiens,0,0,0,0,0,0,280,0,0,0,0.0,0.0,1282.0,0.0,3.0,Chicago Blackhawks,2.5
 2024020006,2024-10-09,8481523,K. Dach,Montréal Canadiens,0,1,0,3,1,0,959,0,0,0,0.0,0.0,781.0,0.0,1.5,Toronto Maple Leafs,3.8
@@ -122368,6 +122477,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8481528,D. Cozens,Ottawa Senators,1,1,0,3,1,0,1113,0,0,1,0.3,0.0,1017.2,0.0,1.9,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8481528,D. Cozens,Ottawa Senators,1,0,0,0,1,0,912,0,0,1,0.4,0.0,1036.2,0.0,2.1,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8481528,D. Cozens,Ottawa Senators,0,0,0,0,0,0,1093,0,0,0,0.5,0.0,1023.5,0.0,2.0,Edmonton Oilers,3.2
+2026020531,2026-12-14,8481528,D. Cozens,Ottawa Senators,0,0,0,2,0,0,1009,0,0,0,0.3,0.0,1024.0,0.0,1.9,Buffalo Sabres,2.7
 2023020773,2024-01-28,8481532,A. Turcotte,Los Angeles Kings,0,0,0,0,0,0,468,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,3.0
 2023020779,2024-01-31,8481532,A. Turcotte,Los Angeles Kings,1,1,0,1,1,0,602,0,0,1,0.0,0.0,468.0,0.0,0.0,Nashville Predators,3.1
 2023020816,2024-02-10,8481532,A. Turcotte,Los Angeles Kings,0,0,0,0,0,0,212,0,0,0,0.5,0.0,535.0,0.0,0.5,Edmonton Oilers,1.6
@@ -122744,6 +122854,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8481533,T. Zegras,Philadelphia Flyers,0,0,0,0,0,0,1056,0,0,0,0.1,0.0,971.7,0.0,0.4,New York Islanders,2.7
 2026020473,2026-12-05,8481533,T. Zegras,Philadelphia Flyers,0,0,0,0,1,0,903,0,0,0,0.1,0.0,975.6,0.0,0.3,Minnesota Wild,2.7
 2026020511,2026-12-11,8481533,T. Zegras,Philadelphia Flyers,0,0,0,3,0,0,905,0,0,0,0.0,0.0,959.1,0.0,0.3,Calgary Flames,3.6
+2026020532,2026-12-14,8481533,T. Zegras,Philadelphia Flyers,1,0,0,1,0,0,977,0,0,1,0.0,0.0,929.5,0.0,0.6,Florida Panthers,2.7
 2023020159,2023-11-04,8481534,R. Lavoie,Edmonton Oilers,0,0,0,3,0,0,565,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,3.0
 2023020179,2023-11-06,8481534,R. Lavoie,Edmonton Oilers,0,0,0,2,0,0,586,0,0,0,0.0,0.0,565.0,0.0,3.0,Vancouver Canucks,2.1
 2023020203,2023-11-09,8481534,R. Lavoie,Edmonton Oilers,0,0,0,0,1,0,464,0,0,0,0.0,0.0,575.5,0.0,2.5,San Jose Sharks,5.0
@@ -123379,6 +123490,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8481540,C. Caufield,Montréal Canadiens,0,0,0,0,0,0,965,0,0,0,0.1,0.0,1120.5,0.0,0.9,Florida Panthers,2.6
 2026020500,2026-12-10,8481540,C. Caufield,Montréal Canadiens,0,0,0,0,0,0,993,0,0,0,0.0,0.0,1108.4,0.0,0.9,Anaheim Ducks,3.8
 2026020515,2026-12-12,8481540,C. Caufield,Montréal Canadiens,1,0,0,0,0,0,1008,0,0,1,0.0,0.0,1090.4,0.0,0.7,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8481540,C. Caufield,Montréal Canadiens,0,1,0,1,0,0,1050,0,0,0,0.1,0.0,1058.1,0.0,0.6,Edmonton Oilers,3.0
 2023020043,2023-10-17,8481541,S. Bolduc,New York Islanders,0,0,0,0,0,0,559,0,0,0,0.0,0.0,0.0,0.0,0.0,Arizona Coyotes,2.5
 2023020064,2023-10-20,8481541,S. Bolduc,New York Islanders,0,0,0,3,1,0,570,0,0,0,0.0,0.0,559.0,0.0,0.0,New Jersey Devils,3.3333333333333335
 2023020067,2023-10-21,8481541,S. Bolduc,New York Islanders,0,0,0,0,1,0,623,0,0,0,0.0,0.0,564.5,0.0,1.5,Buffalo Sabres,3.5
@@ -123976,6 +124088,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8481546,C. York,Philadelphia Flyers,0,0,0,0,2,0,1213,0,0,0,0.3,0.0,1023.2,0.0,0.8,New York Islanders,2.7
 2026020473,2026-12-05,8481546,C. York,Philadelphia Flyers,0,0,0,1,2,0,1219,0,0,0,0.3,0.0,1069.3,0.0,0.8,Minnesota Wild,2.7
 2026020511,2026-12-11,8481546,C. York,Philadelphia Flyers,0,0,0,0,1,0,1193,0,0,0,0.3,0.0,1113.6,0.0,0.8,Calgary Flames,3.6
+2026020532,2026-12-14,8481546,C. York,Philadelphia Flyers,0,0,0,1,2,0,1168,0,0,0,0.3,0.0,1123.3,0.0,0.8,Florida Panthers,2.7
 2025020814,2026-01-24,8481547,S. Lundmark,Tampa Bay Lightning,0,0,0,2,2,0,1005,0,0,0,0.0,0.0,0.0,0.0,0.0,Columbus Blue Jackets,3.2
 2023021001,2024-03-07,8481550,A. Beckman,Minnesota Wild,0,1,0,2,1,0,778,0,0,0,0.0,0.0,0.0,0.0,0.0,Arizona Coyotes,4.3
 2023021006,2024-03-08,8481550,A. Beckman,Minnesota Wild,0,0,0,1,1,0,545,0,0,0,0.0,0.0,778.0,0.0,2.0,Colorado Avalanche,2.4
@@ -127295,6 +127408,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8481596,S. Pinto,Ottawa Senators,0,0,0,1,1,0,1022,0,0,0,0.3,0.0,1221.8,0.0,1.1,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8481596,S. Pinto,Ottawa Senators,1,1,0,1,4,0,1231,0,0,1,0.3,0.0,1198.9,0.0,1.1,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8481596,S. Pinto,Ottawa Senators,0,0,0,4,0,0,1160,0,0,0,0.4,0.0,1202.3,0.0,1.0,Edmonton Oilers,3.2
+2026020531,2026-12-14,8481596,S. Pinto,Ottawa Senators,0,0,0,0,2,0,1363,0,0,0,0.4,0.0,1201.3,0.0,1.4,Buffalo Sabres,2.7
 2023020009,2023-10-11,8481598,P. Broberg,Edmonton Oilers,0,0,0,0,0,0,963,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,0.0
 2023020029,2023-10-14,8481598,P. Broberg,Edmonton Oilers,0,0,0,1,0,0,805,0,0,0,0.0,0.0,963.0,0.0,0.0,Vancouver Canucks,1.0
 2023020044,2023-10-17,8481598,P. Broberg,Edmonton Oilers,0,0,0,0,3,0,899,0,0,0,0.0,0.0,884.0,0.0,0.5,Nashville Predators,2.6666666666666665
@@ -128589,6 +128703,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8481606,J. Spence,Ottawa Senators,0,0,0,0,1,0,1037,0,0,0,0.0,0.0,1198.9,0.0,0.8,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8481606,J. Spence,Ottawa Senators,0,0,0,0,0,0,1037,0,0,0,0.0,0.0,1177.0,0.0,0.6,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8481606,J. Spence,Ottawa Senators,0,0,0,1,3,0,1153,0,0,0,0.0,0.0,1156.8,0.0,0.6,Edmonton Oilers,3.2
+2026020531,2026-12-14,8481606,J. Spence,Ottawa Senators,0,0,0,0,1,0,981,0,0,0,0.0,0.0,1155.3,0.0,0.7,Buffalo Sabres,2.7
 2024010092,2024-10-04,8481607,A. Johansson,Detroit Red Wings,0,0,0,1,1,2,791,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,3.0
 2024010100,2024-10-05,8481607,A. Johansson,Detroit Red Wings,0,0,0,0,4,0,1434,0,0,0,0.0,0.0,791.0,0.0,1.0,Toronto Maple Leafs,3.6
 2024020028,2024-10-12,8481607,A. Johansson,Detroit Red Wings,0,0,0,2,1,0,717,0,0,0,0.0,0.0,1112.5,0.0,0.5,Nashville Predators,3.2
@@ -129033,6 +129148,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8481617,V. Podkolzin,Edmonton Oilers,2,1,0,3,1,0,1140,0,0,1,0.5,0.0,1193.6,0.0,3.1,Washington Capitals,3.9
 2026020499,2026-12-10,8481617,V. Podkolzin,Edmonton Oilers,0,0,0,5,0,0,999,0,0,0,0.7,0.0,1192.8,0.0,3.2,Buffalo Sabres,2.8
 2026020520,2026-12-12,8481617,V. Podkolzin,Edmonton Oilers,0,0,0,3,0,0,1048,0,0,0,0.6,0.0,1219.4,0.0,3.5,Ottawa Senators,2.8
+2026020533,2026-12-14,8481617,V. Podkolzin,Edmonton Oilers,0,0,0,5,1,0,1099,0,0,0,0.4,0.0,1211.7,0.0,3.5,Montréal Canadiens,3.1
 2023020005,2023-10-11,8481618,A. Newhook,Montréal Canadiens,2,0,0,3,0,2,1006,0,0,1,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,0.0
 2023020024,2023-10-14,8481618,A. Newhook,Montréal Canadiens,0,0,0,1,0,0,886,0,0,0,2.0,0.0,1006.0,0.0,3.0,Chicago Blackhawks,2.5
 2023020041,2023-10-17,8481618,A. Newhook,Montréal Canadiens,1,0,0,1,1,0,986,0,0,1,1.0,0.0,946.0,0.0,2.0,Minnesota Wild,3.5
@@ -129263,6 +129379,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8481618,A. Newhook,Montréal Canadiens,0,0,0,1,0,0,826,0,0,0,0.2,0.0,1014.4,0.0,0.8,Florida Panthers,2.6
 2026020500,2026-12-10,8481618,A. Newhook,Montréal Canadiens,0,0,0,5,1,0,1004,0,0,0,0.2,0.0,1002.9,0.0,0.8,Anaheim Ducks,3.8
 2026020515,2026-12-12,8481618,A. Newhook,Montréal Canadiens,0,1,0,1,1,0,924,0,0,0,0.2,0.0,1011.5,0.0,1.2,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8481618,A. Newhook,Montréal Canadiens,0,1,0,3,1,0,888,0,0,0,0.2,0.0,1016.6,0.0,1.3,Edmonton Oilers,3.0
 2023020068,2023-10-21,8481624,I. Mikheyev,Vancouver Canucks,0,1,0,0,0,0,783,0,0,0,0.0,0.0,0.0,0.0,0.0,Florida Panthers,3.0
 2023020095,2023-10-24,8481624,I. Mikheyev,Vancouver Canucks,1,0,0,0,0,0,904,0,0,1,0.0,0.0,783.0,0.0,0.0,Nashville Predators,2.6666666666666665
 2023020116,2023-10-27,8481624,I. Mikheyev,Vancouver Canucks,1,0,0,0,0,0,825,0,0,1,0.5,0.0,843.5,0.0,0.0,St. Louis Blues,2.3333333333333335
@@ -130394,6 +130511,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8481708,Z. Jones,Utah Mammoth,1,0,0,1,1,0,1142,0,0,1,0.2,0.0,1012.1,0.0,0.4,Los Angeles Kings,3.0
 2026020507,2026-12-10,8481708,Z. Jones,Utah Mammoth,0,0,0,1,1,2,932,0,0,0,0.1,0.0,1038.5,0.0,0.4,St. Louis Blues,3.4
 2026020522,2026-12-12,8481708,Z. Jones,Utah Mammoth,0,0,0,0,0,0,803,0,0,0,0.1,0.0,1035.0,0.0,0.4,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8481708,Z. Jones,Utah Mammoth,0,0,0,0,0,0,788,0,0,0,0.1,0.0,1015.6,0.0,0.4,Colorado Avalanche,1.8
 2023020017,2023-10-13,8481711,M. Maccelli,Arizona Coyotes,0,0,0,0,0,0,998,0,0,0,0.0,0.0,0.0,0.0,0.0,New Jersey Devils,3.0
 2023020037,2023-10-16,8481711,M. Maccelli,Arizona Coyotes,0,0,0,0,1,2,760,0,0,0,0.0,0.0,998.0,0.0,0.0,New York Rangers,3.0
 2023020043,2023-10-17,8481711,M. Maccelli,Arizona Coyotes,0,0,0,0,0,0,1042,0,0,0,0.0,0.0,879.0,0.0,0.0,New York Islanders,2.0
@@ -131880,6 +131998,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8481806,L. Crevier,Buffalo Sabres,0,1,0,2,2,0,757,0,0,0,0.0,0.0,661.7,0.0,1.7,Vancouver Canucks,4.0
 2026020499,2026-12-10,8481806,L. Crevier,Buffalo Sabres,0,0,0,1,1,0,670,0,0,0,0.0,0.0,661.5,0.0,1.9,Edmonton Oilers,3.3
 2026020518,2026-12-12,8481806,L. Crevier,Buffalo Sabres,0,0,0,0,1,0,689,0,0,0,0.0,0.0,665.9,0.0,2.0,Anaheim Ducks,4.0
+2026020531,2026-12-14,8481806,L. Crevier,Buffalo Sabres,0,0,0,0,0,0,454,0,0,0,0.0,0.0,686.3,0.0,2.0,Ottawa Senators,2.3
 2023020030,2023-10-14,8481812,N. Knyzhov,San Jose Sharks,0,0,0,4,3,0,1180,0,0,0,0.0,0.0,0.0,0.0,0.0,Colorado Avalanche,2.0
 2023020047,2023-10-17,8481812,N. Knyzhov,San Jose Sharks,0,0,0,0,0,2,1013,0,0,0,0.0,0.0,1180.0,0.0,4.0,Carolina Hurricanes,4.666666666666667
 2023020062,2023-10-19,8481812,N. Knyzhov,San Jose Sharks,0,0,0,1,0,0,1305,0,0,0,0.0,0.0,1096.5,0.0,2.0,Boston Bruins,1.5
@@ -132192,6 +132311,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8482055,D. O'Connor,Vancouver Canucks,0,0,0,1,0,0,958,0,0,0,0.1,0.0,901.1,0.0,2.1,Washington Capitals,3.9
 2026020508,2026-12-10,8482055,D. O'Connor,Vancouver Canucks,1,0,0,0,1,0,946,0,0,1,0.0,0.0,922.4,0.0,1.9,Nashville Predators,2.9
 2026020525,2026-12-12,8482055,D. O'Connor,Vancouver Canucks,1,0,0,0,0,0,258,0,0,1,0.1,0.0,934.1,0.0,1.8,Los Angeles Kings,2.6
+2026020535,2026-12-14,8482055,D. O'Connor,Vancouver Canucks,0,1,0,0,0,0,963,0,0,0,0.2,0.0,904.4,0.0,1.7,San Jose Sharks,4.6
 2023020141,2023-11-01,8482061,B. Biro,Buffalo Sabres,2,0,0,0,1,0,639,0,0,1,0.0,0.0,0.0,0.0,0.0,Philadelphia Flyers,3.111111111111111
 2023020157,2023-11-03,8482061,B. Biro,Buffalo Sabres,0,0,0,0,0,0,921,0,0,0,2.0,0.0,639.0,0.0,0.0,Philadelphia Flyers,3.3
 2023020360,2023-12-02,8482061,B. Biro,Buffalo Sabres,0,0,0,0,1,0,613,0,0,0,1.0,0.0,780.0,0.0,0.0,Carolina Hurricanes,3.1
@@ -132894,6 +133014,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8482073,B. Schneider,New York Rangers,0,0,0,6,3,0,1467,0,0,0,0.0,0.0,1035.0,0.0,3.1,Colorado Avalanche,2.1
 2026020484,2026-12-07,8482073,B. Schneider,New York Rangers,0,1,0,2,2,0,1090,0,0,0,0.0,0.0,1059.1,0.0,3.7,New Jersey Devils,3.1
 2026020518,2026-12-12,8482073,B. Schneider,Buffalo Sabres,0,0,0,4,2,0,1287,0,0,0,0.0,0.0,1027.9,0.0,3.5,Anaheim Ducks,4.0
+2026020531,2026-12-14,8482073,B. Schneider,Buffalo Sabres,0,0,0,2,1,2,1151,0,0,0,0.0,0.0,1045.6,0.0,3.3,Ottawa Senators,2.3
 2023020142,2023-11-01,8482074,C. Zary,Calgary Flames,1,0,0,0,0,2,971,0,0,1,0.0,0.0,0.0,0.0,0.0,Dallas Stars,2.4285714285714284
 2023020170,2023-11-04,8482074,C. Zary,Calgary Flames,0,1,0,2,0,0,872,0,0,0,1.0,0.0,971.0,0.0,0.0,Seattle Kraken,3.1
 2023020186,2023-11-07,8482074,C. Zary,Calgary Flames,0,1,0,0,1,0,1136,0,0,0,0.5,0.0,921.5,0.0,1.0,Nashville Predators,2.7
@@ -133823,6 +133944,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8482079,M. Rossi,Vancouver Canucks,0,2,0,2,0,0,1522,0,0,0,0.3,0.0,1035.8,0.0,1.0,Washington Capitals,3.9
 2026020508,2026-12-10,8482079,M. Rossi,Vancouver Canucks,0,0,0,0,1,2,966,0,0,0,0.3,0.0,1105.4,0.0,1.1,Nashville Predators,2.9
 2026020525,2026-12-12,8482079,M. Rossi,Vancouver Canucks,0,0,0,1,0,0,432,0,0,0,0.3,0.0,1137.0,0.0,1.0,Los Angeles Kings,2.6
+2026020535,2026-12-14,8482079,M. Rossi,Vancouver Canucks,0,1,0,0,0,0,1119,0,0,0,0.3,0.0,1095.6,0.0,1.0,San Jose Sharks,4.6
 2024010099,2024-10-05,8482080,N. Gunler,Carolina Hurricanes,0,0,0,0,0,0,792,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,3.8
 2023020005,2023-10-11,8482087,K. Guhle,Montréal Canadiens,0,0,0,5,3,0,1164,0,0,0,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,0.0
 2023020024,2023-10-14,8482087,K. Guhle,Montréal Canadiens,0,1,0,1,3,2,1023,0,0,0,0.0,0.0,1164.0,0.0,5.0,Chicago Blackhawks,2.5
@@ -134707,6 +134829,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8482092,R. Greig,Ottawa Senators,0,0,0,1,2,0,1168,0,0,0,0.1,0.0,1105.9,0.0,1.2,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8482092,R. Greig,Ottawa Senators,0,0,0,0,2,0,1159,0,0,0,0.1,0.0,1105.8,0.0,1.3,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8482092,R. Greig,Ottawa Senators,0,0,0,1,1,2,1140,0,0,0,0.1,0.0,1105.8,0.0,1.1,Edmonton Oilers,3.2
+2026020531,2026-12-14,8482092,R. Greig,Ottawa Senators,0,1,0,0,0,4,966,0,0,0,0.1,0.0,1115.7,0.0,0.9,Buffalo Sabres,2.7
 2023020004,2023-10-11,8482093,S. Jarvis,Carolina Hurricanes,0,1,0,8,0,0,1309,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,0.0
 2023020032,2023-10-14,8482093,S. Jarvis,Carolina Hurricanes,0,0,0,0,0,2,1141,0,0,0,0.0,0.0,1309.0,0.0,8.0,Los Angeles Kings,5.0
 2023020034,2023-10-15,8482093,S. Jarvis,Carolina Hurricanes,0,0,0,0,0,0,1087,0,0,0,0.0,0.0,1225.0,0.0,4.0,Anaheim Ducks,4.0
@@ -135246,6 +135369,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8482095,T. Kleven,Ottawa Senators,1,0,0,0,1,0,1171,0,0,1,0.0,0.0,949.5,0.0,1.6,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8482095,T. Kleven,Ottawa Senators,0,1,0,2,0,2,1138,0,0,0,0.1,0.0,973.9,0.0,1.3,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8482095,T. Kleven,Ottawa Senators,0,0,0,4,0,0,1009,0,0,0,0.1,0.0,991.0,0.0,1.2,Edmonton Oilers,3.2
+2026020531,2026-12-14,8482095,T. Kleven,Ottawa Senators,0,1,0,1,3,0,935,0,0,0,0.1,0.0,986.6,0.0,1.5,Buffalo Sabres,2.7
 2023020485,2023-12-19,8482097,J. Quinn,Buffalo Sabres,0,0,0,2,0,0,875,0,0,0,0.0,0.0,0.0,0.0,0.0,Columbus Blue Jackets,4.0
 2023020498,2023-12-21,8482097,J. Quinn,Buffalo Sabres,1,0,0,0,1,4,993,0,0,1,0.0,0.0,875.0,0.0,2.0,Toronto Maple Leafs,2.9
 2023020522,2023-12-23,8482097,J. Quinn,Buffalo Sabres,1,0,0,0,0,0,910,0,0,1,0.5,0.0,934.0,0.0,1.0,New York Rangers,3.4
@@ -135473,6 +135597,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8482097,J. Quinn,Buffalo Sabres,0,2,0,0,0,0,916,0,0,0,0.5,0.0,1101.2,0.0,0.5,Vancouver Canucks,4.0
 2026020499,2026-12-10,8482097,J. Quinn,Buffalo Sabres,0,0,0,1,1,2,1406,0,0,0,0.5,0.0,1074.6,0.0,0.5,Edmonton Oilers,3.3
 2026020518,2026-12-12,8482097,J. Quinn,Buffalo Sabres,0,0,0,0,1,0,1132,0,0,0,0.5,0.0,1109.1,0.0,0.5,Anaheim Ducks,4.0
+2026020531,2026-12-14,8482097,J. Quinn,Buffalo Sabres,1,0,0,3,0,0,1264,0,0,1,0.5,0.0,1114.6,0.0,0.4,Ottawa Senators,2.3
 2025020014,2025-10-09,8482100,A. Nikishin,Carolina Hurricanes,0,1,0,3,2,0,934,0,0,0,0.0,0.0,0.0,0.0,0.0,New Jersey Devils,3.2
 2025020030,2025-10-11,8482100,A. Nikishin,Carolina Hurricanes,0,1,0,4,1,0,1008,0,0,0,0.0,0.0,934.0,0.0,3.0,Philadelphia Flyers,3.4
 2025020055,2025-10-14,8482100,A. Nikishin,Carolina Hurricanes,0,1,0,1,1,2,1034,0,0,0,0.0,0.0,971.0,0.0,3.5,San Jose Sharks,4.4
@@ -135918,6 +136043,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8482105,J. Sanderson,Ottawa Senators,1,0,0,0,1,0,1291,0,0,1,0.0,0.0,1455.3,0.0,0.3,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8482105,J. Sanderson,Ottawa Senators,0,0,0,1,2,0,1297,0,0,0,0.1,0.0,1440.1,0.0,0.3,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8482105,J. Sanderson,Ottawa Senators,0,0,0,1,3,0,1484,0,0,0,0.1,0.0,1421.9,0.0,0.4,Edmonton Oilers,3.2
+2026020531,2026-12-14,8482105,J. Sanderson,Ottawa Senators,0,0,0,0,2,0,1477,0,0,0,0.1,0.0,1429.7,0.0,0.5,Buffalo Sabres,2.7
 2025021031,2026-03-12,8482107,M. Benning,Florida Panthers,0,1,0,1,1,0,1009,0,0,0,0.0,0.0,0.0,0.0,0.0,Columbus Blue Jackets,2.8
 2025021062,2026-03-15,8482107,M. Benning,Florida Panthers,0,0,0,1,0,0,1044,0,0,0,0.0,0.0,1009.0,0.0,1.0,Seattle Kraken,3.4
 2025021074,2026-03-17,8482107,M. Benning,Florida Panthers,0,0,0,0,3,0,883,0,0,0,0.0,0.0,1026.5,0.0,1.0,Vancouver Canucks,4.1
@@ -136945,6 +137071,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8482113,A. Lundell,Florida Panthers,1,0,0,0,0,0,932,0,0,1,0.4,0.0,994.7,0.0,1.4,Montréal Canadiens,3.2
 2026020503,2026-12-10,8482113,A. Lundell,Florida Panthers,0,0,0,0,2,0,1200,0,0,0,0.3,0.0,992.9,0.0,1.1,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8482113,A. Lundell,Florida Panthers,1,1,0,2,0,2,1162,0,0,1,0.2,0.0,1018.9,0.0,1.0,Detroit Red Wings,3.6
+2026020532,2026-12-14,8482113,A. Lundell,Florida Panthers,0,0,0,5,1,0,1085,0,0,0,0.3,0.0,1030.0,0.0,1.2,Philadelphia Flyers,2.7
 2023020004,2023-10-11,8482116,T. Stützle,Ottawa Senators,1,0,0,2,0,4,1304,0,0,1,0.0,0.0,0.0,0.0,0.0,Carolina Hurricanes,0.0
 2023020019,2023-10-14,8482116,T. Stützle,Ottawa Senators,0,1,0,1,1,2,1237,0,0,0,1.0,0.0,1304.0,0.0,2.0,Philadelphia Flyers,2.0
 2023020033,2023-10-15,8482116,T. Stützle,Ottawa Senators,1,0,0,1,1,2,1322,0,0,1,0.5,0.0,1270.5,0.0,1.5,Tampa Bay Lightning,4.5
@@ -137224,6 +137351,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8482116,T. Stützle,Ottawa Senators,0,2,0,2,2,0,1117,0,0,0,0.6,0.0,1227.3,0.0,1.5,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8482116,T. Stützle,Ottawa Senators,0,0,0,3,1,0,1041,0,0,0,0.5,0.0,1220.7,0.0,1.6,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8482116,T. Stützle,Ottawa Senators,0,0,0,1,0,0,1119,0,0,0,0.5,0.0,1198.3,0.0,1.9,Edmonton Oilers,3.2
+2026020531,2026-12-14,8482116,T. Stützle,Ottawa Senators,2,0,0,3,0,0,1375,0,0,1,0.5,0.0,1163.6,0.0,1.7,Buffalo Sabres,2.7
 2023020002,2023-10-10,8482117,L. Reichel,Chicago Blackhawks,0,0,0,0,0,0,885,0,0,0,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,0.0
 2023020006,2023-10-11,8482117,L. Reichel,Chicago Blackhawks,0,0,0,0,0,0,907,0,0,0,0.0,0.0,885.0,0.0,0.0,Boston Bruins,0.0
 2023020024,2023-10-14,8482117,L. Reichel,Chicago Blackhawks,0,0,0,0,1,0,945,0,0,0,0.0,0.0,896.0,0.0,0.0,Montréal Canadiens,5.0
@@ -138638,6 +138766,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8482142,J. Drysdale,Philadelphia Flyers,0,1,0,0,0,0,1321,0,0,0,0.2,0.0,1210.1,0.0,0.2,New York Islanders,2.7
 2026020473,2026-12-05,8482142,J. Drysdale,Philadelphia Flyers,0,0,0,0,2,0,1407,0,0,0,0.2,0.0,1198.2,0.0,0.2,Minnesota Wild,2.7
 2026020511,2026-12-11,8482142,J. Drysdale,Philadelphia Flyers,0,1,0,1,1,0,1250,0,0,0,0.2,0.0,1197.5,0.0,0.2,Calgary Flames,3.6
+2026020532,2026-12-14,8482142,J. Drysdale,Philadelphia Flyers,0,1,0,0,1,0,1334,0,0,0,0.2,0.0,1182.5,0.0,0.3,Florida Panthers,2.7
 2023020607,2024-01-06,8482144,J. Thompson,Tampa Bay Lightning,0,0,0,2,0,0,699,0,0,0,0.0,0.0,0.0,0.0,0.0,Boston Bruins,3.1
 2023021293,2024-04-15,8482144,J. Thompson,San Jose Sharks,0,0,0,1,1,0,958,0,0,0,0.0,0.0,699.0,0.0,2.0,Edmonton Oilers,2.4
 2023021309,2024-04-18,8482144,J. Thompson,San Jose Sharks,0,0,0,1,2,0,1164,0,0,0,0.0,0.0,828.5,0.0,1.5,Calgary Flames,3.9
@@ -140364,6 +140493,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8482159,T. Foerster,Philadelphia Flyers,0,0,0,2,0,2,949,0,0,0,0.3,0.0,988.6,0.0,2.5,New York Islanders,2.7
 2026020473,2026-12-05,8482159,T. Foerster,Philadelphia Flyers,0,0,0,3,0,0,1011,0,0,0,0.2,0.0,976.5,0.0,2.5,Minnesota Wild,2.7
 2026020511,2026-12-11,8482159,T. Foerster,Philadelphia Flyers,3,0,0,1,0,0,1008,0,0,1,0.2,0.0,972.9,0.0,2.6,Calgary Flames,3.6
+2026020532,2026-12-14,8482159,T. Foerster,Philadelphia Flyers,0,0,0,1,2,0,1067,0,0,0,0.5,0.0,975.1,0.0,2.6,Florida Panthers,2.7
 2026020221,2026-10-31,8482160,M. Chromiak,Los Angeles Kings,0,0,0,1,0,0,1051,0,0,0,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,3.5
 2026020249,2026-11-04,8482160,M. Chromiak,Los Angeles Kings,0,0,0,1,0,0,543,0,0,0,0.0,0.0,1051.0,0.0,1.0,San Jose Sharks,3.0
 2023020162,2023-11-04,8482162,R. Jarventie,Ottawa Senators,0,0,0,1,3,0,398,0,0,0,0.0,0.0,0.0,0.0,0.0,Tampa Bay Lightning,3.2
@@ -140576,6 +140706,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8482166,S. Mukhamadullin,Edmonton Oilers,0,0,0,0,3,0,852,0,0,0,0.0,0.0,875.1,0.0,0.3,Washington Capitals,3.9
 2026020499,2026-12-10,8482166,S. Mukhamadullin,Edmonton Oilers,0,0,0,0,1,0,908,0,0,0,0.0,0.0,871.6,0.0,0.3,Buffalo Sabres,2.8
 2026020520,2026-12-12,8482166,S. Mukhamadullin,Edmonton Oilers,0,0,0,0,0,0,968,0,0,0,0.0,0.0,877.0,0.0,0.2,Ottawa Senators,2.8
+2026020533,2026-12-14,8482166,S. Mukhamadullin,Edmonton Oilers,0,0,0,2,1,0,882,0,0,0,0.0,0.0,861.3,0.0,0.2,Montréal Canadiens,3.1
 2025020503,2025-12-13,8482167,B. Trineyev,Washington Capitals,0,0,0,0,1,0,705,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,3.8
 2025020539,2025-12-18,8482167,B. Trineyev,Washington Capitals,0,0,0,1,1,0,558,0,0,0,0.0,0.0,705.0,0.0,0.0,Toronto Maple Leafs,2.1
 2024010093,2024-10-04,8482168,M. Groshev,Tampa Bay Lightning,0,0,0,2,1,0,712,0,0,0,0.0,0.0,0.0,0.0,0.0,Carolina Hurricanes,2.1
@@ -142054,6 +142185,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8482245,A. Zub,Ottawa Senators,0,0,0,1,3,0,1200,0,0,0,0.1,0.0,1186.3,0.0,0.5,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8482245,A. Zub,Ottawa Senators,0,0,0,0,1,0,1212,0,0,0,0.1,0.0,1178.4,0.0,0.6,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8482245,A. Zub,Ottawa Senators,0,0,0,3,0,2,1170,0,0,0,0.1,0.0,1172.8,0.0,0.6,Edmonton Oilers,3.2
+2026020531,2026-12-14,8482245,A. Zub,Ottawa Senators,0,0,0,0,1,2,1219,0,0,0,0.1,0.0,1165.1,0.0,0.9,Buffalo Sabres,2.7
 2025090001,2026-02-11,8482247,M. Lehtonen,Finland,0,0,0,0,0,0,443,0,0,0,0.0,0.0,0.0,0.0,0.0,Slovakia Slovakia,0.0
 2025090013,2026-02-14,8482247,M. Lehtonen,Finland,0,0,0,0,0,0,0,0,0,0,0.0,0.0,443.0,0.0,0.0,Italy,4.0
 2023020076,2023-10-21,8482250,C. Burke,Carolina Hurricanes,0,0,0,3,0,0,426,0,0,0,0.0,0.0,0.0,0.0,0.0,Colorado Avalanche,1.0
@@ -144277,6 +144409,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8482659,J. Doan,Buffalo Sabres,0,0,0,1,0,0,942,0,0,0,0.1,0.0,891.2,0.0,0.7,Vancouver Canucks,4.0
 2026020499,2026-12-10,8482659,J. Doan,Buffalo Sabres,0,0,0,0,4,2,1000,0,0,0,0.1,0.0,912.3,0.0,0.7,Edmonton Oilers,3.3
 2026020518,2026-12-12,8482659,J. Doan,Buffalo Sabres,0,0,0,1,0,0,1171,0,0,0,0.1,0.0,920.2,0.0,0.6,Anaheim Ducks,4.0
+2026020531,2026-12-14,8482659,J. Doan,Buffalo Sabres,0,0,0,1,0,0,1317,0,0,0,0.1,0.0,935.9,0.0,0.7,Ottawa Senators,2.3
 2023020022,2023-10-14,8482660,K. Johnson,Columbus Blue Jackets,0,1,0,0,1,0,747,0,0,0,0.0,0.0,0.0,0.0,0.0,New York Rangers,1.0
 2023020035,2023-10-16,8482660,K. Johnson,Columbus Blue Jackets,0,0,0,1,1,0,864,0,0,0,0.0,0.0,747.0,0.0,0.0,Detroit Red Wings,4.0
 2023020063,2023-10-20,8482660,K. Johnson,Columbus Blue Jackets,0,0,0,0,0,0,672,0,0,0,0.0,0.0,805.5,0.0,0.5,Calgary Flames,3.25
@@ -145354,6 +145487,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8482671,O. Power,Buffalo Sabres,1,2,0,0,0,0,1390,0,0,1,0.1,0.0,1403.6,0.0,0.4,Vancouver Canucks,4.0
 2026020499,2026-12-10,8482671,O. Power,Buffalo Sabres,0,0,0,2,1,0,1428,0,0,0,0.1,0.0,1402.0,0.0,0.4,Edmonton Oilers,3.3
 2026020518,2026-12-12,8482671,O. Power,Buffalo Sabres,1,1,0,1,2,0,1354,0,0,1,0.1,0.0,1400.1,0.0,0.6,Anaheim Ducks,4.0
+2026020531,2026-12-14,8482671,O. Power,Buffalo Sabres,0,0,0,0,1,2,1364,0,0,0,0.2,0.0,1405.5,0.0,0.6,Ottawa Senators,2.3
 2025020590,2025-12-27,8482673,X. Bourgault,Ottawa Senators,0,0,0,0,0,0,403,0,0,0,0.0,0.0,0.0,0.0,0.0,Toronto Maple Leafs,3.0
 2025020841,2026-01-28,8482673,X. Bourgault,Ottawa Senators,0,0,0,3,0,0,312,0,0,0,0.0,0.0,403.0,0.0,0.0,Colorado Avalanche,3.0
 2026020222,2026-10-31,8482673,X. Bourgault,Ottawa Senators,0,0,0,0,0,0,445,0,0,0,0.0,0.0,357.5,0.0,1.5,San Jose Sharks,3.2
@@ -146171,6 +146305,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8482699,D. Guenther,Utah Mammoth,0,0,0,1,0,0,1032,0,0,0,0.2,0.0,1060.5,0.0,1.0,Los Angeles Kings,3.0
 2026020507,2026-12-10,8482699,D. Guenther,Utah Mammoth,1,0,0,0,1,0,970,0,0,1,0.2,0.0,1047.9,0.0,1.1,St. Louis Blues,3.4
 2026020522,2026-12-12,8482699,D. Guenther,Utah Mammoth,1,0,0,1,0,2,899,0,0,1,0.2,0.0,1043.4,0.0,1.0,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8482699,D. Guenther,Utah Mammoth,1,1,0,0,0,4,1001,0,0,1,0.3,0.0,1029.3,0.0,0.9,Colorado Avalanche,1.8
 2024010094,2024-10-04,8482700,N. Allan,Chicago Blackhawks,0,0,0,1,0,0,800,0,0,0,0.0,0.0,0.0,0.0,0.0,Minnesota Wild,3.2
 2024010104,2024-10-05,8482700,N. Allan,Chicago Blackhawks,1,1,0,0,0,0,0,0,0,1,0.0,0.0,800.0,0.0,1.0,St. Louis Blues,3.2
 2024020005,2024-10-08,8482700,N. Allan,Chicago Blackhawks,0,0,0,0,0,0,626,0,0,0,0.5,0.0,400.0,0.0,0.5,Utah Utah Hockey Club,1.0
@@ -146582,6 +146717,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8482703,C. Dach,Edmonton Oilers,0,0,0,6,0,0,822,0,0,0,0.3,0.0,808.6,0.0,3.3,Washington Capitals,3.9
 2026020499,2026-12-10,8482703,C. Dach,Edmonton Oilers,0,0,0,4,1,2,800,0,0,0,0.3,0.0,796.2,0.0,3.5,Buffalo Sabres,2.8
 2026020520,2026-12-12,8482703,C. Dach,Edmonton Oilers,0,0,0,11,1,0,953,0,0,0,0.3,0.0,807.7,0.0,3.6,Ottawa Senators,2.8
+2026020533,2026-12-14,8482703,C. Dach,Edmonton Oilers,0,0,0,4,0,2,939,0,0,0,0.3,0.0,827.2,0.0,4.6,Montréal Canadiens,3.1
 2023020011,2023-10-12,8482705,C. Sillinger,Columbus Blue Jackets,0,0,0,4,3,0,864,0,0,0,0.0,0.0,0.0,0.0,0.0,Philadelphia Flyers,0.0
 2023020022,2023-10-14,8482705,C. Sillinger,Columbus Blue Jackets,0,1,0,2,0,0,875,0,0,0,0.0,0.0,864.0,0.0,4.0,New York Rangers,1.0
 2023020035,2023-10-16,8482705,C. Sillinger,Columbus Blue Jackets,0,0,0,3,0,0,878,0,0,0,0.0,0.0,869.5,0.0,3.0,Detroit Red Wings,4.0
@@ -147988,6 +148124,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020397,2026-11-25,8482737,Z. Bolduc,Montréal Canadiens,0,0,0,3,1,0,806,0,0,0,0.2,0.0,917.9,0.0,1.5,Colorado Avalanche,2.6
 2026020415,2026-11-28,8482737,Z. Bolduc,Montréal Canadiens,0,0,0,0,0,2,800,0,0,0,0.2,0.0,920.4,0.0,1.8,Vegas Golden Knights,3.1
 2026020515,2026-12-12,8482737,Z. Bolduc,Montréal Canadiens,1,0,0,2,0,0,776,0,0,1,0.2,0.0,905.7,0.0,1.6,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8482737,Z. Bolduc,Montréal Canadiens,0,0,0,2,1,0,804,0,0,0,0.2,0.0,886.5,0.0,1.5,Edmonton Oilers,3.0
 2024010098,2024-10-05,8482739,B. Harrison,Boston Bruins,0,0,0,1,0,0,864,0,0,0,0.0,0.0,0.0,0.0,0.0,Washington Capitals,2.7
 2023020013,2023-10-12,8482740,W. Johnston,Dallas Stars,0,1,0,1,1,0,1035,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,0.0
 2023020048,2023-10-17,8482740,W. Johnston,Dallas Stars,0,0,0,0,1,0,1184,0,0,0,0.0,0.0,1035.0,0.0,1.0,Vegas Golden Knights,1.0
@@ -148361,6 +148498,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020064,2026-10-08,8482742,Z. L'Heureux,Colorado Avalanche,0,1,0,2,0,5,656,0,0,0,0.2,0.0,827.3,0.0,2.4,Calgary Flames,3.5
 2026020080,2026-10-10,8482742,Z. L'Heureux,Colorado Avalanche,0,0,0,3,0,2,477,0,0,0,0.2,0.0,806.5,0.0,2.5,Toronto Maple Leafs,3.8
 2026020100,2026-10-13,8482742,Z. L'Heureux,Colorado Avalanche,0,0,0,0,0,0,0,0,0,0,0.1,0.0,752.7,0.0,2.4,Dallas Stars,2.4
+2026020534,2026-12-14,8482742,Z. L'Heureux,Colorado Avalanche,0,0,0,2,0,2,346,0,0,0,0.1,0.0,660.4,0.0,2.2,Utah Mammoth,3.8
 2023021145,2024-03-26,8482744,J. Malatesta,Columbus Blue Jackets,0,0,0,8,1,5,703,0,0,0,0.0,0.0,0.0,0.0,0.0,Arizona Coyotes,3.3
 2023021154,2024-03-28,8482744,J. Malatesta,Columbus Blue Jackets,0,0,0,5,0,0,433,0,0,0,0.0,0.0,703.0,0.0,8.0,Pittsburgh Penguins,3.9
 2023021171,2024-03-30,8482744,J. Malatesta,Columbus Blue Jackets,0,0,0,2,0,0,329,0,0,0,0.0,0.0,568.0,0.0,6.5,Pittsburgh Penguins,3.6
@@ -149331,6 +149469,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020425,2026-11-28,8482768,F. Svechkov,Colorado Avalanche,0,0,0,0,0,0,616,0,0,0,0.1,0.0,640.1,0.0,1.0,San Jose Sharks,3.6
 2026020440,2026-12-01,8482768,F. Svechkov,Colorado Avalanche,0,1,0,2,1,0,643,0,0,0,0.1,0.0,646.4,0.0,0.9,Boston Bruins,3.2
 2026020524,2026-12-12,8482768,F. Svechkov,Colorado Avalanche,0,0,0,0,0,0,436,0,0,0,0.1,0.0,659.4,0.0,0.9,Washington Capitals,3.2
+2026020534,2026-12-14,8482768,F. Svechkov,Colorado Avalanche,0,0,0,2,2,0,630,0,0,0,0.1,0.0,634.5,0.0,0.7,Utah Mammoth,3.8
 2024010101,2024-10-05,8482775,O. Kapanen,Montréal Canadiens,0,1,0,0,1,0,1083,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,3.1
 2024020011,2024-10-10,8482775,O. Kapanen,Montréal Canadiens,0,1,0,0,0,0,622,0,0,0,0.0,0.0,1083.0,0.0,0.0,Boston Bruins,2.6
 2024020027,2024-10-12,8482775,O. Kapanen,Montréal Canadiens,0,0,0,0,0,0,850,0,0,0,0.0,0.0,852.5,0.0,0.0,Ottawa Senators,2.5
@@ -149465,6 +149604,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8482775,O. Kapanen,Montréal Canadiens,2,0,0,2,0,0,725,0,0,1,0.1,0.0,595.1,0.0,0.6,Florida Panthers,2.6
 2026020500,2026-12-10,8482775,O. Kapanen,Montréal Canadiens,1,0,0,0,0,0,611,0,0,1,0.3,0.0,588.7,0.0,0.7,Anaheim Ducks,3.8
 2026020515,2026-12-12,8482775,O. Kapanen,Montréal Canadiens,0,2,0,1,0,0,790,0,0,0,0.4,0.0,589.5,0.0,0.7,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8482775,O. Kapanen,Montréal Canadiens,1,0,0,0,0,0,794,0,0,1,0.4,0.0,603.4,0.0,0.8,Edmonton Oilers,3.0
 2025020540,2025-12-18,8482781,C. Lambos,Minnesota Wild,0,0,0,0,1,0,616,0,0,0,0.0,0.0,0.0,0.0,0.0,Columbus Blue Jackets,3.9
 2023021103,2024-03-21,8482784,Z. Dean,St. Louis Blues,0,0,0,0,0,0,521,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,3.6
 2023021157,2024-03-28,8482784,Z. Dean,St. Louis Blues,0,0,0,0,0,2,561,0,0,0,0.0,0.0,521.0,0.0,0.0,Calgary Flames,4.0
@@ -149728,6 +149868,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8482803,O. Zellweger,Buffalo Sabres,0,1,0,0,2,0,868,0,0,0,0.0,0.0,874.4,0.0,0.1,Vancouver Canucks,4.0
 2026020499,2026-12-10,8482803,O. Zellweger,Buffalo Sabres,0,0,0,1,1,0,1479,0,0,0,0.0,0.0,874.7,0.0,0.1,Edmonton Oilers,3.3
 2026020518,2026-12-12,8482803,O. Zellweger,Buffalo Sabres,0,0,0,0,0,0,1241,0,0,0,0.0,0.0,924.2,0.0,0.2,Anaheim Ducks,4.0
+2026020531,2026-12-14,8482803,O. Zellweger,Buffalo Sabres,0,0,0,0,3,2,1248,0,0,0,0.0,0.0,956.7,0.0,0.2,Ottawa Senators,2.3
 2025020469,2025-12-09,8482804,T. Murchison,Philadelphia Flyers,0,0,0,3,1,0,896,0,0,0,0.0,0.0,0.0,0.0,0.0,San Jose Sharks,3.4
 2025020483,2025-12-11,8482804,T. Murchison,Philadelphia Flyers,0,0,0,1,0,0,821,0,0,0,0.0,0.0,896.0,0.0,3.0,Vegas Golden Knights,2.9
 2025020501,2025-12-13,8482804,T. Murchison,Philadelphia Flyers,0,0,0,1,1,0,984,0,0,0,0.0,0.0,858.5,0.0,2.0,Carolina Hurricanes,2.7
@@ -150373,6 +150514,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020437,2026-12-01,8482859,Z. Ostapchuk,San Jose Sharks,0,0,0,2,1,0,378,0,0,0,0.2,0.0,627.1,0.0,2.2,New Jersey Devils,3.0
 2026020451,2026-12-03,8482859,Z. Ostapchuk,San Jose Sharks,0,0,0,0,2,0,682,0,0,0,0.2,0.0,619.9,0.0,2.4,New York Rangers,2.2
 2026020513,2026-12-11,8482859,Z. Ostapchuk,San Jose Sharks,0,0,0,4,0,2,392,0,0,0,0.2,0.0,644.5,0.0,2.3,Los Angeles Kings,2.6
+2026020535,2026-12-14,8482859,Z. Ostapchuk,San Jose Sharks,0,0,0,2,1,0,608,0,0,0,0.1,0.0,612.3,0.0,2.3,Vancouver Canucks,4.2
 2023021176,2024-03-30,8482861,V. Iorio,Washington Capitals,0,0,0,0,1,0,552,0,0,0,0.0,0.0,0.0,0.0,0.0,Boston Bruins,2.9
 2023021240,2024-04-09,8482861,V. Iorio,Washington Capitals,0,0,0,0,0,0,580,0,0,0,0.0,0.0,552.0,0.0,0.0,Detroit Red Wings,3.0
 2023021255,2024-04-11,8482861,V. Iorio,Washington Capitals,0,0,0,0,0,0,598,0,0,0,0.0,0.0,566.0,0.0,0.0,Buffalo Sabres,3.3
@@ -150610,6 +150752,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020361,2026-11-21,8482896,T. Kozak,Buffalo Sabres,0,0,0,1,0,2,595,0,0,0,0.1,0.0,665.9,0.0,1.4,Florida Panthers,3.1
 2026020499,2026-12-10,8482896,T. Kozak,Buffalo Sabres,0,0,0,3,0,0,556,0,0,0,0.0,0.0,652.0,0.0,1.2,Edmonton Oilers,3.3
 2026020518,2026-12-12,8482896,T. Kozak,Buffalo Sabres,0,0,0,1,0,0,559,0,0,0,0.0,0.0,638.9,0.0,1.4,Anaheim Ducks,4.0
+2026020531,2026-12-14,8482896,T. Kozak,Buffalo Sabres,0,0,0,3,0,0,606,0,0,0,0.0,0.0,626.7,0.0,1.3,Ottawa Senators,2.3
 2025020121,2025-10-23,8482911,J. Nystrom,Carolina Hurricanes,0,0,0,0,0,0,962,0,0,0,0.0,0.0,0.0,0.0,0.0,Colorado Avalanche,2.4
 2025020138,2025-10-25,8482911,J. Nystrom,Carolina Hurricanes,0,0,0,1,1,2,1077,0,0,0,0.0,0.0,962.0,0.0,0.0,Dallas Stars,4.2
 2025020155,2025-10-28,8482911,J. Nystrom,Carolina Hurricanes,0,0,0,1,2,0,919,0,0,0,0.0,0.0,1019.5,0.0,0.5,Vegas Golden Knights,2.5
@@ -151138,6 +151281,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8482964,A. Xhekaj,Montréal Canadiens,0,0,0,5,0,0,1348,0,0,0,0.0,0.0,856.3,0.0,4.1,Florida Panthers,2.6
 2026020500,2026-12-10,8482964,A. Xhekaj,Montréal Canadiens,0,0,0,7,2,0,1010,0,0,0,0.0,0.0,899.0,0.0,4.2,Anaheim Ducks,3.8
 2026020515,2026-12-12,8482964,A. Xhekaj,Montréal Canadiens,0,0,0,0,2,0,946,0,0,0,0.0,0.0,918.1,0.0,4.4,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8482964,A. Xhekaj,Montréal Canadiens,0,0,0,1,1,4,803,0,0,0,0.0,0.0,931.9,0.0,4.0,Edmonton Oilers,3.0
 2025020903,2026-02-05,8482993,A. Hayes,Pittsburgh Penguins,2,0,0,2,0,0,609,0,0,1,0.0,0.0,0.0,0.0,0.0,Buffalo Sabres,2.8
 2025020922,2026-02-26,8482993,A. Hayes,Pittsburgh Penguins,0,0,0,2,1,2,707,0,0,0,2.0,0.0,609.0,0.0,2.0,New Jersey Devils,2.8
 2025020934,2026-02-28,8482993,A. Hayes,Pittsburgh Penguins,0,0,0,1,2,0,714,0,0,0,1.0,0.0,658.0,0.0,2.0,New York Rangers,3.6
@@ -151449,6 +151593,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8483424,O. Beck,Montréal Canadiens,0,1,0,3,0,2,518,0,0,0,0.2,0.0,542.5,0.0,2.1,Florida Panthers,2.6
 2026020500,2026-12-10,8483424,O. Beck,Montréal Canadiens,0,1,0,1,0,0,646,0,0,0,0.2,0.0,541.2,0.0,2.1,Anaheim Ducks,3.8
 2026020515,2026-12-12,8483424,O. Beck,Montréal Canadiens,0,0,0,2,2,0,840,0,0,0,0.1,0.0,549.1,0.0,2.1,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8483424,O. Beck,Montréal Canadiens,0,0,0,3,2,0,700,0,0,0,0.1,0.0,571.0,0.0,2.1,Edmonton Oilers,3.0
 2024020466,2024-12-12,8483425,L. Bichsel,Dallas Stars,1,0,0,5,0,2,946,0,0,1,0.0,0.0,0.0,0.0,0.0,Nashville Predators,3.1
 2024020483,2024-12-14,8483425,L. Bichsel,Dallas Stars,0,0,0,3,0,0,844,0,0,0,1.0,0.0,946.0,0.0,5.0,St. Louis Blues,2.5
 2024020494,2024-12-16,8483425,L. Bichsel,Dallas Stars,1,0,0,4,0,0,991,0,0,1,0.5,0.0,895.0,0.0,4.0,Washington Capitals,2.5
@@ -151828,6 +151973,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8483431,L. Cooley,Utah Mammoth,0,0,0,0,0,0,1046,0,0,0,0.5,0.0,1200.0,0.0,1.2,Los Angeles Kings,3.0
 2026020507,2026-12-10,8483431,L. Cooley,Utah Mammoth,1,2,0,0,0,2,1027,0,0,1,0.5,0.0,1182.8,0.0,1.0,St. Louis Blues,3.4
 2026020522,2026-12-12,8483431,L. Cooley,Utah Mammoth,0,1,0,0,1,2,1010,0,0,0,0.6,0.0,1142.7,0.0,0.8,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8483431,L. Cooley,Utah Mammoth,0,1,0,0,0,0,1074,0,0,0,0.6,0.0,1120.2,0.0,0.7,Colorado Avalanche,1.8
 2023021296,2024-04-16,8483432,L. Del Bel Belluz,Columbus Blue Jackets,1,0,0,0,0,0,575,0,0,1,0.0,0.0,0.0,0.0,0.0,Carolina Hurricanes,1.6
 2024010090,2024-10-04,8483432,L. Del Bel Belluz,Columbus Blue Jackets,0,0,0,0,4,0,1036,0,0,0,1.0,0.0,575.0,0.0,0.0,Pittsburgh Penguins,3.4
 2024020660,2025-01-09,8483432,L. Del Bel Belluz,Columbus Blue Jackets,1,1,0,0,0,0,676,0,0,1,0.5,0.0,805.5,0.0,0.0,Seattle Kraken,3.8
@@ -152620,6 +152766,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8483457,L. Hutson,Montréal Canadiens,0,1,0,0,2,0,1417,0,0,0,0.2,0.0,1565.7,0.0,0.8,Florida Panthers,2.6
 2026020500,2026-12-10,8483457,L. Hutson,Montréal Canadiens,0,2,0,0,1,2,1623,0,0,0,0.2,0.0,1578.1,0.0,0.8,Anaheim Ducks,3.8
 2026020515,2026-12-12,8483457,L. Hutson,Montréal Canadiens,0,3,0,0,1,0,1244,0,0,0,0.2,0.0,1578.0,0.0,0.7,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8483457,L. Hutson,Montréal Canadiens,0,0,0,0,2,0,1421,0,0,0,0.2,0.0,1530.6,0.0,0.5,Edmonton Oilers,3.0
 2023020022,2023-10-14,8483460,D.Jiricek,Columbus Blue Jackets,1,0,0,2,1,2,999,0,0,1,0.0,0.0,0.0,0.0,0.0,New York Rangers,1.0
 2023020035,2023-10-16,8483460,D.Jiricek,Columbus Blue Jackets,0,0,0,0,0,0,1136,0,0,0,1.0,0.0,999.0,0.0,2.0,Detroit Red Wings,4.0
 2023020063,2023-10-20,8483460,D.Jiricek,Columbus Blue Jackets,0,0,0,1,0,0,829,0,0,0,0.5,0.0,1067.5,0.0,1.0,Calgary Flames,3.25
@@ -153060,6 +153207,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8483467,K. Kudryavtsev,Vancouver Canucks,0,0,0,1,1,2,977,0,0,0,0.0,0.0,954.125,0.0,0.125,Washington Capitals,3.9
 2026020508,2026-12-10,8483467,K. Kudryavtsev,Vancouver Canucks,0,0,0,0,2,0,1173,0,0,0,0.0,0.0,956.6666666666666,0.0,0.2222222222222222,Nashville Predators,2.9
 2026020525,2026-12-12,8483467,K. Kudryavtsev,Vancouver Canucks,0,0,0,0,0,0,298,0,0,0,0.0,0.0,978.3,0.0,0.2,Los Angeles Kings,2.6
+2026020535,2026-12-14,8483467,K. Kudryavtsev,Vancouver Canucks,0,0,0,0,1,0,966,0,0,0,0.0,0.0,926.8,0.0,0.2,San Jose Sharks,4.6
 2023020310,2023-11-25,8483468,J.Kulich,Buffalo Sabres,0,0,0,1,0,0,893,0,0,0,0.0,0.0,0.0,0.0,0.0,New Jersey Devils,3.8
 2024020002,2024-10-05,8483468,J.Kulich,Buffalo Sabres,0,0,0,2,0,2,840,0,0,0,0.0,0.0,893.0,0.0,1.0,New Jersey Devils,3.6
 2024020012,2024-10-10,8483468,J.Kulich,Buffalo Sabres,0,0,0,1,0,0,927,0,0,0,0.0,0.0,866.5,0.0,1.5,Los Angeles Kings,2.6
@@ -153158,6 +153306,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8483468,J.Kulich,Buffalo Sabres,0,1,0,1,2,2,1037,0,0,0,0.5,0.0,1021.9,0.0,2.0,Vancouver Canucks,4.0
 2026020499,2026-12-10,8483468,J.Kulich,Buffalo Sabres,0,0,0,2,1,0,932,0,0,0,0.5,0.0,1039.5,0.0,1.9,Edmonton Oilers,3.3
 2026020518,2026-12-12,8483468,J.Kulich,Buffalo Sabres,0,0,0,1,0,0,881,0,0,0,0.5,0.0,1043.1,0.0,1.8,Anaheim Ducks,4.0
+2026020531,2026-12-14,8483468,J.Kulich,Buffalo Sabres,0,1,0,0,0,0,889,0,0,0,0.4,0.0,1041.7,0.0,1.9,Ottawa Senators,2.3
 2023021308,2024-04-18,8483471,B. Lambert,Winnipeg Jets,0,1,0,0,1,0,831,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,3.0
 2024020403,2024-12-03,8483471,B. Lambert,Winnipeg Jets,0,0,0,1,3,0,907,0,0,0,0.0,0.0,831.0,0.0,0.0,St. Louis Blues,2.7
 2024020410,2024-12-05,8483471,B. Lambert,Winnipeg Jets,0,0,0,1,1,0,541,0,0,0,0.0,0.0,869.0,0.0,0.5,Buffalo Sabres,3.2
@@ -153289,6 +153438,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8483476,J. Lekkerimäki,Vancouver Canucks,0,0,0,1,1,0,1120,0,0,0,0.3,0.0,925.1,0.0,1.2,Washington Capitals,3.9
 2026020508,2026-12-10,8483476,J. Lekkerimäki,Vancouver Canucks,0,0,0,0,0,0,875,0,0,0,0.3,0.0,952.3,0.0,1.0,Nashville Predators,2.9
 2026020525,2026-12-12,8483476,J. Lekkerimäki,Vancouver Canucks,0,0,0,0,0,0,411,0,0,0,0.3,0.0,956.0,0.0,1.0,Los Angeles Kings,2.6
+2026020535,2026-12-14,8483476,J. Lekkerimäki,Vancouver Canucks,0,0,0,0,0,0,1003,0,0,0,0.3,0.0,890.5,0.0,1.0,San Jose Sharks,4.6
 2026020073,2026-10-10,8483478,R. Lorenz,Minnesota Wild,0,0,0,2,0,10,432,0,0,0,0.0,0.0,0.0,0.0,0.0,Florida Panthers,3.2
 2026020089,2026-10-12,8483478,R. Lorenz,Minnesota Wild,0,1,0,0,0,5,540,0,0,0,0.0,0.0,432.0,0.0,2.0,Vegas Golden Knights,3.2
 2026020099,2026-10-13,8483478,R. Lorenz,Minnesota Wild,0,0,0,2,1,0,663,0,0,0,0.0,0.0,486.0,0.0,1.0,Winnipeg Jets,4.1
@@ -153309,6 +153459,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020437,2026-12-01,8483481,C. Lund,San Jose Sharks,0,0,0,0,1,0,469,0,0,0,0.2,0.0,692.8,0.0,0.7,New Jersey Devils,3.0
 2026020460,2026-12-04,8483481,C. Lund,San Jose Sharks,0,0,0,0,0,0,488,0,0,0,0.1,0.0,667.3,0.0,0.6,New York Islanders,2.7
 2026020513,2026-12-11,8483481,C. Lund,San Jose Sharks,0,0,0,1,0,0,506,0,0,0,0.0,0.0,634.9,0.0,0.6,Los Angeles Kings,2.6
+2026020535,2026-12-14,8483481,C. Lund,San Jose Sharks,0,1,0,1,0,0,727,0,0,0,0.0,0.0,613.7,0.0,0.7,Vancouver Canucks,4.2
 2023020059,2023-10-19,8483482,T. Luneau,Anaheim Ducks,0,0,0,0,1,0,959,0,0,0,0.0,0.0,0.0,0.0,0.0,Dallas Stars,1.5
 2023020066,2023-10-21,8483482,T. Luneau,Anaheim Ducks,0,0,0,2,0,0,898,0,0,0,0.0,0.0,959.0,0.0,0.0,Arizona Coyotes,2.0
 2023020290,2023-11-22,8483482,T. Luneau,Anaheim Ducks,0,1,0,1,1,0,1068,0,0,0,0.0,0.0,928.5,0.0,1.0,Montréal Canadiens,3.8
@@ -154520,6 +154671,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8483499,L. Ohgren,Vancouver Canucks,0,1,0,0,0,0,1272,0,0,0,0.2,0.0,898.7,0.0,1.8,Washington Capitals,3.9
 2026020508,2026-12-10,8483499,L. Ohgren,Vancouver Canucks,0,0,0,0,0,0,991,0,0,0,0.2,0.0,942.2,0.0,1.5,Nashville Predators,2.9
 2026020525,2026-12-12,8483499,L. Ohgren,Vancouver Canucks,0,0,0,0,0,0,328,0,0,0,0.2,0.0,974.0,0.0,1.3,Los Angeles Kings,2.6
+2026020535,2026-12-14,8483499,L. Ohgren,Vancouver Canucks,0,0,0,0,0,0,1088,0,0,0,0.2,0.0,925.3,0.0,1.0,San Jose Sharks,4.6
 2024021215,2025-04-05,8483500,N. Ostlund,Buffalo Sabres,0,0,0,0,0,2,517,0,0,0,0.0,0.0,0.0,0.0,0.0,Tampa Bay Lightning,2.1
 2024021226,2025-04-06,8483500,N. Ostlund,Buffalo Sabres,0,0,0,0,0,0,820,0,0,0,0.0,0.0,517.0,0.0,0.0,Boston Bruins,4.1
 2024021235,2025-04-08,8483500,N. Ostlund,Buffalo Sabres,0,0,0,0,0,0,660,0,0,0,0.0,0.0,668.5,0.0,0.0,Carolina Hurricanes,2.9
@@ -155344,6 +155496,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8483515,J. Slafkovský,Montréal Canadiens,0,1,0,1,0,0,991,0,0,0,0.2,0.0,1125.6,0.0,1.6,Florida Panthers,2.6
 2026020500,2026-12-10,8483515,J. Slafkovský,Montréal Canadiens,1,1,0,3,1,0,1086,0,0,1,0.2,0.0,1104.5,0.0,1.6,Anaheim Ducks,3.8
 2026020515,2026-12-12,8483515,J. Slafkovský,Montréal Canadiens,1,0,0,3,0,0,1016,0,0,1,0.3,0.0,1091.6,0.0,1.6,Columbus Blue Jackets,2.3
+2026020533,2026-12-14,8483515,J. Slafkovský,Montréal Canadiens,1,1,0,2,2,0,1141,0,0,1,0.4,0.0,1074.5,0.0,1.8,Edmonton Oilers,3.0
 2024021187,2025-04-01,8483516,J. Snuggerud,St. Louis Blues,0,0,0,0,0,0,643,0,0,0,0.0,0.0,0.0,0.0,0.0,Detroit Red Wings,3.0
 2024021200,2025-04-03,8483516,J. Snuggerud,St. Louis Blues,0,1,0,0,0,0,982,0,0,0,0.0,0.0,643.0,0.0,0.0,Pittsburgh Penguins,3.2
 2024021218,2025-04-05,8483516,J. Snuggerud,St. Louis Blues,0,1,0,0,1,0,998,0,0,0,0.0,0.0,812.5,0.0,0.0,Colorado Avalanche,2.1
@@ -156591,6 +156744,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8483676,S. Halliday,Ottawa Senators,0,0,0,1,3,0,765,0,0,0,0.2,0.0,723.6,0.0,1.1,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8483676,S. Halliday,Ottawa Senators,0,0,0,3,0,0,613,0,0,0,0.2,0.0,729.0,0.0,1.0,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8483676,S. Halliday,Ottawa Senators,0,0,0,2,0,0,496,0,0,0,0.2,0.0,724.1,0.0,1.2,Edmonton Oilers,3.2
+2026020531,2026-12-14,8483676,S. Halliday,Ottawa Senators,0,0,0,0,1,0,563,0,0,0,0.2,0.0,716.4,0.0,1.2,Buffalo Sabres,2.7
 2024010104,2024-10-05,8483677,S. Savoie,Chicago Blackhawks,0,1,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,3.2
 2024020786,2025-01-25,8483678,E. Pettersson,Vancouver Canucks,0,0,0,2,1,0,637,0,0,0,0.0,0.0,0.0,0.0,0.0,Washington Capitals,1.5
 2024020796,2025-01-27,8483678,E. Pettersson,Vancouver Canucks,0,0,0,2,0,0,713,0,0,0,0.0,0.0,637.0,0.0,2.0,St. Louis Blues,3.2
@@ -156722,6 +156876,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8483678,E. Pettersson,Vancouver Canucks,0,0,0,2,1,2,913,0,0,0,0.0,0.0,1088.4,0.0,2.4,Washington Capitals,3.9
 2026020508,2026-12-10,8483678,E. Pettersson,Vancouver Canucks,0,0,0,2,0,0,1255,0,0,0,0.0,0.0,1063.0,0.0,2.6,Nashville Predators,2.9
 2026020525,2026-12-12,8483678,E. Pettersson,Vancouver Canucks,0,0,0,0,1,0,398,0,0,0,0.0,0.0,1043.7,0.0,2.7,Los Angeles Kings,2.6
+2026020535,2026-12-14,8483678,E. Pettersson,Vancouver Canucks,0,0,0,0,0,0,1359,0,0,0,0.0,0.0,926.9,0.0,2.3,San Jose Sharks,4.6
 2026020017,2026-10-02,8483679,A. Johansson,Detroit Red Wings,0,0,0,1,1,0,1150,0,0,0,0.0,0.0,0.0,0.0,0.0,New York Rangers,2.2
 2026020046,2026-10-06,8483679,A. Johansson,Detroit Red Wings,0,0,0,2,1,2,1033,0,0,0,0.0,0.0,1150.0,0.0,1.0,Ottawa Senators,2.0
 2026020066,2026-10-09,8483679,A. Johansson,Detroit Red Wings,0,0,0,0,2,0,1184,0,0,0,0.0,0.0,1091.5,0.0,1.5,Seattle Kraken,3.6
@@ -156790,6 +156945,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020415,2026-11-28,8483686,A. Engstrom,Montréal Canadiens,0,0,0,0,0,2,1158,0,0,0,0.1,0.0,763.2,0.0,0.3,Vegas Golden Knights,3.1
 2026020445,2026-12-02,8483686,A. Engstrom,Montréal Canadiens,0,0,0,0,1,0,991,0,0,0,0.1,0.0,792.7,0.0,0.3,Tampa Bay Lightning,2.9
 2026020465,2026-12-05,8483686,A. Engstrom,Montréal Canadiens,0,0,0,2,0,0,763,0,0,0,0.0,0.0,827.0,0.0,0.3,Florida Panthers,2.6
+2026020533,2026-12-14,8483686,A. Engstrom,Montréal Canadiens,0,0,0,1,1,0,699,0,0,0,0.0,0.0,838.9,0.0,0.5,Edmonton Oilers,3.0
 2025021249,2026-04-09,8483687,M. Alscher,Florida Panthers,0,0,0,1,1,0,1168,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,2.8
 2025021270,2026-04-11,8483687,M. Alscher,Florida Panthers,0,1,0,0,0,0,1161,0,0,0,0.0,0.0,1168.0,0.0,1.0,Toronto Maple Leafs,4.3
 2025021283,2026-04-13,8483687,M. Alscher,Florida Panthers,0,0,0,3,2,0,1324,0,0,0,0.0,0.0,1164.5,0.0,0.5,New York Rangers,2.1
@@ -157275,6 +157431,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020465,2026-12-05,8483771,S. Vilmanis,Florida Panthers,0,0,0,1,0,0,503,0,0,0,0.1,0.0,687.1,0.0,2.2,Montréal Canadiens,3.2
 2026020503,2026-12-10,8483771,S. Vilmanis,Florida Panthers,0,0,0,1,2,0,229,0,0,0,0.1,0.0,659.2,0.0,2.1,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8483771,S. Vilmanis,Florida Panthers,0,0,0,1,1,4,706,0,0,0,0.1,0.0,596.8,0.0,1.7,Detroit Red Wings,3.6
+2026020532,2026-12-14,8483771,S. Vilmanis,Florida Panthers,0,0,0,2,0,0,825,0,0,0,0.1,0.0,577.1,0.0,1.7,Philadelphia Flyers,2.7
 2026020138,2026-10-19,8483787,C. Knuble,Philadelphia Flyers,0,0,0,0,0,0,824,0,0,0,0.0,0.0,0.0,0.0,0.0,Colorado Avalanche,3.0
 2026020152,2026-10-21,8483787,C. Knuble,Philadelphia Flyers,2,0,0,0,0,0,624,0,0,1,0.0,0.0,824.0,0.0,0.0,Buffalo Sabres,3.6
 2026020168,2026-10-24,8483787,C. Knuble,Philadelphia Flyers,0,0,0,0,1,0,653,0,0,0,1.0,0.0,724.0,0.0,0.0,Anaheim Ducks,3.6
@@ -157293,6 +157450,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020423,2026-11-28,8483787,C. Knuble,Philadelphia Flyers,0,0,0,2,0,0,734,0,0,0,0.3,0.0,668.8,0.0,1.3,New York Islanders,2.7
 2026020473,2026-12-05,8483787,C. Knuble,Philadelphia Flyers,0,0,0,0,1,0,847,0,0,0,0.2,0.0,677.8,0.0,1.3,Minnesota Wild,2.7
 2026020511,2026-12-11,8483787,C. Knuble,Philadelphia Flyers,0,2,0,1,1,0,871,0,0,0,0.2,0.0,690.7,0.0,1.2,Calgary Flames,3.6
+2026020532,2026-12-14,8483787,C. Knuble,Philadelphia Flyers,0,0,0,0,0,2,647,0,0,0,0.2,0.0,710.5,0.0,1.2,Florida Panthers,2.7
 2023020009,2023-10-11,8483808,A. Kuzmenko,Vancouver Canucks,0,1,0,0,0,0,983,0,0,0,0.0,0.0,0.0,0.0,0.0,Edmonton Oilers,0.0
 2023020029,2023-10-14,8483808,A. Kuzmenko,Vancouver Canucks,1,0,0,0,0,0,724,0,0,1,0.0,0.0,983.0,0.0,0.0,Edmonton Oilers,8.0
 2023020042,2023-10-17,8483808,A. Kuzmenko,Vancouver Canucks,0,0,0,1,0,0,1046,0,0,0,0.5,0.0,853.5,0.0,0.0,Philadelphia Flyers,3.5
@@ -157892,6 +158050,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8484142,D. Barkey,Philadelphia Flyers,0,1,0,2,0,0,945,0,0,0,0.3,0.0,872.8,0.0,0.7,New York Islanders,2.7
 2026020473,2026-12-05,8484142,D. Barkey,Philadelphia Flyers,0,0,0,1,0,0,890,0,0,0,0.3,0.0,891.9,0.0,0.9,Minnesota Wild,2.7
 2026020511,2026-12-11,8484142,D. Barkey,Philadelphia Flyers,0,2,0,1,0,0,1002,0,0,0,0.3,0.0,872.3,0.0,0.9,Calgary Flames,3.6
+2026020532,2026-12-14,8484142,D. Barkey,Philadelphia Flyers,0,0,0,0,1,0,842,0,0,0,0.1,0.0,879.7,0.0,1.0,Florida Panthers,2.7
 2023020002,2023-10-10,8484144,C. Bedard,Chicago Blackhawks,0,1,0,0,1,0,1289,0,0,0,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,0.0
 2023020006,2023-10-11,8484144,C. Bedard,Chicago Blackhawks,1,0,0,2,1,2,1304,0,0,1,0.0,0.0,1289.0,0.0,0.0,Boston Bruins,0.0
 2023020024,2023-10-14,8484144,C. Bedard,Chicago Blackhawks,0,1,0,0,1,0,1382,0,0,0,0.5,0.0,1296.5,0.0,1.0,Montréal Canadiens,5.0
@@ -158381,6 +158540,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8484145,Z. Benson,Buffalo Sabres,2,2,0,0,0,0,1121,0,0,1,0.4,0.0,1239.8,0.0,1.0,Vancouver Canucks,4.0
 2026020499,2026-12-10,8484145,Z. Benson,Buffalo Sabres,0,1,0,2,0,0,1198,0,0,0,0.6,0.0,1218.7,0.0,1.0,Edmonton Oilers,3.3
 2026020518,2026-12-12,8484145,Z. Benson,Buffalo Sabres,0,1,0,0,0,0,1153,0,0,0,0.6,0.0,1225.6,0.0,1.2,Anaheim Ducks,4.0
+2026020531,2026-12-14,8484145,Z. Benson,Buffalo Sabres,1,2,0,3,0,0,1422,0,0,1,0.6,0.0,1224.7,0.0,1.2,Ottawa Senators,2.3
 2025021294,2026-04-14,8484148,O. Bonk,Philadelphia Flyers,1,1,0,2,0,0,988,0,0,1,0.0,0.0,0.0,0.0,0.0,Montréal Canadiens,2.1
 2025030224,2026-05-09,8484148,O. Bonk,Philadelphia Flyers,0,0,0,1,0,0,756,0,0,0,1.0,0.0,988.0,0.0,2.0,Carolina Hurricanes,1.2
 2026020086,2026-10-11,8484148,O. Bonk,Philadelphia Flyers,0,0,0,1,0,4,988,0,0,0,0.5,0.0,872.0,0.0,1.5,Carolina Hurricanes,2.6
@@ -158407,6 +158567,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020433,2026-11-30,8484148,O. Bonk,Philadelphia Flyers,0,0,0,0,0,0,326,0,0,0,0.0,0.0,967.9,0.0,0.3,Toronto Maple Leafs,3.5
 2026020452,2026-12-03,8484148,O. Bonk,Philadelphia Flyers,0,1,0,2,0,0,859,0,0,0,0.0,0.0,885.3,0.0,0.3,New York Islanders,2.7
 2026020473,2026-12-05,8484148,O. Bonk,Philadelphia Flyers,0,0,0,0,1,0,843,0,0,0,0.0,0.0,858.8,0.0,0.5,Minnesota Wild,2.7
+2026020532,2026-12-14,8484148,O. Bonk,Philadelphia Flyers,0,0,0,0,0,0,876,0,0,0,0.0,0.0,835.1,0.0,0.5,Florida Panthers,2.7
 2023021296,2024-04-16,8484149,G. Brindley,Columbus Blue Jackets,0,0,0,0,0,0,740,0,0,0,0.0,0.0,0.0,0.0,0.0,Carolina Hurricanes,1.6
 2025020003,2025-10-07,8484149,G. Brindley,Colorado Avalanche,0,0,0,2,0,0,470,0,0,0,0.0,0.0,740.0,0.0,0.0,Los Angeles Kings,2.1
 2025020018,2025-10-09,8484149,G. Brindley,Colorado Avalanche,0,0,0,2,2,0,512,0,0,0,0.0,0.0,605.0,0.0,1.0,Utah Mammoth,0.0
@@ -158531,6 +158692,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8484152,L. Cagnoni,San Jose Sharks,0,0,0,2,1,0,1158,0,0,0,0.0,0.0,1013.7,0.0,0.0,New York Rangers,2.2
 2026020460,2026-12-04,8484152,L. Cagnoni,San Jose Sharks,0,1,0,1,2,0,1060,0,0,0,0.0,0.0,1015.4,0.0,0.2,New York Islanders,2.7
 2026020513,2026-12-11,8484152,L. Cagnoni,San Jose Sharks,0,0,0,0,0,0,795,0,0,0,0.0,0.0,1024.8,0.0,0.3,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484152,L. Cagnoni,San Jose Sharks,1,0,0,1,0,0,922,0,0,1,0.0,0.0,982.2,0.0,0.3,Vancouver Canucks,4.2
 2023020059,2023-10-19,8484153,L. Carlsson,Anaheim Ducks,1,0,0,1,0,0,1140,0,0,1,0.0,0.0,0.0,0.0,0.0,Dallas Stars,1.5
 2023020066,2023-10-21,8484153,L. Carlsson,Anaheim Ducks,0,0,0,2,1,2,1293,0,0,0,1.0,0.0,1140.0,0.0,1.0,Arizona Coyotes,2.0
 2023020100,2023-10-26,8484153,L. Carlsson,Anaheim Ducks,1,1,0,1,0,0,1357,0,0,1,0.5,0.0,1216.5,0.0,1.5,Boston Bruins,1.1666666666666667
@@ -160127,6 +160289,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8484227,W. Smith,San Jose Sharks,0,0,0,0,0,0,1132,0,0,0,0.2,0.0,1020.9,0.0,0.4,New York Rangers,2.2
 2026020460,2026-12-04,8484227,W. Smith,San Jose Sharks,0,0,0,0,0,0,946,0,0,0,0.2,0.0,1000.3,0.0,0.3,New York Islanders,2.7
 2026020513,2026-12-11,8484227,W. Smith,San Jose Sharks,1,0,0,0,0,0,788,0,0,1,0.2,0.0,969.8,0.0,0.3,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484227,W. Smith,San Jose Sharks,2,0,0,0,0,0,974,0,0,1,0.2,0.0,955.7,0.0,0.2,Vancouver Canucks,4.2
 2025020531,2025-12-17,8484230,O. Stenberg,St. Louis Blues,0,0,0,1,0,0,818,0,0,0,0.0,0.0,0.0,0.0,0.0,Winnipeg Jets,3.5
 2025020541,2025-12-18,8484230,O. Stenberg,St. Louis Blues,0,0,0,2,2,0,912,0,0,0,0.0,0.0,818.0,0.0,1.0,New York Rangers,3.0
 2025020554,2025-12-20,8484230,O. Stenberg,St. Louis Blues,0,2,0,1,0,0,699,0,0,0,0.0,0.0,865.0,0.0,1.5,Florida Panthers,2.9
@@ -160303,6 +160466,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8484240,T. Willander,Vancouver Canucks,0,0,0,0,0,0,1292,0,0,0,0.0,0.0,1183.4,0.0,0.6,Washington Capitals,3.9
 2026020508,2026-12-10,8484240,T. Willander,Vancouver Canucks,0,0,0,0,1,0,1108,0,0,0,0.0,0.0,1169.5,0.0,0.6,Nashville Predators,2.9
 2026020525,2026-12-12,8484240,T. Willander,Vancouver Canucks,0,0,0,0,1,0,381,0,0,0,0.0,0.0,1180.1,0.0,0.5,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484240,T. Willander,Vancouver Canucks,0,0,0,0,0,0,1014,0,0,0,0.0,0.0,1082.5,0.0,0.4,San Jose Sharks,4.6
 2024021228,2025-04-06,8484241,M. Wood,Nashville Predators,0,0,0,0,0,0,794,0,0,0,0.0,0.0,0.0,0.0,0.0,Montréal Canadiens,3.4
 2024021241,2025-04-08,8484241,M. Wood,Nashville Predators,0,0,0,0,1,0,661,0,0,0,0.0,0.0,794.0,0.0,0.0,New York Islanders,3.4
 2024021257,2025-04-10,8484241,M. Wood,Nashville Predators,0,0,0,2,0,0,597,0,0,0,0.0,0.0,727.5,0.0,0.0,Utah Utah Hockey Club,3.0
@@ -160667,6 +160831,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8484258,S. Malinski,Colorado Avalanche,0,0,0,0,2,0,1364,0,0,0,0.0,0.0,1240.4,0.0,0.7,New York Rangers,2.2
 2026020482,2026-12-07,8484258,S. Malinski,Colorado Avalanche,0,0,0,1,0,0,1206,0,0,0,0.0,0.0,1257.8,0.0,0.6,New York Islanders,2.8
 2026020524,2026-12-12,8484258,S. Malinski,Colorado Avalanche,0,0,0,1,0,0,898,0,0,0,0.0,0.0,1237.5,0.0,0.6,Washington Capitals,3.2
+2026020534,2026-12-14,8484258,S. Malinski,Colorado Avalanche,0,1,0,1,0,0,912,0,0,0,0.0,0.0,1181.4,0.0,0.7,Utah Mammoth,3.8
 2023020188,2023-11-07,8484259,O. Pavel,Colorado Avalanche,0,0,0,1,0,0,419,0,0,0,0.0,0.0,0.0,0.0,0.0,New Jersey Devils,3.5
 2023020991,2024-03-06,8484259,O. Pavel,Colorado Avalanche,0,0,0,0,0,2,313,0,0,0,0.0,0.0,419.0,0.0,1.0,Detroit Red Wings,3.1
 2025020381,2025-11-28,8484262,T. Mitchell,New York Islanders,0,0,0,1,0,0,545,0,0,0,0.0,0.0,0.0,0.0,0.0,Philadelphia Flyers,3.0
@@ -160872,6 +161037,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020416,2026-11-28,8484304,U. Balinskis,Florida Panthers,0,0,0,1,0,0,823,0,0,0,0.0,0.0,871.4,0.0,0.9,Tampa Bay Lightning,3.1
 2026020503,2026-12-10,8484304,U. Balinskis,Florida Panthers,0,0,0,2,1,0,654,0,0,0,0.0,0.0,868.4,0.0,1.0,Pittsburgh Penguins,3.6
 2026020521,2026-12-12,8484304,U. Balinskis,Florida Panthers,0,0,0,0,1,0,873,0,0,0,0.0,0.0,835.9,0.0,0.8,Detroit Red Wings,3.6
+2026020532,2026-12-14,8484304,U. Balinskis,Florida Panthers,0,2,0,2,2,2,774,0,0,0,0.0,0.0,856.4,0.0,0.8,Philadelphia Flyers,2.7
 2025020095,2025-10-20,8484305,Z. Metsa,Buffalo Sabres,0,0,0,0,1,2,542,0,0,0,0.0,0.0,0.0,0.0,0.0,Montréal Canadiens,2.9
 2025020109,2025-10-22,8484305,Z. Metsa,Buffalo Sabres,0,0,0,1,1,0,566,0,0,0,0.0,0.0,542.0,0.0,0.0,Detroit Red Wings,2.7
 2025020123,2025-10-24,8484305,Z. Metsa,Buffalo Sabres,0,0,0,0,0,0,581,0,0,0,0.0,0.0,554.0,0.0,0.5,Toronto Maple Leafs,2.9
@@ -161096,6 +161262,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020469,2026-12-05,8484321,N. Matinpalo,Ottawa Senators,0,0,0,0,1,0,1142,0,0,0,0.1,0.0,865.2,0.0,0.6,Tampa Bay Lightning,2.6
 2026020501,2026-12-10,8484321,N. Matinpalo,Ottawa Senators,0,1,0,1,0,0,940,0,0,0,0.1,0.0,902.3,0.0,0.4,Vegas Golden Knights,3.2
 2026020520,2026-12-12,8484321,N. Matinpalo,Ottawa Senators,0,0,0,1,0,0,958,0,0,0,0.1,0.0,906.2,0.0,0.5,Edmonton Oilers,3.2
+2026020531,2026-12-14,8484321,N. Matinpalo,Ottawa Senators,0,0,0,0,1,0,766,0,0,0,0.1,0.0,913.6,0.0,0.6,Buffalo Sabres,2.7
 2023020001,2023-10-10,8484325,W. Merela,Tampa Bay Lightning,0,0,0,1,1,0,621,0,0,0,0.0,0.0,0.0,0.0,0.0,Nashville Predators,0.0
 2023020023,2023-10-14,8484325,W. Merela,Tampa Bay Lightning,0,0,0,2,0,0,721,0,0,0,0.0,0.0,621.0,0.0,1.0,Detroit Red Wings,4.0
 2023020033,2023-10-15,8484325,W. Merela,Tampa Bay Lightning,0,0,0,0,0,0,679,0,0,0,0.0,0.0,671.0,0.0,1.5,Ottawa Senators,3.5
@@ -161184,6 +161351,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8484386,D. Simashev,Utah Mammoth,0,0,0,1,0,4,1402,0,0,0,0.2,0.0,1293.2,0.0,1.8,Los Angeles Kings,3.0
 2026020507,2026-12-10,8484386,D. Simashev,Utah Mammoth,0,0,0,3,1,0,1346,0,0,0,0.2,0.0,1305.4,0.0,1.7,St. Louis Blues,3.4
 2026020522,2026-12-12,8484386,D. Simashev,Utah Mammoth,1,0,0,4,0,0,1301,0,0,1,0.2,0.0,1335.5,0.0,1.7,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8484386,D. Simashev,Utah Mammoth,2,0,0,2,1,2,1432,0,0,1,0.2,0.0,1344.7,0.0,2.0,Colorado Avalanche,1.8
 2024020022,2024-10-11,8484387,M. Michkov,Philadelphia Flyers,0,0,0,0,1,2,1112,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,3.3
 2024020035,2024-10-12,8484387,M. Michkov,Philadelphia Flyers,0,1,0,0,1,0,1116,0,0,0,0.0,0.0,1112.0,0.0,0.0,Calgary Flames,3.6
 2024020056,2024-10-15,8484387,M. Michkov,Philadelphia Flyers,2,0,0,1,2,0,1083,0,0,1,0.0,0.0,1114.0,0.0,0.0,Edmonton Oilers,3.8
@@ -161383,6 +161551,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020452,2026-12-03,8484387,M. Michkov,Philadelphia Flyers,1,0,0,1,0,0,1130,0,0,1,0.1,0.0,928.0,0.0,0.5,New York Islanders,2.7
 2026020473,2026-12-05,8484387,M. Michkov,Philadelphia Flyers,0,1,0,0,0,0,899,0,0,0,0.2,0.0,942.3,0.0,0.6,Minnesota Wild,2.7
 2026020511,2026-12-11,8484387,M. Michkov,Philadelphia Flyers,0,0,0,1,0,0,890,0,0,0,0.2,0.0,939.6,0.0,0.6,Calgary Flames,3.6
+2026020532,2026-12-14,8484387,M. Michkov,Philadelphia Flyers,1,1,0,0,0,2,1041,0,0,1,0.2,0.0,904.2,0.0,0.5,Florida Panthers,2.7
 2025020424,2025-12-03,8484388,D. But,Utah Mammoth,0,0,0,2,0,0,700,0,0,0,0.0,0.0,0.0,0.0,0.0,Anaheim Ducks,3.4
 2025020439,2025-12-05,8484388,D. But,Utah Mammoth,0,0,0,1,1,0,717,0,0,0,0.0,0.0,700.0,0.0,2.0,Vancouver Canucks,4.0
 2025020448,2025-12-06,8484388,D. But,Utah Mammoth,0,0,0,0,2,0,805,0,0,0,0.0,0.0,708.5,0.0,1.5,Calgary Flames,2.9
@@ -161510,6 +161679,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8484406,T. Mueller,Vancouver Canucks,0,0,0,6,0,0,875,0,0,0,0.1,0.0,823.5,0.0,1.8,Washington Capitals,3.9
 2026020508,2026-12-10,8484406,T. Mueller,Vancouver Canucks,0,1,0,1,1,0,991,0,0,0,0.1,0.0,848.4,0.0,2.3,Nashville Predators,2.9
 2026020525,2026-12-12,8484406,T. Mueller,Vancouver Canucks,0,1,0,0,0,0,258,0,0,0,0.1,0.0,891.0,0.0,2.4,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484406,T. Mueller,Vancouver Canucks,0,0,0,1,0,0,912,0,0,0,0.0,0.0,838.9,0.0,2.3,San Jose Sharks,4.6
 2026020059,2026-10-08,8484409,H. Stanley,Ottawa Senators,0,0,0,0,1,0,621,0,0,0,0.0,0.0,0.0,0.0,0.0,Philadelphia Flyers,3.3
 2026020076,2026-10-10,8484409,H. Stanley,Ottawa Senators,0,0,0,0,1,2,538,0,0,0,0.0,0.0,621.0,0.0,0.0,Nashville Predators,2.6
 2026020088,2026-10-12,8484409,H. Stanley,Ottawa Senators,0,0,0,1,0,0,749,0,0,0,0.0,0.0,579.5,0.0,0.0,New Jersey Devils,3.4
@@ -162166,6 +162336,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020462,2026-12-04,8484797,K. Helenius,Buffalo Sabres,1,0,0,1,1,0,733,0,0,1,0.0,0.0,773.6,0.0,1.3,Vancouver Canucks,4.0
 2026020499,2026-12-10,8484797,K. Helenius,Buffalo Sabres,0,0,0,1,0,0,710,0,0,0,0.1,0.0,765.1,0.0,1.4,Edmonton Oilers,3.3
 2026020518,2026-12-12,8484797,K. Helenius,Buffalo Sabres,0,0,0,0,1,0,934,0,0,0,0.1,0.0,746.9,0.0,1.5,Anaheim Ducks,4.0
+2026020531,2026-12-14,8484797,K. Helenius,Buffalo Sabres,1,0,0,0,0,0,883,0,0,1,0.1,0.0,754.8,0.0,1.3,Ottawa Senators,2.3
 2025020015,2025-10-09,8484798,Z. Buium,Minnesota Wild,0,0,0,1,1,0,1210,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,2.4
 2025020033,2025-10-11,8484798,Z. Buium,Minnesota Wild,1,1,0,0,2,0,1479,0,0,1,0.0,0.0,1210.0,0.0,1.0,Columbus Blue Jackets,2.4
 2025020047,2025-10-13,8484798,Z. Buium,Minnesota Wild,0,1,0,0,0,0,1093,0,0,0,0.5,0.0,1344.5,0.0,0.5,Los Angeles Kings,2.9
@@ -162547,6 +162718,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8484801,M. Celebrini,San Jose Sharks,1,1,0,2,1,0,1207,0,0,1,0.6,0.0,1293.7,0.0,0.8,New York Rangers,2.2
 2026020460,2026-12-04,8484801,M. Celebrini,San Jose Sharks,1,0,0,2,3,0,1392,0,0,1,0.6,0.0,1263.0,0.0,0.9,New York Islanders,2.7
 2026020513,2026-12-11,8484801,M. Celebrini,San Jose Sharks,0,2,0,1,0,0,976,0,0,0,0.7,0.0,1270.5,0.0,0.9,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484801,M. Celebrini,San Jose Sharks,0,2,0,0,0,0,1086,0,0,0,0.6,0.0,1251.3,0.0,1.0,Vancouver Canucks,4.2
 2026020005,2026-09-29,8484803,T. Connelly,Vegas Golden Knights,1,0,0,1,0,0,682,0,0,1,0.0,0.0,0.0,0.0,0.0,Chicago Blackhawks,4.2
 2026020021,2026-10-02,8484803,T. Connelly,Vegas Golden Knights,0,0,0,0,0,0,630,0,0,0,1.0,0.0,682.0,0.0,1.0,Anaheim Ducks,3.5
 2026020051,2026-10-06,8484803,T. Connelly,Vegas Golden Knights,0,1,0,0,0,0,701,0,0,0,0.5,0.0,656.0,0.0,0.5,Seattle Kraken,3.4
@@ -162681,6 +162853,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020425,2026-11-28,8484806,S. Dickinson,San Jose Sharks,0,0,0,1,0,0,896,0,0,0,0.0,0.0,1180.1,0.0,0.6,Colorado Avalanche,2.5
 2026020460,2026-12-04,8484806,S. Dickinson,San Jose Sharks,0,1,0,2,1,0,1144,0,0,0,0.0,0.0,1174.1,0.0,0.7,New York Islanders,2.7
 2026020513,2026-12-11,8484806,S. Dickinson,San Jose Sharks,1,1,0,0,0,0,841,0,0,1,0.0,0.0,1145.6,0.0,0.7,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484806,S. Dickinson,San Jose Sharks,0,0,0,3,2,0,1095,0,0,0,0.1,0.0,1099.0,0.0,0.6,Vancouver Canucks,4.2
 2024020653,2025-04-17,8484821,S. Morton,Calgary Flames,1,0,0,4,1,0,745,0,0,1,0.0,0.0,0.0,0.0,0.0,Los Angeles Kings,1.9
 2025020312,2025-11-18,8484821,S. Morton,Calgary Flames,0,0,0,5,0,10,665,0,0,0,1.0,0.0,745.0,0.0,4.0,Chicago Blackhawks,2.7
 2025020316,2025-11-19,8484821,S. Morton,Calgary Flames,0,0,0,2,1,0,625,0,0,0,0.5,0.0,705.0,0.0,4.5,Buffalo Sabres,3.8
@@ -162983,6 +163156,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020485,2026-12-07,8484901,J. Quillan,Vancouver Canucks,0,0,0,3,0,0,573,0,0,0,0.0,0.0,737.2,0.0,2.5,Washington Capitals,3.9
 2026020508,2026-12-10,8484901,J. Quillan,Vancouver Canucks,0,0,0,2,3,2,905,0,0,0,0.0,0.0,722.7,0.0,2.7,Nashville Predators,2.9
 2026020525,2026-12-12,8484901,J. Quillan,Vancouver Canucks,0,0,0,1,0,0,198,0,0,0,0.0,0.0,750.1,0.0,2.7,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484901,J. Quillan,Vancouver Canucks,0,0,0,2,0,0,615,0,0,0,0.0,0.0,695.0,0.0,2.7,San Jose Sharks,4.6
 2023021221,2024-04-06,8484911,C. Graf,San Jose Sharks,0,0,0,0,0,0,816,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,3.1
 2023021231,2024-04-07,8484911,C. Graf,San Jose Sharks,0,1,0,1,0,0,997,0,0,0,0.0,0.0,816.0,0.0,0.0,Arizona Coyotes,3.2
 2023021251,2024-04-09,8484911,C. Graf,San Jose Sharks,0,0,0,1,1,0,975,0,0,0,0.0,0.0,906.5,0.0,0.5,Calgary Flames,3.9
@@ -163136,6 +163310,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8484911,C. Graf,San Jose Sharks,0,1,0,0,1,0,1015,0,0,0,0.1,0.0,978.1,0.0,1.6,New York Rangers,2.2
 2026020460,2026-12-04,8484911,C. Graf,San Jose Sharks,0,0,0,1,1,0,1068,0,0,0,0.1,0.0,985.3,0.0,1.6,New York Islanders,2.7
 2026020513,2026-12-11,8484911,C. Graf,San Jose Sharks,0,0,0,1,1,0,664,0,0,0,0.1,0.0,1015.9,0.0,1.7,Los Angeles Kings,2.6
+2026020535,2026-12-14,8484911,C. Graf,San Jose Sharks,0,0,0,2,0,0,964,0,0,0,0.1,0.0,994.8,0.0,1.8,Vancouver Canucks,4.2
 2024020603,2025-01-02,8484929,J. Jaaska,Carolina Hurricanes,0,0,0,3,0,0,501,0,0,0,0.0,0.0,0.0,0.0,0.0,Florida Panthers,2.8
 2024020634,2025-01-05,8484929,J. Jaaska,Carolina Hurricanes,0,0,0,1,0,2,556,0,0,0,0.0,0.0,501.0,0.0,3.0,Pittsburgh Penguins,3.1
 2024020029,2025-01-07,8484929,J. Jaaska,Carolina Hurricanes,0,0,0,2,2,0,629,0,0,0,0.0,0.0,528.5,0.0,2.0,Tampa Bay Lightning,2.4
@@ -163914,6 +164089,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8485402,M. Misa,San Jose Sharks,0,0,0,1,0,0,903,0,0,0,0.2,0.0,935.6,0.0,0.5,New York Rangers,2.2
 2026020460,2026-12-04,8485402,M. Misa,San Jose Sharks,0,0,0,0,1,2,921,0,0,0,0.2,0.0,916.7,0.0,0.6,New York Islanders,2.7
 2026020513,2026-12-11,8485402,M. Misa,San Jose Sharks,1,0,0,0,2,0,761,0,0,1,0.2,0.0,903.4,0.0,0.5,Los Angeles Kings,2.6
+2026020535,2026-12-14,8485402,M. Misa,San Jose Sharks,0,0,0,0,2,0,880,0,0,0,0.3,0.0,883.6,0.0,0.5,Vancouver Canucks,4.2
 2025020016,2025-10-09,8485405,B. Martin,Nashville Predators,0,0,0,0,1,0,764,0,0,0,0.0,0.0,0.0,0.0,0.0,Columbus Blue Jackets,2.6
 2025020032,2025-10-11,8485405,B. Martin,Nashville Predators,0,1,0,0,0,0,640,0,0,0,0.0,0.0,764.0,0.0,0.0,Utah Mammoth,2.0
 2025020105,2025-10-21,8485405,B. Martin,Nashville Predators,0,0,0,0,1,0,651,0,0,0,0.0,0.0,702.0,0.0,0.0,Anaheim Ducks,3.6
@@ -164246,6 +164422,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020474,2026-12-05,8485594,Y. Borikov,Utah Mammoth,0,0,0,4,2,0,695,0,0,0,0.3333333333333333,0.0,760.3333333333334,0.0,1.0,Los Angeles Kings,3.0
 2026020507,2026-12-10,8485594,Y. Borikov,Utah Mammoth,0,0,0,1,0,0,620,0,0,0,0.25,0.0,744.0,0.0,1.75,St. Louis Blues,3.4
 2026020522,2026-12-12,8485594,Y. Borikov,Utah Mammoth,0,0,0,2,0,0,824,0,0,0,0.2,0.0,719.2,0.0,1.6,Chicago Blackhawks,3.0
+2026020534,2026-12-14,8485594,Y. Borikov,Utah Mammoth,0,0,0,2,1,0,706,0,0,0,0.16666666666666666,0.0,736.6666666666666,0.0,1.6666666666666667,Colorado Avalanche,1.8
 2025020013,2025-10-09,8485702,M. Shabanov,New York Islanders,1,0,0,0,0,0,585,0,0,1,0.0,0.0,0.0,0.0,0.0,Pittsburgh Penguins,2.6
 2025020028,2025-10-11,8485702,M. Shabanov,New York Islanders,0,0,0,0,0,0,773,0,0,0,1.0,0.0,585.0,0.0,0.0,Washington Capitals,3.9
 2025020042,2025-10-13,8485702,M. Shabanov,New York Islanders,0,0,0,1,0,0,767,0,0,0,0.5,0.0,679.0,0.0,0.0,Winnipeg Jets,2.5
@@ -164679,6 +164856,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020451,2026-12-03,8486103,I. Stenberg,San Jose Sharks,0,1,0,0,0,0,1001,0,0,0,0.3,0.0,1134.3,0.0,0.8,New York Rangers,2.2
 2026020460,2026-12-04,8486103,I. Stenberg,San Jose Sharks,0,1,0,1,0,2,926,0,0,0,0.3,0.0,1098.1,0.0,0.7,New York Islanders,2.7
 2026020513,2026-12-11,8486103,I. Stenberg,San Jose Sharks,0,1,0,2,0,0,818,0,0,0,0.3,0.0,1059.1,0.0,0.8,Los Angeles Kings,2.6
+2026020535,2026-12-14,8486103,I. Stenberg,San Jose Sharks,1,1,0,0,1,0,1026,0,0,1,0.2,0.0,1024.7,0.0,1.0,Vancouver Canucks,4.2
 2026020181,2026-10-25,8486130,D. Hryckowian,Dallas Stars,0,0,0,0,0,0,603,0,0,0,0.0,0.0,0.0,0.0,0.0,New York Islanders,2.2
 2026020193,2026-10-27,8486130,D. Hryckowian,Dallas Stars,0,0,0,1,0,0,476,0,0,0,0.0,0.0,603.0,0.0,0.0,New Jersey Devils,3.0
 2026020004,2026-09-29,8486161,O. Michaels,Edmonton Oilers,0,0,0,0,1,0,502,0,0,0,0.0,0.0,0.0,0.0,0.0,Vancouver Canucks,4.3
@@ -164714,6 +164892,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020456,2026-12-03,8486161,O. Michaels,Edmonton Oilers,0,0,0,2,0,0,365,0,0,0,0.1,0.0,538.0,0.0,1.0,Washington Capitals,3.9
 2026020499,2026-12-10,8486161,O. Michaels,Edmonton Oilers,0,0,0,1,0,0,388,0,0,0,0.1,0.0,516.6,0.0,1.0,Buffalo Sabres,2.8
 2026020520,2026-12-12,8486161,O. Michaels,Edmonton Oilers,0,0,0,0,0,0,502,0,0,0,0.1,0.0,512.8,0.0,1.1,Ottawa Senators,2.8
+2026020533,2026-12-14,8486161,O. Michaels,Edmonton Oilers,0,0,0,0,0,0,573,0,0,0,0.1,0.0,507.1,0.0,1.1,Montréal Canadiens,3.1
 2025021286,2026-04-13,8486166,V. Gustafsson-Nyberg,Minnesota Wild,0,0,0,1,0,0,1317,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,2.2
 2025021296,2026-04-14,8486166,V. Gustafsson-Nyberg,Minnesota Wild,0,0,0,1,3,0,1238,0,0,0,0.0,0.0,1317.0,0.0,1.0,Anaheim Ducks,3.9
 2025021299,2026-04-14,8486169,J. Livanavage,Pittsburgh Penguins,0,0,0,0,1,0,1514,0,0,0,0.0,0.0,0.0,0.0,0.0,St. Louis Blues,2.5
@@ -164748,6 +164927,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020470,2026-12-05,8486171,T. Hughes,Colorado Avalanche,1,1,0,0,0,0,858,0,0,1,0.2,0.0,935.8,0.0,1.0,New York Rangers,2.2
 2026020482,2026-12-07,8486171,T. Hughes,Colorado Avalanche,0,0,0,2,1,0,989,0,0,0,0.3,0.0,938.8,0.0,0.9,New York Islanders,2.8
 2026020524,2026-12-12,8486171,T. Hughes,Colorado Avalanche,0,0,0,3,1,0,680,0,0,0,0.3,0.0,951.8,0.0,0.8,Washington Capitals,3.2
+2026020534,2026-12-14,8486171,T. Hughes,Colorado Avalanche,0,0,0,3,1,0,935,0,0,0,0.3,0.0,927.0,0.0,1.1,Utah Mammoth,3.8
 2026020076,2026-10-10,8486189,V. Pinchuk,Nashville Predators,0,1,0,0,0,0,670,0,0,0,0.0,0.0,0.0,0.0,0.0,Ottawa Senators,2.5
 2026020101,2026-10-13,8486189,V. Pinchuk,Nashville Predators,0,0,0,0,0,0,687,0,0,0,0.0,0.0,670.0,0.0,0.0,Vegas Golden Knights,3.2
 2026020115,2026-10-15,8486189,V. Pinchuk,Nashville Predators,0,0,0,1,1,0,499,0,0,0,0.0,0.0,678.5,0.0,0.0,San Jose Sharks,3.4
