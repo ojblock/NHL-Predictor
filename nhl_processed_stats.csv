@@ -165045,7 +165045,7 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020539,2026-12-15,8483695,A. Lombardi,New Jersey Devils,0,0,0,1,0,0,392,0,0,0
 2026020539,2026-12-15,8475455,B. Dillon,New Jersey Devils,0,1,0,2,1,0,896,0,0,0
 2026020539,2026-12-15,8476462,D. Hamilton,New Jersey Devils,0,0,0,1,2,4,1384,0,0,0
-2026020539,2026-12-15,8482684,L. Hughes,New Jersey Devils,0,0,0,0,1,0,1467,0,0,0
+2026020539,2026-12-15,8482684,L. Hughes,New Jersey Devils,0,0,0,0,2,0,1467,0,0,0
 2026020539,2026-12-15,8480990,D. Chisholm,New Jersey Devils,1,0,0,0,0,0,791,0,0,1
 2026020539,2026-12-15,8484987,A. Silaev,New Jersey Devils,0,0,0,4,1,0,1137,0,0,0
 2026020539,2026-12-15,8478399,J. Siegenthaler,New Jersey Devils,0,0,0,1,2,0,1406,0,0,0
@@ -165056,27 +165056,27 @@ Game_ID,Date,Player_ID,Player_Name,Team,Goals,Assists,Shots,Hits,Blocked_Shots,P
 2026020540,2026-12-15,8476878,Z. Girgensons,Tampa Bay Lightning,0,1,0,4,2,0,1096,0,0,0
 2026020540,2026-12-15,8476826,Y. Gourde,Tampa Bay Lightning,0,0,0,1,0,0,782,0,0,0
 2026020540,2026-12-15,8477149,S. Sabourin,Tampa Bay Lightning,0,0,0,7,1,2,509,0,0,0
-2026020540,2026-12-15,8477404,J. Guentzel,Tampa Bay Lightning,0,0,0,0,0,0,1213,0,0,0
+2026020540,2026-12-15,8477404,J. Guentzel,Tampa Bay Lightning,0,0,0,0,0,0,1235,0,0,0
 2026020540,2026-12-15,8478519,A. Cirelli,Tampa Bay Lightning,0,1,0,1,0,4,859,0,0,0
-2026020540,2026-12-15,8482201,G. Goncalves,Tampa Bay Lightning,1,0,0,1,2,2,901,0,0,1
+2026020540,2026-12-15,8482201,G. Goncalves,Tampa Bay Lightning,1,0,0,1,2,2,923,0,0,1
 2026020540,2026-12-15,8481624,I. Mikheyev,Tampa Bay Lightning,0,1,0,1,0,0,1135,0,0,0
-2026020540,2026-12-15,8481719,M. Crozier,Tampa Bay Lightning,0,0,0,1,0,7,1258,0,0,0
+2026020540,2026-12-15,8481719,M. Crozier,Tampa Bay Lightning,0,0,0,1,0,7,1236,0,0,0
 2026020540,2026-12-15,8474151,R. McDonagh,Tampa Bay Lightning,0,0,0,0,0,0,1123,0,0,0
 2026020540,2026-12-15,8480426,C. D'Astous,Tampa Bay Lightning,1,0,0,1,0,4,1029,0,0,1
 2026020540,2026-12-15,8474590,J. Carlson,Tampa Bay Lightning,0,0,0,3,1,0,1207,0,0,0
 2026020540,2026-12-15,8475167,V. Hedman,Tampa Bay Lightning,0,0,0,0,0,0,706,0,0,0
-2026020540,2026-12-15,8478416,E. Cernak,Tampa Bay Lightning,0,0,0,1,0,2,1168,0,0,0
+2026020540,2026-12-15,8478416,E. Cernak,Tampa Bay Lightning,0,0,0,1,0,2,1146,0,0,0
 2026020540,2026-12-15,8482655,J. Moser,Tampa Bay Lightning,0,1,0,1,2,2,1368,0,0,0
 2026020540,2026-12-15,8483487,R. McGroarty,Pittsburgh Penguins,0,0,0,0,2,2,657,0,0,0
-2026020540,2026-12-15,8481582,N. Robertson,Pittsburgh Penguins,0,1,0,1,0,0,812,0,0,0
+2026020540,2026-12-15,8481582,N. Robertson,Pittsburgh Penguins,0,1,0,1,0,0,830,0,0,0
 2026020540,2026-12-15,8475810,B. Rust,Pittsburgh Penguins,1,0,0,0,1,0,1082,0,0,1
 2026020540,2026-12-15,8478438,T. Novak,Pittsburgh Penguins,1,0,0,0,0,0,995,0,0,1
-2026020540,2026-12-15,8480980,C. Dewar,Pittsburgh Penguins,0,2,0,1,2,0,825,0,0,0
+2026020540,2026-12-15,8480980,C. Dewar,Pittsburgh Penguins,0,2,0,1,2,0,843,0,0,0
 2026020540,2026-12-15,8482148,H. Lapierre,Pittsburgh Penguins,0,0,0,1,2,0,800,0,0,0
-2026020540,2026-12-15,8482758,V. Koivunen,Pittsburgh Penguins,0,0,0,0,2,0,781,0,0,0
+2026020540,2026-12-15,8482758,V. Koivunen,Pittsburgh Penguins,0,0,0,0,2,0,763,0,0,0
 2026020540,2026-12-15,8481481,B. Lizotte,Pittsburgh Penguins,0,1,0,1,2,0,773,0,0,0
 2026020540,2026-12-15,8476483,R. Rakell,Pittsburgh Penguins,1,0,0,1,0,2,1013,0,0,1
-2026020540,2026-12-15,8471215,E. Malkin,Pittsburgh Penguins,0,2,0,0,1,2,1120,0,0,0
+2026020540,2026-12-15,8471215,E. Malkin,Pittsburgh Penguins,0,2,0,0,1,2,1102,0,0,0
 2026020540,2026-12-15,8485414,B. Kindel,Pittsburgh Penguins,1,1,0,0,1,0,942,0,0,1
 2026020540,2026-12-15,8471675,S. Crosby,Pittsburgh Penguins,0,2,0,1,0,2,1228,0,0,0
 2026020540,2026-12-15,8481527,K. Korczak,Pittsburgh Penguins,0,0,0,6,1,4,1054,0,0,0
